@@ -8,6 +8,8 @@ aggregate file. This script is the reading/QA side of that layout:
     python3 tools/words.py check                 # YAML + fields + synonym coverage + placement
     python3 tools/words.py extract assumption    # print one entry, verbatim
     python3 tools/words.py list                  # counts per file and per deck component
+    python3 tools/words.py sentences             # every SynonymsV2 card, right and wrong sentences
+    python3 tools/words.py lint                  # flag mechanical substitution breakage (a/an, prepositions)
 
 `check` also enforces the one convention the builder cannot: an entry lives in
 the file matching its own initial letter, so a word never drifts into the wrong
@@ -17,10 +19,19 @@ file as the deck grows.
 import argparse
 import re
 import sys
+import textwrap
 from collections import Counter
 from pathlib import Path
 
-import yaml
+try:
+    import yaml
+except ImportError:
+    # This venv was built for python3.12; if the system only has a newer
+    # interpreter, the pyyaml C extension is unusable but its pure-Python
+    # fallback works, so put the venv's site-packages on the path.
+    for _p in sorted((Path(__file__).resolve().parent.parent / "tools/.venv").glob("lib/python*/site-packages")):
+        sys.path.insert(0, str(_p))
+    import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS = ROOT / "cards"
@@ -174,6 +185,255 @@ def cmd_list(args):
     print(f"  contexts (SynonymsV2 cards): {contexts}")
 
 
+def dedupe(seq):
+    seen = set()
+    out = []
+    for item in seq:
+        if item not in seen:
+            seen.add(item)
+            out.append(item)
+    return out
+
+
+def role_of(lemma, token):
+    """Describe how `token` inflects `lemma` (plural, suffix, plain...)."""
+    lt = token.lower()
+    if lt == lemma:
+        return ("plain", "")
+    if lt.startswith(lemma):
+        return ("suffix", lt[len(lemma):])
+    if lemma.endswith("y") and lt.endswith("ies") and lt == lemma[:-1] + "ies":
+        return ("plural", "ies")
+    for suf in ("ing", "ed", "es", "s"):
+        if lt == lemma + suf:
+            return ("plural" if suf in ("es", "s") else "suffix", suf)
+    return ("plain", "")
+
+
+def apply_role(word, role):
+    """Inflect `word` the same way the card's sentence inflects its target."""
+    kind, extra = role
+    if kind == "plain" or not extra:
+        return word
+    if kind == "plural" or extra in ("es", "s"):
+        if word.endswith("y"):
+            return word[:-1] + "ies"
+        if word.endswith(("s", "ch", "sh", "x", "z")):
+            return word + "es"
+        return word + "s"
+    return word + extra
+
+
+def find_token(sentence, lemma):
+    """Locate the card's target word in the sentence, inflected or not."""
+    for m in re.finditer(r"[A-Za-z]+(?:['\u2019][A-Za-z]+)?", sentence):
+        if m.group().lower() == lemma or role_of(lemma, m.group())[0] != "plain":
+            return m
+    return None
+
+
+def substitute_at(sentence, match, word):
+    rendered = word
+    if match.group()[:1].isupper():
+        rendered = rendered[:1].upper() + rendered[1:]
+    tail = sentence[match.end():]
+    if " " in word.strip():
+        last = word.strip().split()[-1].lower()
+        if last in PREPOSITIONS:
+            # A phrasal synonym ("add to") already carries the sentence's
+            # preposition ("contribute to X" -> "add to X"), so drop the copy.
+            tail = re.sub(rf"^(\s+){re.escape(last)}\b", "", tail, count=1)
+    return sentence[: match.start()] + rendered + tail
+
+
+def fill_reason(text, indent):
+    return textwrap.fill(
+        re.sub(r"\s+", " ", text or "").strip(),
+        width=96,
+        initial_indent=indent,
+        subsequent_indent=indent,
+    )
+
+
+def card_id(record, n):
+    tag = record.get("syn_id") or record.get("word")
+    return f"synv2-{tag}-{n}"
+
+
+def print_context(ctx, record, n):
+    sentence = (ctx.get("the") or "").strip()
+    lemma = record["word"].lower()
+    syns = ctx.get("syns") or []
+    types = ctx.get("types") or []
+    accepted = set(syns) | set(types)
+    synonyms = record.get("synonyms") or []
+    near = record.get("syn_near") or []
+    ctx_avoid = ctx.get("avoid") or {}
+    syn_avoid = record.get("syn_avoid") or {}
+    syn_notes = record.get("syn_notes") or {}
+
+    print(f"  Card {n} ({card_id(record, n)}): {sentence}")
+
+    match = find_token(sentence, lemma)
+    if match is None:
+        print("    !! target word not found in the sentence")
+        return
+    role = role_of(lemma, match.group())
+    accepted_forms = {apply_role(s, role).lower() for s in syns} | {t.lower() for t in types}
+
+    print("    RIGHT — accepted:")
+    shown = set()
+    for syn in syns:
+        form = apply_role(syn, role)
+        shown.add(form.lower())
+        gloss = syn_notes.get(syn)
+        print(f"      {form}")
+        print(f"        → {substitute_at(sentence, match, form)}")
+        print(f"          {gloss}" if gloss else "          !! no syn_notes gloss")
+    for t in types:
+        if t.lower() in shown:
+            continue
+        shown.add(t.lower())
+        gloss_key = next(
+            (s for s in syn_notes if apply_role(s, role).lower() == t.lower()), None
+        )
+        print(f"      {t}")
+        print(f"        → {substitute_at(sentence, match, t)}")
+        print(
+            f"          {syn_notes.get(gloss_key)}"
+            if gloss_key
+            else "          !! no syn_notes gloss"
+        )
+
+    rejects = dedupe(
+        [w for w in synonyms if w not in accepted]
+        + [w for w in near if w not in accepted]
+        + [w for w in ctx_avoid if w not in accepted]
+    )
+    if rejects:
+        print("    WRONG — rejected:")
+    for word in rejects:
+        reason = ctx_avoid.get(word) or syn_avoid.get(word)
+        form = apply_role(word, role)
+        if form.lower() in accepted_forms:
+            print(f"      {word}")
+            print(f"        → {substitute_at(sentence, match, word)}")
+            print(f"          (!) {form} is accepted — the rejection covers only {word}")
+        else:
+            print(f"      {form}")
+            print(f"        → {substitute_at(sentence, match, form)}")
+        if reason:
+            print(fill_reason(reason, "          "))
+        else:
+            print("          !! no reject reason")
+
+
+def cmd_sentences(args):
+    target = args.word.lower() if args.word else None
+    printed = 0
+    for _, records, _ in all_entries():
+        for record in records:
+            word = record.get("word")
+            if not word:
+                continue
+            if target and word.lower() != target:
+                continue
+            ctxs = record.get("syn_examples") or []
+            if not ctxs:
+                continue
+            if printed:
+                print()
+            print(f"{word} {record.get('syn_pos', '')}".rstrip())
+            for n, ctx in enumerate(ctxs, 1):
+                print_context(ctx, record, n)
+            printed += 1
+    if not printed:
+        raise SystemExit(f"no synonym cards for {args.word!r}" if target else "no synonym cards found")
+
+
+PREPOSITIONS = {
+    "in", "on", "at", "to", "of", "for", "with", "by", "from", "into", "about",
+    "over", "under", "after", "before", "up", "down", "out", "off", "upon",
+    "onto", "within", "without", "against", "among", "between", "through",
+    "during", "toward", "towards", "across", "behind", "beyond", "beside",
+    "despite", "except", "inside", "outside", "past", "since", "than", "via",
+    "per", "as", "like", "than",
+}
+
+# Letter-based stand-ins for the a/an sound rule; good enough to flag for a human.
+_AN_BY_LETTER = ("hour", "honest", "honor", "honour", "heir")
+_A_BY_LETTER = ("uni", "use", "usu", "utili", "union", "united", "univer",
+                "unique", "unit", "uniform", "user", "eu", "one", "once")
+
+
+def needs_an(word):
+    w = word.strip().lower()
+    if not w:
+        return False
+    if w[0] in "aeiou":
+        return not w.startswith(_A_BY_LETTER)
+    return w.startswith(_AN_BY_LETTER)
+
+
+def prep_runs(text):
+    """Count adjacent word pairs that are both prepositions (e.g. 'to to').
+
+    Hyphenated compounds stay one token, so 'up-to-date' is not read as 'up to'
+    doubling a following preposition, while 'built-in in' still trips it.
+    """
+    words = re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", text.lower())
+    return sum(
+        1
+        for a, b in zip(words, words[1:])
+        if a.split("-")[-1] == b.split("-")[0] and a.split("-")[-1] in PREPOSITIONS
+    )
+
+
+def lint_context(ctx, record):
+    """Warnings for one SynonymsV2 context: an accepted answer that, once
+    substituted for the target, breaks the sentence (wrong a/an, doubled
+    preposition). Rejected words are skipped: the card says they do not fit."""
+    sentence = (ctx.get("the") or "").strip()
+    lemma = record["word"].lower()
+    match = find_token(sentence, lemma)
+    if not match:
+        return []
+    role = role_of(lemma, match.group())
+    before = sentence[: match.start()]
+    art = re.search(r"(?i)\b(a|an)\s+$", before)
+    syns = ctx.get("syns") or []
+    types = ctx.get("types") or []
+    out = []
+    for word in dedupe([(w, "syn") for w in syns] + [(w, "type") for w in types]):
+        form = word[0] if word[1] == "type" else apply_role(word[0], role)
+        label = word[0]
+        if art and needs_an(form) != (art.group(1).lower() == "an"):
+            out.append(
+                ("accepted", label, f'article: “{art.group(1)} {form}..." should be '
+                 f'{"an" if needs_an(form) else "a"} {form}')
+            )
+        if prep_runs(substitute_at(sentence, match, form)) > prep_runs(sentence):
+            out.append(
+                ("accepted", label, f"preposition: {form!r} doubles a preposition already in the sentence")
+            )
+    return out
+
+
+def cmd_lint(args):
+    total = 0
+    for _, records, _ in all_entries():
+        for record in records:
+            for n, ctx in enumerate(record.get("syn_examples") or [], 1):
+                for label, word, detail in lint_context(ctx, record):
+                    print(f"{card_id(record, n)}: {label} {word!r}: {detail}")
+                    total += 1
+    if not total:
+        print("OK no mechanical substitution problems found")
+    else:
+        print(f"\n{total} warning(s) across the SynonymsV2 cards")
+        sys.exit(1)
+
+
 def cmd_extract(args):
     needle = args.word.lower()
     hits = []
@@ -204,6 +464,19 @@ def main():
 
     sub.add_parser("check", help="validate YAML, fields, synonym coverage and file placement").set_defaults(func=cmd_check)
     sub.add_parser("list", help="counts per file and per deck component").set_defaults(func=cmd_list)
+
+    p_sent = sub.add_parser(
+        "sentences",
+        help="dump every SynonymsV2 card as right (accepted) and wrong (rejected) sentences",
+    )
+    p_sent.add_argument("word", nargs="?", help="only this word (case-insensitive)")
+    p_sent.set_defaults(func=cmd_sentences)
+
+    p_lint = sub.add_parser(
+        "lint",
+        help="flag substitutions that break the sentence (wrong a/an, doubled prepositions)",
+    )
+    p_lint.set_defaults(func=cmd_lint)
 
     p_extract = sub.add_parser("extract", help="print the entries for one word, verbatim")
     p_extract.add_argument("word")

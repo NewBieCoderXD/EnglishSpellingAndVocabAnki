@@ -168,11 +168,34 @@ with props from `cards/words/*.yaml` — no hand-written HTML per word.
 python3 tools/words.py check               # YAML, fields, synonym coverage, file placement
 python3 tools/words.py extract assumption  # print one entry, verbatim
 python3 tools/words.py list                # counts per letter file and per component
+python3 tools/words.py sentences           # every SynonymsV2 card, right and wrong sentences
+python3 tools/words.py sentences crucial   # ... only for one word
+python3 tools/words.py lint                # accepted answers that break the sentence
 ```
+
+`sentences` dumps each `syn_examples` context as the parent sentence (with the target
+word found wherever it appears, however it inflects). Under it, **RIGHT — accepted**
+lists the accepted synonyms substituted into the sentence (with their `syn_notes`
+gloss; `types` inflections get their own line), and **WRONG — rejected** lists every
+synonym the card strikes through, substituted the same way, each with its reject
+reason (`avoid` override or `syn_avoid` fallback). Missing glosses or reasons print
+as `!!` markers. It is the quickest way to eyeball a context's accept/reject split for
+mistakes. `sentences opportunity` shows how the one non-lemma case is handled: the
+sentence's plural is caught, accepted plurals render as plurals, and a rejected word
+whose plural is accepted (`possibility`/`possibilities`) is flagged with `(!)`.
 
 `check` catches what the builder cannot: a malformed file, a missing required
 field, an accepted synonym with no `syn_notes` gloss, a rejected synonym with no
 `syn_avoid` reason, and an entry sitting in the wrong letter file.
+
+`lint` checks the sentences themselves: it substitutes each **accepted** answer
+into its context and flags the ones that make the sentence ungrammatical — a
+wrong article (`a audience` → `an audience`) or a doubled preposition
+(`contribute to` + `to the cause`). Rejected words are skipped, since the card
+already says they do not fit. Each warning names the card, the accepted word and
+the fix, e.g. `synv2-big-1: accepted 'enormous': article: "a enormous..." should
+be an enormous`; fix the sentence (often by pluralising the noun or moving the
+target into predicative position), not the synonym list.
 
 The build fans each word out to the requested components and renders each
 template, producing one card per deck. All derived presentation is computed
