@@ -197,15 +197,15 @@ words:
     syn_pos: adjective
     syn_example: A holistic / integrated / comprehensive approach.
     syn_examples:
-      - the: We need a holistic approach to health.
+      - the: We need holistic approaches to health.
         syns:
           - overall
           - comprehensive
         avoid:
           whole: >-
-            = a complete thing in itself, and a count noun, so it cannot follow "a"
-            here: the frame is "a holistic approach to health", where you would
-            write the whole approach to health, not a whole approach
+            = a complete thing in itself, and it stays singular: the frame is
+            "holistic approaches to health", where you would write the whole
+            approach to health, not whole approaches
       - the: The plan adopts holistic measures.
         syns:
           - integrated

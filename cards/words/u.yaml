@@ -18,7 +18,6 @@ words:
         syns:
           - pervasive
           - omnipresent
-          - everywhere
           - widespread
       - the: Data collection is ubiquitous in the app economy.
         syns:
@@ -131,7 +130,7 @@ words:
     ipa: /ʌnˈfeɪ.vər.ə.bəl/
     pos: adjective
     tip: un-fa-vour-able — one l (BrE)
-    definition: Not good for a person or thing; making success difficult.
+    definition: Not helpful or likely to fail; expressing disapproval or criticism.
     example: The market remained unfavourable for startups.
     synonyms:
       - adverse

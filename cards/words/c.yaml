@@ -77,7 +77,7 @@ words:
     syn_pos: adjective
     syn_example: A comprehensive / thorough / extensive study of the topic.
     syn_examples:
-      - the: The report provides a comprehensive overview.
+      - the: The report's coverage is comprehensive.
         syns:
           - thorough
           - complete
@@ -223,9 +223,12 @@ words:
       - the: There is a growing consensus that action is needed.
         syns:
           - agreement
-          - harmony
           - accord
         avoid:
+          harmony: >-
+            = peaceful good relations between people, so it cannot introduce a
+            "that" clause about a shared opinion; "a growing harmony that action is
+            needed" is not English
           consent: >-
             = permission from one person in authority, and the frame is "consent to
             + noun/-ing", not "consent that + clause"; the clause here is an opinion
@@ -321,11 +324,29 @@ words:
           - impact
           - repercussion
           - outcome
-      - the: Every action has some consequence.
+      - the: The new policy had an unforeseen consequence.
         syns:
           - result
           - outcome
           - effect
+          - impact
+        avoid:
+          cause: >-
+            = the thing that produces an effect, not the effect itself: a policy
+            does not have a cause, it has effects, so "an unforeseen cause" names
+            the wrong end of the pair
+          consequential: >-
+            = an adjective, meaning following as a result or simply very important:
+            the slot after "had an unforeseen" needs a noun, so "an unforeseen
+            consequential" is not English
+          aftermath: >-
+            = the state of disorder left after an event, and it takes the, as in
+            the aftermath of the flood: "an unforeseen aftermath" misses the
+            determiner and does not fit the "had a ..." frame
+          implication: >-
+            = a likely effect on someone or a hidden meaning, and it runs
+            implications for or the implication is that: "an unforeseen
+            implication" is not idiomatic in the "had a ..." frame
     syn_notes:
       result: what follows
       outcome: the final result
@@ -358,9 +379,9 @@ words:
         = a powerful effect, normally with on, as in an impact on coastal towns: a
         serious impact of needs that on phrase, so the of + noun frame here fails
       repercussion: >-
-        = an indirect knock-on that is usually unwelcome, and it runs plural with
-        for, as in repercussions for wages: some repercussion is not idiomatic in
-        this frame
+        = an indirect knock-on that is usually unwelcome and is normally plural,
+        as in repercussions for wages: singular "an unforeseen repercussion" is
+        not idiomatic in this frame
     syn_nuance: >-
       Consequence, result and outcome are neutral and take the of + noun frame, so
       they fit any following event. Effect and impact prefer an effect on X, with
@@ -490,7 +511,11 @@ words:
         syns:
           - modern
           - present-day
-          - current
+        avoid:
+          current: >-
+            = of the present time, used of information, events or research, not of
+            an art movement; "current art" is not an established collocation, where
+            the term is contemporary art
       - the: The journal covers contemporary research in biology.
         syns:
           - current
@@ -574,13 +599,18 @@ words:
       - help
       - play a part in
       - chip in
+      - give
     syn_pos: verb
     syn_example: Several factors contribute / add to the rising cost.
     syn_examples:
       - the: Several factors contribute to the rising cost.
+        collocation: contribute to
         syns:
           - add to
           - play a part in
+        syns_heads:
+          - add
+          - play a part
         avoid:
           donate: >-
             = to give money or goods to a charity or a fund, so it needs a giver and
@@ -593,8 +623,6 @@ words:
       - the: Each member can contribute ideas to the discussion.
         syns:
           - chip in
-          - add to
-          - play a part in
         avoid:
           donate: >-
             = to give money or goods to a charity or a fund, so it needs a
@@ -605,9 +633,15 @@ words:
             + noun", not "contribute to + noun", so the right pattern is "help with
             ideas"
       - the: Companies are urged to contribute to local charities.
+        collocation: contribute to
         syns:
+          - donate to
+          - chip in to
+          - give to
+        syns_heads:
           - donate
           - chip in
+          - give
         avoid:
           help: >-
             = to make a person's task easier, and it takes a person or a task, not
@@ -619,8 +653,11 @@ words:
       help: assist
       play a part in: be one of the causes
       chip in: give a share (informal)
+      give: hand over money or goods
+      donate to: give money or goods
+      chip in to: give a share (informal)
+      give to: hand over money or goods
     syn_near:
-      - give
       - input
       - support
       - foster
@@ -628,8 +665,8 @@ words:
     syn_avoid:
       add to: >-
         = to make a total bigger, so it takes a quantity as its object: it fits
-        the cost and the ideas frames, but add to local charities has no amount to
-        add and would need add to the funds of
+        the cost frame ("add to the rising cost"), but add to local charities has
+        no amount to add, and "ideas" cannot be its object
       chip in: >-
         = informal, and it is always a small gift of money or a share of the work:
         it fits the ideas and the charity frames, but a factor cannot chip in,
@@ -642,9 +679,10 @@ words:
         in help the team: factors help to the cost and help to charities both
         fail, and the right pattern is help with ideas
       play a part in: >-
-        = to be one contributing cause, and it needs a noun of activity after in:
-        it fits the cost frame, but a factor that plays a part in charity is not
-        what the money frames mean
+        = to be one contributing cause, and it needs a noun of activity after
+        "in": it fits an "in" frame, but these sentences supply "to" (contribute
+        to the cost) or a direct object (contribute ideas), so it cannot replace
+        the single word contribute here
       give: >-
         = the general verb of transfer, which needs to or an indirect object: give
         to the cost and give ideas to the discussion are not idiomatic, so only
@@ -697,7 +735,7 @@ words:
           - divisive
           - disputed
           - debatable
-      - the: It remains a controversial decision.
+      - the: The decision remains controversial.
         syns:
           - disputed
           - arguable
@@ -920,7 +958,7 @@ words:
           - essential
           - necessary
           - vital
-      - the: Trust plays a crucial role here.
+      - the: Trust plays the crucial role here.
         syns:
           - key
           - vital

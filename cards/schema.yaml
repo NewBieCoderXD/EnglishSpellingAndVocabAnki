@@ -15,3 +15,6 @@ record:
         - name: the
         - name: syns
           type: list
+        - name: collocation
+        - name: syns_heads
+          type: list

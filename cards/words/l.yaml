@@ -24,7 +24,11 @@ words:
         syns:
           - responsibility
           - accountability
-          - obligation
+        avoid:
+          obligation: >-
+            = a duty imposed by law or contract, and it takes "to" or "under an
+            obligation to", not "for": you accept responsibility or accountability
+            for an accident, not an obligation for it
     syn_notes:
       responsibility: a duty
       obligation: a moral or legal duty

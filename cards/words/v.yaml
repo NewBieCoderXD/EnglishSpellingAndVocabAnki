@@ -31,13 +31,13 @@ words:
     syn_pos: adjective
     syn_example: A vast / huge / immense amount of data.
     syn_examples:
-      - the: The desert is a vast area.
+      - the: The desert is vast.
         syns:
           - huge
           - immense
           - enormous
           - extensive
-      - the: They have a vast amount of data.
+      - the: They have vast amounts of data.
         syns:
           - huge
           - massive

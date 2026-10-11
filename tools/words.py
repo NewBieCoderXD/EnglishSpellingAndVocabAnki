@@ -130,6 +130,12 @@ def cmd_check(args):
                     problems.append(f"{word}: a syn_example has a non-mapping avoid")
                     continue
                 ctx_avoid = ctx.get("avoid") or {}
+                colloc = (ctx.get("collocation") or "").strip()
+                if colloc:
+                    if colloc.lower() not in (ctx.get("the") or "").lower():
+                        problems.append(f"{word}: collocation {colloc!r} is not in the sentence")
+                    if not find_token(colloc, word.lower()):
+                        problems.append(f"{word}: collocation {colloc!r} does not contain {word!r}")
                 sentence = ctx["the"].lower().replace(".", "").split() if ctx.get("the") else []
                 for syn in syns:
                     if " " not in syn and syn.lower() in sentence:
@@ -138,8 +144,10 @@ def cmd_check(args):
                         problems.append(f"{word}: accepted {syn!r} has no syn_notes gloss")
                 avoid.update(ctx_avoid)
                 accepted = set(syns) | set(ctx.get("types") or [])
+                accepted_heads = {s.split()[0] for s in accepted if s.split()}
+                accepted_heads |= set(ctx.get("syns_heads") or [])
                 for syn in record.get("synonyms") or []:
-                    if syn not in accepted and syn not in avoid:
+                    if syn not in accepted and syn not in accepted_heads and syn not in avoid:
                         problems.append(
                             f"{word}: rejected synonym {syn!r} has no reason "
                             f"(syn_avoid or a per-context avoid)"
@@ -232,6 +240,28 @@ def find_token(sentence, lemma):
     return None
 
 
+def locate_target(sentence, record, ctx):
+    """Return (match, role) for the span the learner must replace.
+
+    A per-context `collocation` (e.g. "good at") is matched as one fixed phrase,
+    so the whole thing is underlined and blanked; otherwise the headword is
+    matched and its inflection is reported so inflected answers can follow it.
+    """
+    colloc = (ctx.get("collocation") or "").strip()
+    if colloc:
+        m = re.search(
+            r"(?<![A-Za-z])" + re.escape(colloc) + r"(?![A-Za-z])",
+            sentence,
+            re.IGNORECASE,
+        )
+        return m, ("plain", "")
+    lemma = record["word"].lower()
+    m = find_token(sentence, lemma)
+    if not m:
+        return None, None
+    return m, role_of(lemma, m.group())
+
+
 def substitute_at(sentence, match, word):
     rendered = word
     if match.group()[:1].isupper():
@@ -262,10 +292,11 @@ def card_id(record, n):
 
 def print_context(ctx, record, n):
     sentence = (ctx.get("the") or "").strip()
-    lemma = record["word"].lower()
     syns = ctx.get("syns") or []
     types = ctx.get("types") or []
     accepted = set(syns) | set(types)
+    accepted_heads = {s.split()[0] for s in accepted if s.split()}
+    accepted_heads |= set(ctx.get("syns_heads") or [])
     synonyms = record.get("synonyms") or []
     near = record.get("syn_near") or []
     ctx_avoid = ctx.get("avoid") or {}
@@ -274,11 +305,10 @@ def print_context(ctx, record, n):
 
     print(f"  Card {n} ({card_id(record, n)}): {sentence}")
 
-    match = find_token(sentence, lemma)
+    match, role = locate_target(sentence, record, ctx)
     if match is None:
         print("    !! target word not found in the sentence")
         return
-    role = role_of(lemma, match.group())
     accepted_forms = {apply_role(s, role).lower() for s in syns} | {t.lower() for t in types}
 
     print("    RIGHT — accepted:")
@@ -306,9 +336,9 @@ def print_context(ctx, record, n):
         )
 
     rejects = dedupe(
-        [w for w in synonyms if w not in accepted]
-        + [w for w in near if w not in accepted]
-        + [w for w in ctx_avoid if w not in accepted]
+        [w for w in synonyms if w not in accepted and w not in accepted_heads]
+        + [w for w in near if w not in accepted and w not in accepted_heads]
+        + [w for w in ctx_avoid if w not in accepted and w not in accepted_heads]
     )
     if rejects:
         print("    WRONG — rejected:")
@@ -394,11 +424,9 @@ def lint_context(ctx, record):
     substituted for the target, breaks the sentence (wrong a/an, doubled
     preposition). Rejected words are skipped: the card says they do not fit."""
     sentence = (ctx.get("the") or "").strip()
-    lemma = record["word"].lower()
-    match = find_token(sentence, lemma)
+    match, role = locate_target(sentence, record, ctx)
     if not match:
         return []
-    role = role_of(lemma, match.group())
     before = sentence[: match.start()]
     art = re.search(r"(?i)\b(a|an)\s+$", before)
     syns = ctx.get("syns") or []

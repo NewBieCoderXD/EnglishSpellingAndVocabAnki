@@ -381,8 +381,12 @@ words:
         syns:
           - related
           - germane
-          - apt
           - pertinent
+        avoid:
+          apt: >-
+            = suited to a purpose, so the pattern is "apt for" or "an apt reply",
+            not "apt to": "apt to" means likely to, as in apt to forget, so "apt to
+            the job" says the wrong thing
     syn_notes:
       pertinent: directly applicable
       applicable: can be applied
@@ -516,13 +520,19 @@ words:
     syn_pos: noun
     syn_example: Conduct research / a study / an inquiry.
     syn_examples:
-      - the: She is doing research on climate change.
+      - the: She is doing the research on climate change.
+        collocation: research on
         syns:
+          - study of
+          - investigation into
+          - analysis of
+          - exploration of
+        syns_heads:
           - study
           - investigation
           - analysis
           - exploration
-      - the: The team conducted research into the disease.
+      - the: The team conducted the research into the disease.
         syns:
           - study
           - inquiry
@@ -532,6 +542,10 @@ words:
       investigation: a systematic examination
       analysis: breaking something down
       exploration: investigating widely
+      study of: a detailed examination
+      investigation into: a systematic examination
+      analysis of: breaking something down
+      exploration of: investigating widely
     syn_near:
       - survey
       - experiment

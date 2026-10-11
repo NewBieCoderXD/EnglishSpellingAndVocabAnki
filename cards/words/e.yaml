@@ -46,13 +46,13 @@ words:
     syn_pos: adjective
     syn_example: An eloquent / articulate / persuasive argument.
     syn_examples:
-      - the: She gave an eloquent speech.
+      - the: Her speech was eloquent.
         syns:
           - articulate
           - persuasive
           - fluent
           - expressive
-      - the: The book is an eloquent defence of freedom.
+      - the: The book is eloquent in its defence of freedom.
         syns:
           - expressive
           - forceful
@@ -493,9 +493,12 @@ words:
             or stage scene and loses the whole surroundings
       - the: Children learn best in a calm learning environment.
         syns:
-          - surroundings
           - setting
         avoid:
+          surroundings: >-
+            = plural and takes no article, so it cannot fill the slot after "a calm
+            learning ___"; the frame needs a singular noun such as "environment" or
+            "setting"
           habitat: >-
             = the natural home of a species or group, so "a learning habitat" is a
             specialist early-years term; ordinary English here is "a calm learning
@@ -522,9 +525,10 @@ words:
       - nature
     syn_avoid:
       surroundings: >-
-        = the physical area and objects around a person, fine for "a calm learning
-        environment" but not for coral reefs, where a whole living system is meant
-        rather than what stands nearby
+        = the physical area and objects around a person, the frame of "protect the
+        surroundings"; it is plural and takes no article, so it cannot stand after
+        "a calm learning ___", and it is too small for coral reefs, where a whole
+        living system is meant rather than what stands nearby
       ecosystem: >-
         = a community of living things plus the physical conditions around them,
         so "marine environment" reads oddly; the natural frames are "a fragile
@@ -619,7 +623,7 @@ words:
           - vital
           - crucial
           - necessary
-      - the: Good communication is an essential part of teamwork.
+      - the: Good communication is one of the essential parts of teamwork.
         syns:
           - indispensable
           - required
@@ -707,7 +711,7 @@ words:
           confirm: >-
             = to state or check that a doubt is settled, so it needs something
             already believed; a new company does not exist yet, and no doubt is
-            being settled. It is accepted for the finding
+            being settled. It is accepted for the link
           institute: >-
             = to put a rule or a system into force, and it takes a policy or a
             procedure; a company is an organisation to be built, not a rule in
@@ -715,7 +719,7 @@ words:
           prove: >-
             = to show that a claim is true, so its object is a claim, as in "prove
             that the company is viable"; a company is founded, not proved. It is
-            accepted for the cause
+            accepted for the link
       - the: We need to establish clear rules.
         syns:
           - institute
@@ -725,10 +729,10 @@ words:
           confirm: >-
             = to check that something already believed is true, so it needs a prior
             claim; the rules do not exist yet, so the frame is "set up" or
-            "institute". It is accepted for the finding
+            "institute". It is accepted for the link
           prove: >-
             = to show that a claim is true; rules are drafted here, not tested, so
-            "prove clear rules" is not a frame you use. It is accepted for the cause
+            "prove clear rules" is not a frame you use. It is accepted for the link
           found: >-
             = to create an institution and put it on a lasting footing; clear rules
             are drawn up, and a rule is not an institution, so the frame is "set up"
@@ -737,22 +741,22 @@ words:
             = to start with publicity and energy, usual of a product, a campaign or
             a ship; drawing up clear rules is quiet work, so "launch rules" is too
             showy. It is right for a company
-      - the: The study failed to establish a clear cause.
+      - the: The study failed to establish a causal link.
         syns:
           - prove
           - confirm
         avoid:
           institute: >-
             = to put a rule or a system into force, so it takes a policy or a
-            procedure; nobody institutes a cause, and this frame is "prove a cause"
-            or "confirm a cause"
+            procedure; nobody institutes a link, and this frame is "prove a link"
+            or "confirm a link"
           found: >-
-            = to create an institution and put it on a lasting footing; a cause is
+            = to create an institution and put it on a lasting footing; a link is
             not an institution, and this sentence is about evidence, not about
             founding anything
           launch: >-
             = to start with publicity and energy, of a product or a campaign; a
-            cause is neither launched nor founded, it is proved or confirmed. It is
+            link is neither launched nor founded, it is proved or confirmed. It is
             right for a new company
     syn_notes:
       set up: arrange or organize
@@ -771,7 +775,7 @@ words:
     syn_avoid:
       set up: >-
         = arrange or organize, usual of a company, a meeting or a system: it is
-        the everyday match for "establish a new company", but a cause is found,
+        the everyday match for "establish a new company", but a link is found,
         not arranged
       found: >-
         = create an institution and put it on a lasting footing: it fits "found a
@@ -779,13 +783,13 @@ words:
         with evidence
       create: >-
         = to make something new that did not exist before: right for a company or
-        a set of rules, but a cause is discovered rather than created
+        a set of rules, but a link is discovered rather than created
       institute: >-
         = put a rule or a system into force, and it takes a policy, a procedure or
-        a practice: it cannot start a company, and nobody institutes a cause
+        a practice: it cannot start a company, and nobody institutes a link
       launch: >-
         = to start with publicity and energy, usual of a product, a campaign or a
-        ship: too showy for drawing up clear rules, and impossible for a cause
+        ship: too showy for drawing up clear rules, and impossible for a link
       prove: >-
         = show that something is true, and the frame is "prove that ..." or "prove
         a claim": it fits the study, but a company or a set of rules cannot be
@@ -804,10 +808,10 @@ words:
         rules
       verify: >-
         = to check that something is true, and it needs a concrete claim: "verify
-        a cause" is right, but it can neither set up a company nor institute rules
+        a link" is right, but it can neither set up a company nor institute rules
       determine: >-
         = to find out or to decide, which is the frame for the study: "failed to
-        determine a cause" is correct, but it cannot create a company or put rules
+        determine a link" is correct, but it cannot create a company or put rules
         in force
       construct: >-
         = to build a physical or abstract thing, as in "construct an argument":

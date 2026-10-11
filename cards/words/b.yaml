@@ -134,7 +134,7 @@ words:
     syn_example: '"A substantial rise" / "tremendous growth" read far better than "A big rise".'
     syn_id: big
     syn_examples:
-      - the: A big crowd gathered outside the stadium.
+      - the: Big crowds gathered outside the stadium.
         syns:
           - large
           - huge

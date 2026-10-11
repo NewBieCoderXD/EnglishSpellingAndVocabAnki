@@ -51,7 +51,7 @@ words:
     ipa: /pəˈveɪ.sɪv/
     pos: adjective
     tip: per-va-sive — "vade" go through
-    definition: Spreading or present throughout a place or group.
+    definition: Present or spreading through every part of something.
     example: Inequality is pervasive across many sectors.
     synonyms:
       - widespread
@@ -407,7 +407,6 @@ words:
       - the: We must prioritize safety above all.
         syns:
           - rank
-          - put first
           - emphasize
         avoid:
           favour: >-
@@ -422,12 +421,11 @@ words:
         syns:
           - prefer
           - favour
-          - put first
+          - rank
       - the: The plan is designed to prioritize the most urgent tasks.
         syns:
           - emphasize
           - rank
-          - put first
         avoid:
           favour: >-
             = to treat one option as preferable, a matter of taste; a plan has no
@@ -449,10 +447,10 @@ words:
       - promote
       - speed up
     syn_avoid:
-      rank: >-
-        = to order several items on a scale ("rank them by importance"); with only
-        one thing named, as when she prioritizes her studies, there is nothing to
-        order, so use put first or prefer
+      put first: >-
+        = a separable phrasal verb, so its object goes between the parts ("put
+        safety first"); it cannot drop into the single-word slot of the target,
+        where "put first safety above all" reads wrong
       emphasize: >-
         = to give extra weight to a point in speech or text ("emphasized the
         risks"); it stresses a message instead of choosing between two things, so
@@ -560,7 +558,7 @@ words:
             = a topic or matter under discussion, the neutral word in business
             English; too bland for the main problem is a lack of funding, which
             names a fault, though "funding is an issue" fits elsewhere
-      - the: Finding affordable housing can be a problem.
+      - the: Finding affordable housing can be a real problem.
         syns:
           - challenge
           - difficulty

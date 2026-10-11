@@ -57,7 +57,6 @@ words:
             sounds like a barrack block
       - the: Staff accommodation is available near the campus.
         syns:
-          - quarters
           - residence
           - housing
         avoid:
@@ -410,20 +409,22 @@ words:
         syns:
           - harmful
           - detrimental
+          - damaging
         avoid:
           unfavourable: >-
             = merely not to one's advantage, the word for conditions, odds and
             the weather; it only rates the deal, while 'few ... side effects'
             must mean harm, so the frames here want damaging or harmful
-      - the: Tourism can have an adverse effect on fragile ecosystems.
+      - the: Tourism can have adverse effects on fragile ecosystems.
         syns:
           - damaging
           - detrimental
+          - harmful
         avoid:
           unfavourable: >-
             = merely not to one's advantage, the word for conditions, odds and
-            the weather; it only rates the deal, while 'few ... side effects'
-            must mean harm, so the frames here want damaging or harmful
+            the weather; the effects here are harm done to ecosystems, not a
+            merely unfavourable deal
       - the: Adverse economic conditions slowed the recovery.
         syns:
           - unfavourable
@@ -441,19 +442,13 @@ words:
       - negative
       - unhealthy
     syn_avoid:
-      harmful: >-
-        = capable of causing harm, a broad verdict on any person, food or product;
-        the set phrase here is "adverse side effects", and "an harmful effect" is
-        ungrammatical
       detrimental: >-
-        = formal, and it always needs "to": "detrimental to health"; no "to" slot
-        exists in "Adverse economic conditions slowed the recovery"
-      damaging: >-
-        = actively harmful, and the frame is "damaging to ecosystems"; with a
-        countable slot such as "side effects" or "conditions" it does not fit
+        = formal, and it most naturally takes "to" or an "effects" frame
+        ("detrimental to health", "detrimental effects"); with the bare noun
+        "economic conditions" the natural modifier is adverse or unfavourable
       unfavourable: >-
         = merely not to one's advantage, the usual word for conditions, odds or
-        weather, so it is rejected with "side effects" and with "an effect on the
+        weather, so it is rejected with "side effects" and with "effects on the
         environment"
       harm: >-
         = the noun, as in "there is little harm in", or the verb "the drug harms
@@ -473,10 +468,12 @@ words:
         = damaging to health, a plain description of diet, air or lifestyle, which
         says nothing about conditions that hold back an economic recovery
     syn_nuance: >-
-      All signal a bad outcome, but only adverse is neutral enough to sit in front
-      of a countable noun with no preposition: adverse side effects, adverse
-      conditions, adverse weather. Detrimental and damaging need "to" plus its
-      object, harmful is general and unfavourable only means not advantageous.
+      All four describe a bad effect, and adverse, harmful, detrimental and
+      damaging all sit before a noun (adverse/harmful/detrimental effects).
+      Adverse is the neutral default with conditions and weather, harmful is the
+      plain all-round word, detrimental is the most formal and prefers effects or
+      impact, damaging stresses actual damage, and unfavourable only means not
+      advantageous.
     components:
       - spelling
       - definitions
@@ -542,7 +539,7 @@ words:
     syn_pos: noun
     syn_example: Offer an alternative or an option when presenting solutions in an essay.
     syn_examples:
-      - the: We need an alternative to the current plan.
+      - the: We need a viable alternative.
         syns:
           - option
           - choice

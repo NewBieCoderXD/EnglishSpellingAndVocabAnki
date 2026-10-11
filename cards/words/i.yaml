@@ -32,7 +32,7 @@ words:
     syn_pos: adjective
     syn_example: An immediate / instant / prompt reaction.
     syn_examples:
-      - the: We need an immediate response.
+      - the: We need immediate responses.
         syns:
           - instant
           - prompt
@@ -181,7 +181,7 @@ words:
             = close in space, in time or in relationship, and its frames are "a near
             miss" and "in the near future"; rewritten as "job losses in the near
             future" it works, but near cannot sit before job losses
-      - the: An imminent storm forced the evacuation.
+      - the: Imminent storms forced the evacuation.
         syns:
           - approaching
           - looming
@@ -281,7 +281,7 @@ words:
           - fair
           - unbiased
           - objective
-      - the: We need an impartial assessment of the evidence.
+      - the: An assessment of the evidence must be impartial.
         syns:
           - objective
           - even-handed
@@ -523,69 +523,64 @@ words:
     pos: adjective
     tip: im-pli-cit — 'pli', then 'cit'
     spelling_hint: ""
-    definition: Suggested or understood without being stated directly.
+    definition: Not stated directly, but suggested by the words or situation.
     example: There is an implicit assumption in the argument.
     synonyms:
       - implied
       - unspoken
-      - inherent
-      - understood
       - tacit
     syn_pos: adjective
     syn_example: An implicit / implied / unspoken agreement.
     syn_examples:
-      - the: There is an implicit assumption in the argument.
+      - the: There are implicit assumptions in the argument.
         syns:
           - implied
           - unspoken
           - tacit
-          - understood
-      - the: The risks are implicit in the plan.
+      - the: Their agreement was implicit.
         syns:
-          - inherent
-          - understood
           - implied
+          - unspoken
+          - tacit
     syn_notes:
       implied: suggested indirectly
       unspoken: not expressed in words
-      inherent: existing as an essential part
-      understood: known, grasped
       tacit: understood without being stated
     syn_near:
+      - inherent
+      - understood
       - latent
       - covert
       - taciturn
       - unconscious
     syn_avoid:
       inherent: >-
-        = existing as an essential part of something: it needs "inherent in +
-        noun" ("risks inherent in the plan"), never "an inherent assumption"
-      tacit: >-
-        = agreed between people without being said ("tacit agreement", "tacit
-        understanding"): fine for an assumption, but the plan's risks are
-        contained in it, not shared
-      unspoken: >-
-        = never said out loud, which implies people chose silence: a risk can sit
-        inside a plan that everyone discusses openly
+        = existing as an essential part of something, a matter of what a thing
+        cannot be separated from: it takes "inherent in + noun" and describes how
+        something is made, not a meaning the words leave unstated
+      understood: >-
+        = grasped or known by a person, so it reports what someone knows ("the
+        rules are clearly understood"): a meaning the words merely suggest is not
+        itself known, and "an understood assumption" is not a frame
       latent: >-
-        = present but not yet active or developed, so it pairs with a defect or
-        potential: the risks here are already in plain sight, not waiting to
+        = present but not yet active or developed, so it pairs with a defect or a
+        potential: an assumption or an agreement is already in use, not waiting to
         appear
       covert: >-
-        = hidden on purpose and usually for a bad reason, as in a covert agenda: a
-        text that leaves something open is not hiding anything
+        = hidden on purpose and usually for a bad reason, as in a covert agenda:
+        something left unsaid is not being hidden from anyone
       taciturn: >-
         = a person who says very little, a word for people ("a taciturn witness"):
-        it cannot modify an assumption or a plan
+        it cannot modify an assumption or an agreement
       unconscious: >-
-        = not in awareness, the usual word for motives, habits and bias: "risks
-        are unconscious in the plan" is not a frame English uses
+        = not in awareness, the usual word for motives, habits and bias: "an
+        unconscious agreement" is not a frame English uses
     syn_nuance: >-
-      All share the idea of meaning that is not spelled out, but the frame decides
-      which fits. Before a noun like assumption or agreement, implicit, implied,
-      tacit and unspoken are all natural, while the pattern "inherent in + noun"
-      says the quality cannot be pulled out of the thing, as in risks inherent in
-      the plan.
+      Implicit and implied both leave a meaning for the reader to supply, and
+      unspoken and tacit stress that nobody said it aloud, as in an unspoken or
+      tacit agreement. Implied is the plainest, tacit the most formal. Inherent is
+      a different idea: it says a quality cannot be separated from the thing, as
+      in risks inherent in the plan, not that anything was left unsaid.
     components:
       - spelling
       - definitions
@@ -874,7 +869,7 @@ words:
           - growth
           - upsurge
           - rise
-      - the: We noted an increase in sales this quarter.
+      - the: We noted a modest increase in sales this quarter.
         syns:
           - uptick
           - rise
@@ -966,7 +961,7 @@ words:
           - demonstrate
           - signal
           - point to
-      - the: The clouds indicate that rain is coming.
+      - the: The clouds indicate the coming rain.
         syns:
           - suggest
           - signal
@@ -1210,15 +1205,15 @@ words:
     syn_pos: adjective
     syn_example: Inherent flaws in the design.
     syn_examples:
-      - the: Some of the risks are inherent in the design.
+      - the: The design has inherent risks.
         syns:
           - built-in
           - inbuilt
         avoid:
           intrinsic: >-
             = worth that belongs to a thing by itself ("intrinsic value", "intrinsic
-            to + noun"); a risk you cannot design out is an inseparable part, so it
-            takes "inherent in + noun"
+            to + noun"); for the make-up of a design, English prefers inherent or
+            built-in before the noun, as in "inherent risks"
       - the: The delay is inherent in the nature of the problem.
         syns:
           - intrinsic
@@ -1425,7 +1420,7 @@ words:
             = worth a thing has by its own nature, so it takes "intrinsic to + noun"
             or "intrinsic value"; teamwork is a part added to a project, not a worth
             it owns
-      - the: Exercise is an integral part of a healthy life.
+      - the: Exercise is one of the integral parts of a healthy life.
         syns:
           - essential
           - vital
@@ -1434,7 +1429,7 @@ words:
             = worth a thing has by its own nature, so it needs "intrinsic to + noun"
             or "intrinsic value"; exercise is a part you add to a life, not a worth
             it owns
-      - the: She is an integral member of the team.
+      - the: She is one of the integral members of the team.
         syns:
           - indispensable
           - essential
@@ -1697,7 +1692,7 @@ words:
             = twisted and hard to unpick, and it normally takes an abstract noun: a
             process, an argument, a system; a mechanism or a pattern is intricate,
             not convoluted
-      - the: She drew an intricate pattern.
+      - the: She drew intricate patterns.
         syns:
           - elaborate
           - detailed
@@ -1803,9 +1798,9 @@ words:
             nature is not up for debate, so nothing is being faked here
     syn_notes:
       inherent: an inseparable part, "inherent in + noun"
-      innate: inborn, said of people and animals
+      innate: inborn
       natural: arising from the thing itself, not imposed
-      inbuilt: built into a design or machine
+      inbuilt: built-in, written as one word
       genuine: real and not pretended
     syn_near:
       - integral

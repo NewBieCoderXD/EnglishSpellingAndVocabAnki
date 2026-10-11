@@ -162,8 +162,11 @@ words:
       - the: The medicine is good at treating the infection.
         syns:
           - effective
-          - beneficial
         avoid:
+          beneficial: >-
+            = good for someone, taking "beneficial for/to" ("beneficial for your
+            health"); the frame here is "good at + -ing", which pairs with
+            effective, and "beneficial at treating" is not idiomatic
           advantageous: >-
             = giving you a better position than an alternative, so the frame is
             "advantageous to + -ing" or "advantageous for + noun"; a medicine has no

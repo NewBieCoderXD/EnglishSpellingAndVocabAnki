@@ -8,9 +8,9 @@ id: "{{#if ../syn_id}}synv2-{{../syn_id}}-{{n}}{{else}}synv2-{{../word}}-{{n}}{{
 
 <div class="w">{{../word}} <span class="pos">{{../syn_pos}}</span></div>
 
-<p>{{underline(the, ../word)}}</p>
+<p>{{underline(the, fallback(collocation, ../word))}}</p>
 
-<div class="hint">Replace <u>{{../word}}</u> with <b>{{../syn_pos}}</b> synonym(s) that fit <b>this</b> context — any accepted answer counts.</div>
+<div class="hint">Replace <u>{{fallback(collocation, ../word)}}</u> with <b>{{../syn_pos}}</b> synonym(s) that fit <b>this</b> context — any accepted answer counts.</div>
 
 ---
 
@@ -24,15 +24,15 @@ id: "{{#if ../syn_id}}synv2-{{../syn_id}}-{{n}}{{else}}synv2-{{../word}}-{{n}}{{
 
 <div class="pos">{{../syn_pos}}</div>
 
-<p class="slot">{{replace(the, ../word, "__________")}}</p>
+<p class="slot">{{replace(the, fallback(collocation, ../word), "__________")}}</p>
 
 <div class="lbl">Fits this sentence</div>
 
 <p class="fits">{{#each syns}}<span class="it"><b>{{this}}</b> <small>{{lookup(../../syn_notes, this)}}</small></span>{{/each}}</p>
 
-{{#if merge(without(../synonyms, syns, types), ../syn_near, ../avoid)}}<div class="lbl">Not this sentence</div>
+{{#if merge(without(../synonyms, syns, types, syns_heads), ../syn_near, ../avoid)}}<div class="lbl">Not this sentence</div>
 
-<p class="nufit">{{#each merge(without(../synonyms, syns, types), ../syn_near, ../avoid)}}<span class="it"><span class="no"><b>{{this}}</b></span> <small>{{#if lookup(../avoid, this)}}{{lookup(../avoid, this)}}{{else}}{{lookup(../../syn_avoid, this)}}{{/if}}</small></span>{{/each}}</p>
+<p class="nufit">{{#each merge(without(../synonyms, syns, types, syns_heads), ../syn_near, ../avoid)}}<span class="it"><span class="no"><b>{{this}}</b></span> <small>{{#if lookup(../avoid, this)}}{{lookup(../avoid, this)}}{{else}}{{lookup(../../syn_avoid, this)}}{{/if}}</small></span>{{/each}}</p>
 {{/if}}
 
 {{#if ../syn_nuance}}<div class="nuance">{{../syn_nuance}}</div>

@@ -63,7 +63,7 @@ words:
     syn_pos: adjective
     syn_example: A tentative agreement / estimate — agreed or stated, but not final.
     syn_examples:
-      - the: We reached a tentative agreement on the new deadline.
+      - the: The agreement on the new deadline was tentative.
         syns:
           - provisional
           - preliminary
@@ -207,8 +207,13 @@ words:
       - the: They plan to transform the old factory into flats.
         syns:
           - convert
-          - renovate
           - change
+        avoid:
+          renovate: >-
+            = to repair and modernise a building so it is in good condition again,
+            not to give it a new use; it takes the old factory as its object, but
+            renovate the old factory into flats is not idiomatic, since renovate
+            does not take an into phrase
       - the: We need to transform the way we work.
         syns:
           - change
@@ -311,7 +316,6 @@ words:
     syn_examples:
       - the: The signal is designed to transmit over long distances.
         syns:
-          - send
           - transfer
           - broadcast
         avoid:

@@ -314,7 +314,7 @@ words:
     syn_pos: adjective
     syn_example: A formidable / daunting / imposing obstacle.
     syn_examples:
-      - the: They face a formidable challenge.
+      - the: They face formidable challenges.
         syns:
           - daunting
           - challenging
@@ -580,7 +580,7 @@ words:
     syn_notes:
       pointless: having no purpose
       useless: no use
-      vain: pointless, no result
+      vain: pointless, no result (formal/literary)
       hopeless: offering no hope
       ineffective: not achieving an effect
     syn_near:
