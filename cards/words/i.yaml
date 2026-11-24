@@ -847,19 +847,21 @@ words:
       - upsurge
       - uptick
     syn_pos: noun
-    syn_example: '"There was a sharp rise in sales" — noun usage: the + rise/surge/uptick.'
+    syn_example: '"There was a sharp rise in sales" — noun usage: the + rise.'
     syn_id: increase-noun
     syn_examples:
       - the: There has been a sharp increase in prices.
         syns:
           - rise
-          - surge
-          - uptick
         avoid:
+          uptick: >-
+            = a small positive turn, so "a sharp uptick" contradicts itself: sharp
+            says the rise is large and uptick says it is small; "a modest uptick"
+            is the natural frame
           growth: >-
-            = a continuous rise in size, the word for population or the economy's
-            long trend, so it takes "growth in population"; "a sharp growth in
-            prices" implies a slow build-up, not one recent jump
+            = a gradual rise in size, the word for population or a steady trend such
+            as growth in sales, so it takes "growth in population"; "a sharp growth
+            in prices" implies a slow build-up, not one recent jump
           upsurge: >-
             = a sudden upward jump in a level, usually "an upsurge in demand"; it is
             wordy beside "a sharp increase in prices" and the sentence already
@@ -874,18 +876,15 @@ words:
           - uptick
           - rise
           - surge
+          - growth
         avoid:
-          growth: >-
-            = a continuous rise in size over years, so it collocates with "growth in
-            population" or a sector's growth, not one quarter's figure; "a growth in
-            sales this quarter" is not how a report speaks
           upsurge: >-
             = a sudden jump in a level, formally "an upsurge in demand"; too wordy
             for the plain "an increase in sales", and a quarter's result is not a
             sudden leap
     syn_notes:
       rise: the act of rising
-      growth: a continuous increase
+      growth: a gradual increase
       surge: a sudden big increase
       upsurge: a sudden jump in level
       uptick: a small improvement in a trend
@@ -897,13 +896,13 @@ words:
       - hike
     syn_avoid:
       growth: >-
-        = a continuous rise in size or amount, which takes growth in population
-        and fits the steady frame; it means the scale is increasing, not that a
-        particular value has risen in a short report.
+        = a gradual rise in size or amount, which takes growth in population or
+        growth in sales and fits a steady trend; it does not fit a sharp jump in
+        prices, where the increase is sudden rather than built up over time.
       surge: >-
-        = a sudden large jump, so it cannot carry the steady in a steady increase
-        in population; an increase in sales this quarter is a neutral report, not
-        a spike, although a surge in sales is good English.
+        = a sudden large jump, already sharp in itself, so "a sharp surge in prices"
+        doubles up; it is also too sudden for the steady increase in population,
+        although "a surge in sales" is good English.
       upsurge: >-
         = a sudden upward movement in a level, and it takes an upsurge in demand;
         too dramatic and too wordy for the neutral an increase in sales, and the
@@ -934,9 +933,10 @@ words:
         increase in sales this quarter.
     syn_nuance: >-
       All are countables for a higher level, differing in size and speed. Rise is
-      neutral, growth suits a long process in size or number, surge and upsurge
-      need a sudden jump, and uptick is a small positive turn, so a sharp increase
-      takes rise, surge or uptick, a steady increase takes growth.
+      neutral, growth suits a steady rise in size or number, including sales,
+      surge and upsurge are already sudden and large, and uptick is a small
+      positive turn, so a sharp increase takes rise, a steady increase takes
+      growth, and a modest one takes an uptick.
     components:
       - synonyms
   - word: indicate
