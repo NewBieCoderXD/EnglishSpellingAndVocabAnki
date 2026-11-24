@@ -40,6 +40,7 @@ words:
       - the: They have vast amounts of data.
         syns:
           - huge
+          - immense
           - massive
           - extensive
           - enormous
@@ -56,10 +57,6 @@ words:
       - substantial
       - boundless
     syn_avoid:
-      immense: >-
-        = immeasurably large, and the natural word before a concrete noun such as
-        an area; an immense amount of data is possible English but reads dated
-        beside a huge or massive amount
       massive: >-
         = enormous in bulk and solid in weight, so it wants something that has
         mass, such as a rock or a data set; a vast area is a surface, not a weight

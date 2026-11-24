@@ -128,19 +128,22 @@ words:
       - the: The committee is expected to recommend the new plan.
         syns:
           - endorse
-          - propose
         avoid:
+          propose: >-
+            = to put a plan forward as its author, so "propose the new plan" means
+            the committee came up with it; "recommend the new plan" backs a plan
+            already on the table, which is the frame here
           advise: >-
             = to tell someone what to do, so it needs a hearer to advise ("advise
-            the team"); a committee advises nobody, and its report runs "endorse" or
-            "propose the plan"
+            the team"); a committee advises nobody, and its report runs "endorse
+            the plan"
           counsel: >-
             = to give serious, professional advice to a person, as in "counsel a
             patient"; a committee cannot counsel, and the plan is put forward rather
             than advised
           suggest: >-
-            = to put an idea forward tentatively; a committee's report formally puts
-            forward a plan, so the frame is "propose" or "endorse the plan"
+            = to put an idea forward tentatively; a committee's report formally
+            backs an existing plan, so the frame is "endorse the plan"
     syn_notes:
       suggest: mention as an idea
       advise: recommend with authority
@@ -166,9 +169,10 @@ words:
         patient" or "counsel him to seek help"; it takes a person rather than an
         activity, so nothing here can counsel trying the food
       propose: >-
-        = to table a plan or motion for others to accept ("propose a motion");
-        that is the frame in the third sentence, but beside a doctor's advice it
-        suggests a meeting rather than guidance to a patient
+        = to put a plan or motion forward as its author ("propose a motion"), which
+        is why "propose the new plan" suggests the committee invented it while
+        "recommend the new plan" backs one already on the table; beside a doctor's
+        advice it suggests a meeting rather than guidance to a patient
       endorse: >-
         = to lend public, official support, as a politician backs a policy or a
         star promotes a brand; nobody endorses a dish or an exercise routine
@@ -193,8 +197,8 @@ words:
       These all point someone towards an action, but the frame decides which.
       Recommend is the neutral verb and takes a gerund ("I recommend trying it"),
       advise and counsel need a hearer ("counsel a patient"), suggest offers a
-      possibility, propose tables a plan for a meeting, and endorse lends public
-      support to a product.
+      possibility, propose originates a plan rather than backing one already on
+      the table, and endorse lends public support to a product.
     components:
       - spelling
       - definitions

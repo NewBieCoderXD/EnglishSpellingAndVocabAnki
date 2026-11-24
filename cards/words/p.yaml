@@ -188,10 +188,15 @@ words:
     syn_examples:
       - the: She offered a plausible explanation.
         syns:
-          - credible
+          - likely
           - believable
           - reasonable
           - convincing
+        avoid:
+          credible: >-
+            = believable because the source is trustworthy, so it fits a witness
+            or an account; "a credible explanation" rates who gave it, while
+            "a plausible explanation" fits the facts, which is the frame here
       - the: There is a plausible link between the two events.
         syns:
           - likely
@@ -209,14 +214,11 @@ words:
       - logical
       - tenable
     syn_avoid:
-      likely: >-
-        = probable, and it wants "to + verb" or a noun such as "the likely cause";
-        an explanation is not likely but true or false, whereas "a likely link
-        between events" is correct
       credible: >-
-        = believable because the source is trustworthy, so it judges a person or a
-        story; a link between two events is judged on the evidence, not on who
-        describes it
+        = believable because the source is trustworthy, so it judges a witness, a
+        story or an account rather than how well a claim fits the facts; "a credible
+        explanation" rates the person giving it, and a link between two events is
+        judged on the evidence, not on who describes it
       convincing: >-
         = so persuasive that it settles the question, the frame of "a convincing
         argument or witness"; a suspected link between events is only reasonable
@@ -237,10 +239,11 @@ words:
         its truth
     syn_nuance: >-
       All five say a statement can be accepted, but they grade how far. Plausible
-      means it fits the facts and could be true, so it is the default hedge.
-      Credible and convincing judge the source, likely grades probability and
-      takes "likely to + verb", reasonable rates the judgement itself, and
-      possible admits far more than plausible does.
+      means it fits the facts and could be true, so it is the default hedge. Likely
+      grades probability and fits both "a likely explanation" and "a likely link",
+      credible judges the trustworthiness of the source and convincing the strength
+      of the case, reasonable rates the judgement itself, and possible admits far
+      more than plausible does.
     components:
       - spelling
       - definitions
