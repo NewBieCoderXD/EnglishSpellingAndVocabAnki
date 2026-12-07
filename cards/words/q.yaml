@@ -28,13 +28,16 @@ words:
       - the: The city was placed under quarantine.
         syns:
           - lockdown
-          - isolation
           - confinement
         avoid:
+          isolation: >-
+            = separation of a person or a group from others, so "placed under
+            isolation" reads as the city itself being cut off; a citywide order is
+            a "lockdown", and an individual case is "isolated"
           detention: >-
             = punishment for an offence, and it takes a person, so the frame is "in
             detention", never "under detention"; a city is held under "lockdown" or
-            "isolation"
+            "confinement"
     syn_notes:
       isolation: separation from others
       seclusion: being alone or withdrawn

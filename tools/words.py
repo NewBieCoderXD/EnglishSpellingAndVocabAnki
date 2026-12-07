@@ -144,6 +144,18 @@ def cmd_check(args):
                         problems.append(f"{word}: accepted {syn!r} has no syn_notes gloss")
                 avoid.update(ctx_avoid)
                 accepted = set(syns) | set(ctx.get("types") or [])
+                overlap_near = accepted & set(near)
+                if overlap_near:
+                    problems.append(
+                        f"{word}: accepted in a context but also in syn_near: "
+                        f"{', '.join(sorted(overlap_near))}"
+                    )
+                overlap_ctx_avoid = accepted & set(ctx_avoid)
+                if overlap_ctx_avoid:
+                    problems.append(
+                        f"{word}: accepted in a context but also in that context's avoid: "
+                        f"{', '.join(sorted(overlap_ctx_avoid))}"
+                    )
                 accepted_heads = {s.split()[0] for s in accepted if s.split()}
                 accepted_heads |= set(ctx.get("syns_heads") or [])
                 for syn in record.get("synonyms") or []:

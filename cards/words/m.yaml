@@ -118,8 +118,11 @@ words:
       - the: Many studies support this conclusion.
         syns:
           - numerous
-          - countless
         avoid:
+          countless: >-
+            = too many to count, which is emphatic and not always literally true;
+            "countless studies" is grammatical, but it overstates the plain count of
+            "many studies" in a measured claim
           a wide range of: >-
             = a broad, varied selection, and it needs a countable plural (a wide
             range of activities); the frame is "Many studies support + noun", where
@@ -162,10 +165,6 @@ words:
       - lots of
       - various
     syn_avoid:
-      countless: >-
-        = too many to count, which is emphatic and not always literally true;
-        'countless activities' is grammatical, but it overstates the plain
-        count of 'many activities' or 'many studies'
       plenty of: >-
         = a large amount, informal for study English; plenty of studies is
         grammatical but too chatty for Many studies support this conclusion, where

@@ -316,9 +316,12 @@ words:
     syn_examples:
       - the: The signal is designed to transmit over long distances.
         syns:
-          - transfer
           - broadcast
         avoid:
+          transfer: >-
+            = to move something from one holder to another, normally with an object
+            ("transfer the signal"); with no object, "transfer over long
+            distances" reads oddly
           convey: >-
             = to carry an idea, a feeling or a message in words, so its object must
             be a meaning; here the verb takes no object at all, only over long

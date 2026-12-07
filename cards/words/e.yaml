@@ -962,6 +962,7 @@ words:
       - clear
       - plain
       - noticeable
+      - visible
     syn_pos: adjective
     syn_example: It was evident / apparent / obvious from the data.
     syn_examples:
@@ -974,17 +975,22 @@ words:
       - the: The improvement was evident in the latest figures.
         syns:
           - noticeable
-          - plain
           - clear
           - apparent
+          - visible
+        avoid:
+          plain: >-
+            = clear and easy to see, but with an improvement and only an "in"
+            phrase it can read as ordinary or unremarkable; clear or apparent
+            fit the figures frame
     syn_notes:
       obvious: impossible to miss
       apparent: clearly visible
       clear: free from doubt
       plain: obviously simple to see
       noticeable: attracting attention
+      visible: able to be seen
     syn_near:
-      - visible
       - manifest
       - conspicuous
       - undeniable
@@ -999,8 +1005,9 @@ words:
         measured claim in "the improvement was obvious in the latest figures",
         which only says the change shows
       visible: >-
-        = able to be seen, a physical and visual word: it modifies a thing, as in
-        "visible in the figures", and it will not carry "it was visible that ..."
+        = able to be seen, so it fits "visible in the figures", but it needs
+        something the eye or the data can show: "it was visible that she was tired"
+        is not the frame
       manifest: >-
         = plainly visible, in a formal or literary register, as in 'it was
         manifest that she was tired'; that is correct English, but too formal
@@ -1017,10 +1024,11 @@ words:
         process", but a tired person is not transparent, so it reads oddly after
         "it was"
     syn_nuance: >-
-      All five describe something a reader can see for themselves, but they differ
-      in volume. Clear, plain and apparent stay quiet and suit a clause, obvious
-      announces that nothing could be missed, and noticeable points to the size of
-      a change, as in "a noticeable improvement in the figures".
+      All six describe something a reader can see for themselves, but they differ
+      in volume and frame. Clear, plain and apparent stay quiet and suit a clause,
+      obvious announces that nothing could be missed, noticeable points to the
+      size of a change, and visible needs something the eye or data can show, as
+      in "visible in the figures".
     components:
       - spelling
       - definitions
@@ -1045,11 +1053,7 @@ words:
           - worsen
           - compound
           - aggravate
-        avoid:
-          intensify: >-
-            = to increase something in degree, and it fits "intensify existing
-            inequalities"; it is rejected for "the problem", an all-or-nothing state
-            with no scale to make more intense
+          - intensify
       - the: The pandemic may exacerbate existing inequalities.
         syns:
           - intensify
@@ -1064,11 +1068,8 @@ words:
         syns:
           - worsen
           - aggravate
+          - intensify
         avoid:
-          intensify: >-
-            = to raise something in degree, which suits "intensify existing
-            inequalities"; illness is a state, not a scale, so "intensify long-term
-            health problems" asks for more severity, not more illness
           compound: >-
             = to make worse by adding a further cause; one agent should name one
             worsening, and "can compound long-term health problems" implies diet
@@ -1089,10 +1090,6 @@ words:
         = to make worse by adding a further cause, which fits "can compound the
         problem"; it is rejected with "inequalities" and "health problems", where
         the verb should name a single worsening agent
-      intensify: >-
-        = to increase something in degree, and it fits "intensify existing
-        inequalities"; it is rejected for "the problem" and "health problems",
-        states that are already absolute
       exasperate: >-
         = to annoy a person deeply, always with a person as object, as in "she was
         exasperated by the delay"; the slots here take a problem or a condition

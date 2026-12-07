@@ -17,9 +17,14 @@ words:
     syn_examples:
       - the: The firm took on a heavy liability.
         syns:
-          - debt
           - obligation
-          - burden
+        avoid:
+          debt: >-
+            = money owed and repayable, so "took on a heavy debt" is about borrowing
+            rather than the legal or financial claim a liability names
+          burden: >-
+            = a heavy load of any kind, physical or emotional, so "a heavy burden"
+            loses the legal claim the firm took on
       - the: He accepted full liability for the accident.
         syns:
           - responsibility
@@ -43,20 +48,20 @@ words:
     syn_avoid:
       responsibility: >-
         = a moral or practical duty, which takes "for + gerund"; a firm taking on
-        a financial encumbrance is described as taking on debt or obligation, not
-        a responsibility
+        a financial encumbrance is described as taking on an obligation, not a
+        responsibility
       accountability: >-
         = the state of being answerable, and it needs "accountable for + noun";
         "took on accountability" is not idiomatic, though "accepted full
         accountability for the accident" is
       debt: >-
-        = money owed and repayable, which is right for "a heavy debt"; for legal
-        fault you need "liability for the accident", since nobody has yet been
+        = money owed and repayable, which makes a legal claim sound like borrowing;
+        for fault you need "liability for the accident", since nobody has yet been
         paid anything
       burden: >-
-        = a heavy load of any kind, physical or emotional; it works in "a heavy
-        burden" but not after "full", and "the burden of proof" is its own set
-        phrase
+        = a heavy load of any kind, physical or emotional, so it loses the legal or
+        financial claim; it also does not follow "full", and "the burden of proof"
+        is its own set phrase
       risk: >-
         = the chance of loss rather than the loss itself; a risk is something you
         carry or insure, and "a heavy risk" is not an idiom

@@ -115,7 +115,11 @@ words:
         syns:
           - superseded
           - antiquated
-          - archaic
+        avoid:
+          archaic: >-
+            = belonging to an earlier age, the word for language, spelling and
+            custom, not for machinery put out of use; "now archaic" suggests
+            ancient history rather than equipment retired from service
     syn_notes:
       outdated: old-fashioned
       outmoded: no longer fashionable
@@ -130,13 +134,13 @@ words:
       - redundant
     syn_avoid:
       antiquated: >-
-        = too old to be of any practical use, of methods, laws and ideas; it fits
-        the old equipment frame, but skills that have merely been overtaken are
-        outmoded, not antiquated
+        = judged too old for practical use, formal and disapproving; it fits old
+        equipment but means hopelessly dated, not out of service like obsolete;
+        skills merely overtaken are outmoded
       archaic: >-
-        = belonging to the distant past, used of language, spelling and custom, as
-        in an archaic spelling; it labels a form that survives, not a skill that
-        has been replaced
+        = belonging to the distant past, used of language, spelling and custom;
+        it labels a form that survives, not a replaced skill or equipment put out
+        of use
       outdated: >-
         = behind the times but still usable, the word for views, fashions and
         information; the equipment frame wants a machine that is out of action,
@@ -164,11 +168,15 @@ words:
         staff made redundant; fine English for jobs and IT systems, but it is a
         workplace term, not a label for skills or equipment
     syn_nuance: >-
-      All mean dropped from current use, but the frame sorts them. Outdated and
-      outmoded sit with skills, ideas and fashions, superseded needs a newer
-      version, as in superseded by X, antiquated judges something too old to be of
-      use, and archaic belongs to language, spelling and custom, as in an archaic
-      spelling.
+      Both frames say something has been dropped from current use, but they take
+      different synonyms. For skills, outdated and outmoded are natural, and
+      superseded works when a newer version has taken over. For equipment,
+      superseded points at the replacement, as in "superseded by a newer model",
+      while antiquated is the looser, more formal choice: it judges the gear too
+      old to be of practical use but does not say it has been switched off, which
+      is what obsolete does. Archaic is out in both frames: it names a form that
+      survives from an earlier age and belongs to language, spelling and custom,
+      as in an archaic spelling, not gear that has been retired or replaced.
     components:
       - spelling
       - definitions

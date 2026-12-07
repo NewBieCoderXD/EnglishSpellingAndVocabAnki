@@ -132,9 +132,16 @@ words:
           - compensation
       - the: The contract ended after a lengthy severance.
         syns:
-          - termination
           - separation
-          - dismissal
+        avoid:
+          termination: >-
+            = the formal ending of a contract, but "lengthy" measures a span, so
+            you say "a lengthy termination process" or "lengthy termination
+            notice"; a bare "lengthy termination" is not idiomatic
+          dismissal: >-
+            = firing an employee, not ending a contract, and it names a single
+            act: "dismissal proceedings" can be lengthy, but "a lengthy
+            dismissal" cannot
     syn_notes:
       termination: the ending of employment
       dismissal: being fired
@@ -184,8 +191,10 @@ words:
     syn_nuance: >-
       Severance covers the money and the ending in one word, and it splits two
       ways. For a job it is the payment, so "a severance package or payment" goes
-      with redundancy and compensation. For a contract it is the act of ending, so
-      "a lengthy severance" goes with termination, dismissal and separation.
+      with redundancy and compensation. For a contract it is the act of ending,
+      so "severance of the agreement" goes with termination, but "lengthy" needs
+      a span: it fits separation, while termination and dismissal only take
+      "lengthy" with a process noun.
     components:
       - spelling
       - definitions

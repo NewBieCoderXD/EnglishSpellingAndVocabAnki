@@ -370,8 +370,15 @@ words:
       - the: Pollution control is imperative.
         syns:
           - essential
-          - mandatory
-          - required
+        avoid:
+          mandatory: >-
+            = laid down by a rule or statute, so it needs an enforceable source:
+            "pollution control is mandatory" would claim the field is imposed by
+            law, where the sentence is a judgement that it is essential
+          required: >-
+            = needed or formally asked for, with no sense of a near duty: "pollution
+            control is required" merely states a demand without saying why it
+            matters
     syn_notes:
       essential: absolutely necessary
       vital: critically important
@@ -394,8 +401,7 @@ words:
         field of policy
       mandatory: >-
         = laid down by a rule, statute or contract, so it needs an enforceable
-        source: it can pass with pollution control, but nobody is forcing our
-        decision to act
+        source: nobody is forcing our decision to act
       required: >-
         = needed or formally asked for, with no sense of a near duty: "it is
         required that we act now" merely states a need, where the frame demands
@@ -614,6 +620,7 @@ words:
       - vital
       - essential
       - key
+      - imperative
     syn_pos: adjective
     syn_example: Instead of "very important", write "crucial" / "vital" in essays.
     syn_id: important
@@ -623,6 +630,7 @@ words:
           - crucial
           - vital
           - essential
+          - imperative
       - the: Diet is important in heart disease.
         syns:
           - significant
@@ -634,6 +642,7 @@ words:
       vital: essential for life
       essential: absolutely necessary
       key: central, most important
+      imperative: absolutely necessary, urgent
     syn_near:
       - major
       - notable
@@ -641,6 +650,10 @@ words:
       - prime
       - serious
     syn_avoid:
+      imperative: >-
+        = absolutely necessary, and it takes "it is imperative that" or "imperative
+        to + verb"; it marks urgency, so it does not report a contribution in Diet
+        is important in heart disease
       vital: >-
         = needed to keep something alive or working, so it takes vital to or vital
         for (vital to recovery); too absolute and too biological for the general
@@ -678,11 +691,11 @@ words:
         noun (a serious illness); it is serious that we decide today is not
         idiomatic English.
     syn_nuance: >-
-      Importance is a scale. Crucial, vital and essential say the outcome depends
-      on it, with vital and essential adding that you cannot do without it, so
-      they take it is ___ that we decide. Significant reports a large effect and
-      key names the single most important of a set, which is why both are taken in
-      Diet is ___ in heart disease.
+      Importance is a scale. Crucial, vital, essential and imperative say the
+      outcome depends on it, with imperative adding urgency, so they take it is
+      ___ that we decide. Significant reports a large effect and key names the
+      single most important of a set, which is why both are taken in Diet is ___
+      in heart disease.
     components:
       - synonyms
   - word: imposing
@@ -875,9 +888,12 @@ words:
         syns:
           - uptick
           - rise
-          - surge
           - growth
         avoid:
+          surge: >-
+            = a sudden large jump, so "a modest surge" fights itself: modest says
+            small, surge says sudden and large; "a modest rise" or "a surge in
+            sales" is the natural frame
           upsurge: >-
             = a sudden jump in a level, formally "an upsurge in demand"; too wordy
             for the plain "an increase in sales", and a quarter's result is not a
@@ -901,8 +917,8 @@ words:
         prices, where the increase is sudden rather than built up over time.
       surge: >-
         = a sudden large jump, already sharp in itself, so "a sharp surge in prices"
-        doubles up; it is also too sudden for the steady increase in population,
-        although "a surge in sales" is good English.
+        doubles up, and too sudden for the steady increase in population; "a surge
+        in sales" is fine without an adjective.
       upsurge: >-
         = a sudden upward movement in a level, and it takes an upsurge in demand;
         too dramatic and too wordy for the neutral an increase in sales, and the
@@ -936,7 +952,7 @@ words:
       neutral, growth suits a steady rise in size or number, including sales,
       surge and upsurge are already sudden and large, and uptick is a small
       positive turn, so a sharp increase takes rise, a steady increase takes
-      growth, and a modest one takes an uptick.
+      growth, and a modest one takes rise, growth or uptick, never surge.
     components:
       - synonyms
   - word: indicate

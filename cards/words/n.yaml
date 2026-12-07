@@ -106,11 +106,11 @@ words:
       - mediate
       - settle
     syn_pos: verb
-    syn_example: Negotiate / bargain / settle a deal.
+    syn_example: Negotiate / bargain for / settle a deal.
     syn_examples:
       - the: The union met to negotiate a new contract.
         syns:
-          - bargain
+          - bargain for
           - settle
         avoid:
           arrange: >-
@@ -133,8 +133,9 @@ words:
             = to step in as a third party between two others; the two sides are the
             ones bargaining, and neither can stand between itself and the other
           bargain: >-
-            = to haggle over price or pay, so it needs buyers and sellers; no price
-            or wage is named here, so the two sides are only discussing terms
+            = to haggle over terms, but it needs "bargain for/over something" or
+            "bargain with someone"; the bare verb cannot take "a deal" as its
+            object
       - the: A neutral party helped to negotiate the dispute.
         syns:
           - mediate
@@ -146,11 +147,12 @@ words:
             neutral party can set that meeting up, but not arrange away a dispute,
             which needs "mediate" or "settle"
           bargain: >-
-            = to haggle over price or pay, so it needs buyers and sellers; a neutral
-            party buys and sells nothing, and a dispute is settled, not bargained
-            over
+            = to haggle over terms, but it needs "bargain for/over something" or
+            "bargain with someone"; the bare verb cannot take "the dispute" as its
+            object, and a neutral party is not the one haggling
     syn_notes:
       bargain: haggle over terms
+      bargain for: haggle over terms
       discuss: talk about
       arrange: organize an agreement
       mediate: step in between parties
@@ -162,9 +164,9 @@ words:
       - intervene
     syn_avoid:
       bargain: >-
-        = to haggle over price or pay; it needs buyers and sellers, so it is too
-        small for a union and an employer signing a contract or a neutral party
-        settling a dispute
+        = to haggle over terms, normally "bargain with someone for/over
+        something"; the bare verb does not take a direct object, so it cannot
+        simply replace "negotiate" before "a contract" or "a deal"
       discuss: >-
         = to talk about a subject with no promise of agreement; "met to discuss a
         deal" is fine, but a contract is settled rather than merely raised, and
@@ -199,7 +201,7 @@ words:
         here and implies something was going wrong
     syn_nuance: >-
       Negotiate and mediate both assume two sides working towards terms, but
-      negotiate is the two-sided talk itself, bargain adds haggling over price,
+      negotiate is the two-sided talk itself, bargain adds haggling over terms,
       and settle means the matter is already closed. Discuss reports the talk
       without any promise of terms, while arrange only puts the result in order.
     components:

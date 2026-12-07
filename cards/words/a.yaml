@@ -723,12 +723,14 @@ words:
           - study
           - investigate
           - examine
+          - identify
     syn_notes:
       examine: look closely at
       inspect: check for faults in detail
       study: examine in depth over time
       evaluate: judge value or worth
       investigate: probe systematically for facts or causes
+      identify: pick out and name which causes are at work
     syn_near:
       - assess
       - review
@@ -763,7 +765,8 @@ words:
       verb: analyze takes data, evidence or a whole situation and breaks it into
       parts, study and examine are neutral or in-depth, inspect is a physical
       fault check, evaluate adds a judgement of worth, and investigate implies
-      hunting for causes.
+      hunting for causes. Identify only picks out and names which causes are at
+      work, while analyze takes them apart to explain them.
     components:
       - spelling
       - definitions
@@ -809,9 +812,9 @@ words:
         syns:
           - clear
           - visible
-          - plain
           - obvious
           - evident
+          - plain
     syn_notes:
       obvious: impossible to miss
       evident: clear from evidence

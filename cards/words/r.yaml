@@ -381,11 +381,13 @@ words:
         syns:
           - pertinent
           - applicable
+          - related
       - the: Her experience is directly relevant to the job.
         syns:
           - related
           - germane
           - pertinent
+          - applicable
         avoid:
           apt: >-
             = suited to a purpose, so the pattern is "apt for" or "an apt reply",
@@ -404,19 +406,12 @@ words:
       - suitable
       - useful
     syn_avoid:
-      applicable: >-
-        = can be applied to a given case; it needs a rule, law or system to apply
-        to, so it sits awkwardly beside her experience being relevant to the job
       apt: >-
         = suited to a purpose, and by extension quick-witted; it rates fitness,
         not connection, so it cannot modify the bare noun information
       germane: >-
         = relevant to the point at issue, a formal and slightly bookish word that
         wants a stated topic, as in germane to the discussion
-      related: >-
-        = loosely connected, too weak to replace relevant before a noun; it needs
-        the frame related to + noun, and all related information reads as
-        everything connected to something
       important: >-
         = a learner reaches for it because the two feel alike in speech, but
         importance is about consequence, not about a link to the topic or the
@@ -435,11 +430,11 @@ words:
         informational, with no benefit attached, as when you ask for all relevant
         information
     syn_nuance: >-
-      The family all say connected to the point, but only relevant, pertinent and
-      germane travel as bare adjectives before a noun. Pertinent is the formal
-      word for details, germane wants a stated topic, applicable needs a rule or
-      system, and related and apt weaken or redirect the link when they sit in
-      front of a plain noun such as information.
+      The family all say connected to the point, with relevant, pertinent,
+      applicable, related and germane able to sit before a noun. Pertinent is the
+      formal word for details, germane wants a stated topic, applicable means
+      brought to bear on the case, related is the loose everyday link, and apt
+      rates fitness rather than connection.
     components:
       - spelling
       - definitions

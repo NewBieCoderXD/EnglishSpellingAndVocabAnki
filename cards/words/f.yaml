@@ -317,8 +317,12 @@ words:
       - the: They face formidable challenges.
         syns:
           - daunting
-          - challenging
           - intimidating
+        avoid:
+          challenging: >-
+            = demanding enough to test you, but "challenging challenges" repeats
+            the noun; "formidable challenges" or "challenging tasks" is the
+            natural frame
       - the: The fortress proved formidable.
         syns:
           - imposing
@@ -363,10 +367,10 @@ words:
         whimsical for an argument's challenge or an exam-style obstacle
     syn_nuance: >-
       All of these make you hesitate, but the frame sorts them. A task you have to
-      face takes daunting, challenging or intimidating, while a structure or an
-      opponent you look at takes imposing or awe-inspiring. Formidable is the
-      strongest member and fits both, as in a formidable challenge and a
-      formidable rival.
+      face takes daunting or intimidating, while a structure or an opponent you
+      look at takes imposing or awe-inspiring; challenging fits a task but not
+      "challenging challenges". Formidable is the strongest member and fits both,
+      as in a formidable challenge and a formidable rival.
     components:
       - spelling
       - definitions
