@@ -166,6 +166,7 @@ words:
     synonyms:
       - impending
       - approaching
+      - incoming
       - looming
       - forthcoming
       - near
@@ -184,6 +185,7 @@ words:
       - the: Imminent storms forced the evacuation.
         syns:
           - approaching
+          - incoming
           - looming
           - forthcoming
         avoid:
@@ -194,6 +196,7 @@ words:
     syn_notes:
       impending: about to happen (often bad)
       approaching: coming closer
+      incoming: coming in, about to arrive
       looming: visibly about to happen, worrying
       forthcoming: about to come
       near: close in time
@@ -211,6 +214,10 @@ words:
         = about to be published, issued or announced, so it suits a report, an
         exam or a wedding; job losses are bad tidings rather than a scheduled
         publication
+      incoming: >-
+        = coming in or arriving, and it suits what physically travels towards you,
+        as in incoming flights or an incoming tide; job losses are not on their way
+        to a place, so only the storm frame takes it
       impending: >-
         = about to happen and almost always unwelcome, as in "impending disaster";
         a storm that has not yet arrived is neutral news, so use approaching or
@@ -234,11 +241,11 @@ words:
         = expected or scheduled, the frame of "due on Friday, due to arrive"; it
         fixes a date and carries none of the alarm of an imminent event
     syn_nuance: >-
-      All five place an event just ahead of us, but the tone and the topic differ.
+      All six place an event just ahead of us, but the tone and the topic differ.
       Imminent is neutral and strong, impending is almost always bad, looming adds
-      something visible and threatening and often large in scale, and approaching
-      and forthcoming are calm, with forthcoming fitting things published or
-      announced.
+      something visible and threatening and often large in scale, incoming is
+      literal about what arrives, and approaching and forthcoming are calm, with
+      forthcoming fitting things published or announced.
     components:
       - spelling
       - definitions
