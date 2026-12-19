@@ -319,6 +319,10 @@ words:
           - daunting
           - intimidating
         avoid:
+          awe-inspiring: >-
+            = filling you with wonder and delight, a compliment about beauty or
+            scale: a challenge is met by effort, and awe-inspiring praises it
+            instead of warning that it is hard to overcome
           challenging: >-
             = demanding enough to test you, but "challenging challenges" repeats
             the noun; "formidable challenges" or "challenging tasks" is the
@@ -326,8 +330,12 @@ words:
       - the: The fortress proved formidable.
         syns:
           - imposing
-          - awe-inspiring
           - intimidating
+        avoid:
+          awe-inspiring: >-
+            = filling you with wonder and delight, so it praises beauty or scale;
+            "the fortress proved formidable" says it was hard to overcome, and
+            awe-inspiring turns that into admiration
     syn_notes:
       intimidating: frightening
       daunting: discouraging to face
@@ -340,9 +348,6 @@ words:
       - alarming
       - fearsome
     syn_avoid:
-      awe-inspiring: >-
-        = filling you with wonder, a compliment about beauty or scale: it suits
-        the fortress, but a challenge is something to be met, not admired
       challenging: >-
         = demanding enough to test you, so it describes a task, an opponent or a
         course: a fortress is not something you take on as a task
@@ -368,9 +373,10 @@ words:
     syn_nuance: >-
       All of these make you hesitate, but the frame sorts them. A task you have to
       face takes daunting or intimidating, while a structure or an opponent you
-      look at takes imposing or awe-inspiring; challenging fits a task but not
-      "challenging challenges". Formidable is the strongest member and fits both,
-      as in a formidable challenge and a formidable rival.
+      look at takes imposing, since awe-inspiring praises rather than threatens;
+      challenging fits a task but not "challenging challenges". Formidable is the
+      strongest member and fits both, as in a formidable challenge and a
+      formidable rival.
     components:
       - spelling
       - definitions
