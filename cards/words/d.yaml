@@ -277,6 +277,7 @@ words:
     synonyms:
       - show
       - prove
+      - establish
       - illustrate
       - evidence
       - exhibit
@@ -288,10 +289,14 @@ words:
         syns:
           - show
           - prove
-          - evidence
+          - establish
           - illustrate
           - reveal
         avoid:
+          evidence: >-
+            = to be evidence of, so its subject is the figures or the finding
+            itself, as in "the figures evidence a decline"; a study provides
+            evidence for a link rather than evidencing one
           exhibit: >-
             = to display goods or a specimen in public, so it wants a physical
             object; a clear link is an abstract finding, and the frame takes show
@@ -305,9 +310,10 @@ words:
             thing; the object here is her point, an argument, and a point is shown,
             not exhibited
           evidence: >-
-            = intransitive, meaning to serve as proof, and it suits a figure or a
-            finding as the subject; here it would have to take "her point" as its
-            object. It is accepted in the study frame
+            = to be evidence of, so it takes the figures or the finding as its
+            subject ("the figures evidence a decline"); "her point" is the claim
+            being argued, not the evidence for it, so examples support it rather
+            than evidence it
           prove: >-
             = to establish that a claim is true, and the frame is "prove that ...";
             examples back a point, they do not prove one, and the point is the claim
@@ -318,9 +324,9 @@ words:
           - reveal
         avoid:
           evidence: >-
-            = intransitive, meaning to serve as proof, and a how + clause is not a
-            figure or a finding; it cannot take one as its object, though the study
-            frame takes it
+            = to be evidence of, so it takes the figures or the finding as its
+            subject ("the figures evidence a decline"); a how + clause is not
+            evidence, so the verb cannot take one
           prove: >-
             = to establish that a claim is true; it never takes a how + clause, so
             the frame would have to be "prove that the machine works". It is
@@ -328,6 +334,7 @@ words:
     syn_notes:
       show: make visible
       prove: establish the truth
+      establish: prove a link or claim
       illustrate: explain with examples
       evidence: serve as evidence
       exhibit: display publicly
@@ -337,10 +344,6 @@ words:
       - confirm
       - showcase
     syn_avoid:
-      evidence: >-
-        = intransitive, meaning to serve as proof, and it suits a figure or a
-        finding as the subject: accepted in the study frame, but it cannot take a
-        point or a how + clause as its object
       exhibit: >-
         = to display goods or a specimen in public, so it wants a physical object:
         you can exhibit a machine, but not a "how" clause about how it works
@@ -352,6 +355,10 @@ words:
         = to establish that a claim is true, and it needs a claim as its object:
         examples do not prove a point and prove never takes a how + clause, though
         it fits the link in the study frame
+      establish: >-
+        = to show that a claim or a link is true, and it wants a finding as its
+        object: a study establishes a link, but examples illustrate a point and a
+        how + clause describes a machine, so only the study frame takes it
       reveal: >-
         = to make known something that was hidden or secret; a point you are
         arguing is not a hidden fact, so "reveal her point" is off, where
@@ -371,9 +378,10 @@ words:
     syn_nuance: >-
       Demonstrate is the formal report verb for making a fact or a link clear, and
       it takes a noun, a that + clause or a how + clause. Show is the neutral
-      everyday equivalent. Prove goes further and establishes that a claim is
-      true, illustrate explains a point with examples, exhibit displays goods in
-      public, and evidence is intransitive.
+      everyday equivalent, and establish is its formal partner before a link or a
+      claim. Prove goes further and settles that a claim is true, illustrate
+      explains a point with examples, exhibit displays goods in public, and
+      evidence takes the finding itself as its subject.
     components:
       - spelling
       - definitions
