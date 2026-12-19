@@ -86,12 +86,24 @@ words:
           - universal
           - extensive
           - common
+        avoid:
+          pervasive: >-
+            = spreading through every part of something, so it suits an influence,
+            a smell or a system that runs through a whole; "pervasive support"
+            would say the support fills the whole place, where widespread only
+            reports its reach
       - the: The disease is widespread in rural areas.
         syns:
           - prevalent
           - common
           - rampant
           - extensive
+        avoid:
+          pervasive: >-
+            = spreading through every part of something, so it suits an influence,
+            a smell or a system that runs through a whole; "pervasive in rural
+            areas" says the disease fills the place, where widespread only reports
+            its reach
     syn_notes:
       prevalent: commonly found
       common: often seen
@@ -104,6 +116,7 @@ words:
       - general
       - popular
       - commonplace
+      - pervasive
       - epidemic
     syn_avoid:
       broad: >-
@@ -144,8 +157,9 @@ words:
       Widespread says a thing is found across a whole area or population, and the
       frames are widespread support, widespread in + place, widespread among +
       group. Prevalent and common count frequency, broad measures the size of a
-      group, universal means everyone, rampant adds fast and uncontrolled. Use it
-      for coverage, not approval.
+      group, universal means everyone, rampant adds fast and uncontrolled, and
+      pervasive says something runs through a whole, like an influence or a
+      smell. Use it for coverage, not approval.
     components:
       - spelling
       - definitions
