@@ -530,8 +530,11 @@ words:
         syns:
           - enough
           - adequate
-          - ample
         avoid:
+          ample: >-
+            = more than enough, a word of comfortable surplus; "we have ample
+            funds" says there is money to spare, while the sentence claims only
+            enough to proceed
           satisfactory: >-
             = meeting a standard or expectations, so it is a verdict on quality; we
             have satisfactory funds asks how good the money is, not how much there
@@ -541,6 +544,11 @@ words:
           - adequate
           - satisfactory
           - enough
+        avoid:
+          ample: >-
+            = more than enough for a purpose, a word of surplus; "ample evidence"
+            is possible English but claims a comfortable margin, while the report
+            sentence wants the threshold of enough
       - the: There is sufficient space for everyone.
         syns:
           - enough
@@ -567,10 +575,6 @@ words:
         = good enough for a named purpose, and it needs adequate for or adequate
         to; with space there is no task to be adequate for, so we fall back on
         enough or ample
-      ample: >-
-        = more than enough for a purpose, and the natural word before time and
-        space; ample evidence is possible English but the report sentence wants
-        adequate or enough
       plenty: >-
         = a quantifier that needs of before its noun, so plenty cannot stand where
         sufficient stands before a bare noun; there is plenty of space is the
@@ -599,9 +603,10 @@ words:
     syn_nuance: >-
       Sufficient is a formal adjective that stands before a bare noun, as in
       sufficient funds or sufficient evidence, and it means exactly the amount
-      needed. Enough is the everyday equivalent, ample adds surplus, adequate is
-      tied to a stated purpose, and satisfactory judges quality. Plenty is a
-      quantifier, so it needs of plus its noun.
+      needed. Enough is the everyday equivalent, adequate is tied to a stated
+      purpose, and satisfactory judges quality. Ample adds surplus, so it suits
+      ample time or space but overshoots "enough to proceed", while plenty is a
+      quantifier that needs of plus its noun.
     components:
       - spelling
       - definitions
