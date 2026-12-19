@@ -37,9 +37,9 @@ words:
           - help
         avoid:
           assist: >-
-            = to give help to a person, and it wants a helper, as in "assist in the
-            talks"; the subject here is a system, so "a system assists
-            communication" reads like a machine helping
+            = to give help to a person, so it wants a person as its object, as in
+            "assist a colleague"; the subject here is a system, so "a system
+            assists communication" reads like a machine helping
           streamline: >-
             = to cut waste out of a workflow so it runs faster; communication is not
             a chain of steps to trim, and the frame is "ease communication". It is
@@ -47,8 +47,11 @@ words:
       - the: A mediator was brought in to facilitate the talks.
         syns:
           - help
-          - assist
         avoid:
+          assist: >-
+            = to give help to a person, so it wants a person as its object, as in
+            "assist the parties"; the talks are an activity, and the frame is "help
+            with the talks"
           streamline: >-
             = to cut waste out of a workflow so it runs faster; a mediator's task in
             the talks is not a workflow, and the frame is "help with the talks". It
@@ -66,7 +69,7 @@ words:
           assist: >-
             = to give help to a person, so it needs someone who gives it; the
             subject here is the software and the object a process, and a process
-            cannot be assisted. It is accepted for the mediator
+            cannot be assisted
           enable: >-
             = to make something possible, and it usually takes an infinitive,
             "enable staff to work faster"; with the software as subject, "enable the
@@ -84,10 +87,6 @@ words:
       - simplify
       - foster
     syn_avoid:
-      assist: >-
-        = give help to a person, and it wants a helper, as in "assist in the
-        talks": it is the right word for a mediator, but a system that assists
-        communication reads like a machine helping
       ease: >-
         = to make less difficult, and its object is a task, a burden or a pain: it
         fits "ease the whole process", but a mediator does not ease talks
@@ -120,8 +119,9 @@ words:
     syn_nuance: >-
       All five remove an obstacle, but the object shows what kind. Ease, enable
       and help take an activity, a task or a person, and facilitate suits all
-      three in formal report English. Assist needs a human helper, so it fits a
-      mediator, and streamline implies cutting waste from a workflow.
+      three in formal report English. Assist needs a person as its object, so the
+      talks and a process cannot be assisted, and streamline implies cutting
+      waste from a workflow.
     components:
       - spelling
       - definitions
