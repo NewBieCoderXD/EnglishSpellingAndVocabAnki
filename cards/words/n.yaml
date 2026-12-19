@@ -10,6 +10,7 @@ words:
       - essential
       - vital
       - required
+      - important
       - indispensable
     syn_pos: adjective
     syn_example: '"It is necessary to..." — essential / vital are the stronger IELTS adjectives.'
@@ -24,6 +25,10 @@ words:
             = something you cannot do without at all, and it sits with a person or a
             tool ("an indispensable key"); "necessary to register before the
             deadline" is a rule with a date on it, not a must-have
+          compulsory: >-
+            = forced on you by law, contract or school ("compulsory education");
+            registering by a deadline is a required step, but the sentence does
+            not say an authority imposes it, so the frame of external force fails
       - the: Adequate funding is necessary for the research to continue.
         syns:
           - essential
@@ -34,14 +39,29 @@ words:
             = the one thing you cannot do without ("an indispensable part"); funding
             that "is necessary for the research to continue" can be cut and found
             again, so the work is not impossible without it
+          compulsory: >-
+            = forced on you by law, contract or school ("compulsory education");
+            funding is something the research needs, not a duty an authority
+            imposes, so the frame of external force fails
       - the: Take only necessary luggage on the flight.
         syns:
           - essential
-          - indispensable
+          - important
+        avoid:
+          indispensable: >-
+            = so essential that you cannot manage without it, and it suits a
+            person or a tool, as in "an indispensable key"; luggage on a flight is
+            limited by a rule, and "indispensable luggage" claims the trip would
+            be impossible without it
+          compulsory: >-
+            = forced on you by law, contract or school ("compulsory education");
+            nothing forces the traveller to carry luggage, since the sentence
+            limits how much is taken, so the frame of external force fails
     syn_notes:
       essential: absolutely necessary
       vital: critically important
       required: demanded
+      important: of great significance
       indispensable: cannot do without
     syn_near:
       - compulsory
@@ -50,22 +70,19 @@ words:
       - minimal
       - superfluous
     syn_avoid:
-      indispensable: >-
-        = you cannot do without it at all ("an indispensable tool"); accepted with
-        luggage, but "it is indispensable to register" overstates, since something
-        can be useful without being unavoidable
       required: >-
         = demanded by a rule, a form or a person ("qualifications are required");
         right for registration, but "required funding" and "required luggage"
         suggest an outside rule rather than a speaker's choice
+      important: >-
+        = of great significance, a judgement of value rather than a requirement:
+        it fits luggage that matters, but registering before the deadline and
+        funding research are rules and needs, not things that are merely
+        significant
       vital: >-
         = the whole depends on it, a stronger claim ("vital organs"); it fits
         funding, but not "vital luggage", and for registration it sounds more
         urgent than a plain requirement
-      compulsory: >-
-        = forced on you by law, contract or school ("compulsory education");
-        nothing imposes registration on the traveller, it simply has to be done
-        first, so the frame of external force fails
       feasible: >-
         = possible to do ("it is feasible to register by post"); it answers
         whether something can happen, while necessary answers whether it must, so
@@ -86,8 +103,9 @@ words:
       Necessary, essential and required all fit a thing you cannot do without, but
       indispensable is absolute, vital adds the sense that the whole depends on
       it, and required points to an outside rule. In "it is necessary to + verb"
-      they differ mainly in strength, while with a noun such as luggage only
-      necessary and indispensable read naturally.
+      they differ mainly in strength, and important shifts the claim to
+      significance; with a noun such as luggage essential and important stay
+      close, where indispensable overstates.
     components:
       - spelling
       - definitions
