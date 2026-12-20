@@ -42,38 +42,35 @@ words:
       - rampant
     syn_avoid:
       everywhere: >-
-        = an adverb of place, so it works as "the brand is everywhere"; but "have
-        become everywhere" is not English after become, and the slot before "in
-        modern life" needs an adjective
+        = an adverb of place, as in 'seen everywhere'; it does not work as a
+        predicate adjective after 'become'.
       pervasive: >-
-        = spreading through a place or a system ("pervasive surveillance"); it is
-        fine in the data sentence, but it hints at intrusion, which sits badly
-        with a brand that is merely popular
+        = spreading through a place or a system, as in 'pervasive surveillance';
+        it hints at intrusion, so it does not fit a neutral account of something
+        merely common.
       prevalent: >-
-        = common in a place or at a time ("the disease was prevalent"); very close
-        in sense, but it measures how common a thing is, and "prevalent in the app
-        economy" needs a place after it
+        = common in a place or at a time, as in 'the disease was prevalent'; it
+        measures how common a thing is and takes a place or time phrase after
+        it.
       universal: >-
-        = done, held or understood by everyone ("universal healthcare", "a
-        universal truth"); it applies to all people or all cases, not to the
-        presence of an object, and not everyone owns a smartphone
+        = done, held or understood by everyone, as in 'universal healthcare' or
+        'a universal truth'; it applies to all people or cases rather than the
+        presence of an object.
       global: >-
-        = covering the whole world ("global warming", "the global economy"); it
-        names the scope, not the frequency, so a product can be ubiquitous inside
-        one city and never be global
+        = covering the whole world, as in 'global warming' or 'the global
+        economy'; it names scope rather than frequency.
       endemic: >-
-        = found only in one particular area ("an endemic disease"); it is the
-        opposite of spreading everywhere, so it points at confinement rather than
-        presence across many places
+        = found only in one particular area, as in 'an endemic disease'; it is
+        the opposite of spreading everywhere.
       rampant: >-
         = spreading fast and out of control, as in 'rampant crime'; it is
-        negative or alarming, while this sentence praises how widespread the
-        brand is, so the tone is wrong
+        negative or alarming, unlike the neutral ubiquity of a common thing.
     syn_nuance: >-
-      All of these say a thing is present in many places, but omnipresent and
-      everywhere are absolute, while widespread and prevalent point to a wide area
-      or a high rate. Ubiquitous also suits something that has quietly become
-      normal, so crime is rampant and endemic means found in one area only.
+      These say a thing is present in many places, but omnipresent and
+      everywhere are absolute, while widespread and pervasive point to a wide
+      area or a high rate. Ubiquitous also suits something that has quietly
+      become normal. Rampant is alarming and endemic means found in one area
+      only.
     components:
       - spelling
       - definitions
