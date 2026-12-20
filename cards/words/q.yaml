@@ -51,39 +51,38 @@ words:
       - custody
     syn_avoid:
       detention: >-
-        = punishment for a minor offence, in the fixed frames "in detention" and
-        "a detention centre"; holding travellers or a whole city is a
-        public-health measure, not a penalty, so the register fails
+        = punishment for a minor offence, in the fixed phrases 'in detention'
+        and 'a detention centre'; it names a penalty imposed on a person, not a
+        health precaution applied to people or places.
       lockdown: >-
         = a total restriction on movement for everyone in a place, and it takes
-        "under" ("under lockdown"); individual travellers kept apart are being
-        isolated, not a population shut in
+        'under lockdown'; it describes a population shut in rather than an
+        individual case kept apart.
       seclusion: >-
-        = the deliberate privacy of someone who wants to be alone, often religious
-        or literary; residents under a citywide order are not secluded by choice,
-        and the frame is not "placed under seclusion"
+        = the deliberate privacy of someone who wants to be alone, often
+        religious or literary; it is chosen rather than imposed, and it does not
+        take 'placed under'.
       curfew: >-
-        = a rule to be indoors or off the streets by a set hour ("a night curfew",
-        "under curfew"); it limits the time of day, not contact between people, so
-        it cannot hold travellers apart for infection
+        = a rule to be indoors or off the streets by a set hour, as in 'a night
+        curfew' or 'under curfew'; it limits the time of day, not contact
+        between people.
       embargo: >-
-        = a legal ban on trade or shipping that one state imposes on another ("an
-        embargo on trade"); the point of quarantine is stopping transmission
-        between people, not stopping goods crossing a border
+        = a legal ban on trade or shipping that one state imposes on another, as
+        in 'an embargo on trade'; it stops goods crossing a border, not
+        transmission between people.
       blockade: >-
         = a physical or military barrier stopping people or goods entering a
-        place; it is a stronger, political act than a health precaution, and
-        travellers held at a border are not the blocked party
+        place; it is a stronger, political act than a health precaution.
       custody: >-
-        = the legal holding of a person, in the frames "in police custody" and
-        "taken into custody"; it implies arrest or a dispute over a child, so
-        "kept in custody" loses the health risk entirely
+        = the legal holding of a person, in the phrases 'in police custody' and
+        'taken into custody'; it implies arrest or a dispute over a child rather
+        than a health measure.
     syn_nuance: >-
       All of these mean being kept apart, but quarantine names the health
-      precaution and takes "in" for a person or "under" for a place. Lockdown
+      precaution and takes 'in' for a person or 'under' for a place. Lockdown
       shuts a whole population in, isolation separates a case or group,
-      confinement stresses the restricted space, seclusion is a chosen retreat and
-      detention is a punishment.
+      confinement stresses the restricted space, seclusion is a chosen retreat,
+      and detention is a punishment.
     components:
       - spelling
       - definitions
