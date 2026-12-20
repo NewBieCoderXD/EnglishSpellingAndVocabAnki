@@ -78,42 +78,34 @@ words:
       - apartment
     syn_avoid:
       lodging: >-
-        = rented rooms taken for a short stay, so it fits "accommodation for the
-        homeless" and the city centre, but not the British institutional frame
-        "staff accommodation"
+        = rented rooms for a short stay, so it names temporary paid rooms rather than an
+        institution's or employer's supply of housing.
       quarters: >-
-        = space allotted to a group such as staff or soldiers, and the usual set
-        phrase is "living quarters"; the uncountable noun reads better in "Staff
-        accommodation is available"
+        = space allotted to a group such as staff or soldiers, usually in the set phrase
+        "living quarters", and it names a group's base rather than housing in general.
       residence: >-
-        = the permanent home of a named person or group, which points at status
-        and address rather than beds provided, so it is rejected in "accommodation
-        for the homeless"
+        = the permanent home of a person or group, pointing at status and address rather
+        than beds provided.
       shelter: >-
-        = a safe covered place, which adds protection rather than simply somewhere
-        to live, so it serves "shelter for the homeless" but not the price of
-        "accommodation in the city centre"
+        = a safe covered place, which adds protection to simply having somewhere to live.
       accommodate: >-
-        = the verb behind the noun, as in "hotels accommodate 500 guests"; the
-        card needs the noun naming the beds or rooms provided, not the act of
-        providing them
+        = the verb behind the noun, about providing rooms rather than the rooms
+        themselves.
       reside: >-
-        = to live in a place, a verb about the person, so it goes in "she resides
-        in Rome"; here the slots want the housing itself, not its occupant
+        = to live in a place, a verb about the occupant rather than the housing.
       amenities: >-
-        = the services and facilities of a place, such as a gym or a shop, so it
-        says nothing about how many beds or rooms exist for rent
+        = the services and facilities of a place, such as a gym or shop, not the number of
+        beds or rooms available.
       hospitality: >-
-        = a friendly welcome and food offered to guests, an attitude rather than a
-        supply of rooms, and the opposite of accommodation priced by the night
+        = a friendly welcome and food offered to guests, an attitude rather than a supply
+        of rooms.
       apartment: >-
-        = one self-contained flat, a single countable unit in American English
-        (flat in British), where accommodation is the housing available in general
-        and is uncountable
+        = one self-contained flat, a single countable unit in American English (flat in
+        British), where accommodation is the uncountable housing available in general.
     syn_nuance: >-
-      All of these name somewhere to live, but the frame decides which fits:
-      accommodation is the general uncountable word for the beds and rooms
-      available, housing is the stock of homes, quarters is space allotted to
+      All of these name somewhere to live, but the kind of place decides which fits:
+      accommodation is the general uncountable word for beds and rooms available,
+      housing is the stock of homes, quarters is space allotted to a group such as
       staff or soldiers, lodging is rented rooms for visitors, shelter adds
       protection, and residence marks a permanent home.
     components:
@@ -215,35 +207,33 @@ words:
       - right
     syn_avoid:
       exact: >-
-        = exactly right down to the last figure, which suits "the figures were
-        exact"; for "accurate details of the events" it suggests a word-for-word
-        copy rather than a clear account
+        = exactly right down to the last figure, which suits data or measurements; for a
+        general account of events it can suggest a word-for-word copy rather than a
+        clear narrative.
       faithful: >-
-        = true to an original, so it needs "a faithful copy, translation or
-        summary"; the figures are data rather than a rendering, though "a faithful
-        account of the events" is natural
+        = true to an original, so it needs a copy, translation, summary or account rather
+        than raw data.
       "true": >-
-        = factually right, and it works best with a that-clause or "true to +
-        noun"; as a bare adjective before figures or details it is clumsy
+        = factually right, and it works best with a that-clause or "true to + noun"
+        rather than as a bare adjective before a count noun.
       sound: >-
-        = in good condition, as in "a sound argument or a sound structure"; it
-        evaluates a judgement rather than measuring a figure
+        = in good condition, as in "a sound argument or structure"; it evaluates a
+        judgement rather than the correctness of a figure.
       reliable: >-
-        = dependable over time, the frame of "a reliable source or method"; a
-        one-off figure can be accurate or wrong, but calling it reliable asks a
-        different question
+        = dependable over time, as in "a reliable source or method"; it asks a different
+        question from whether one figure is correct.
       valid: >-
-        = legally or logically acceptable, the frame of "a valid argument, claim
-        or permit"; it judges standing, not the correctness of a number
+        = legally or logically acceptable, as in "a valid argument, claim or permit"; it
+        judges standing rather than the correctness of a number.
       right: >-
-        = correct in everyday speech, as in "the right answer"; it is too informal
-        for a technical or academic context such as a data report
+        = correct in everyday speech, as in "the right answer"; it is too informal for
+        technical or academic reporting.
     syn_nuance: >-
-      All five mean free from error but they grade it: accurate and correct = no
-      mistakes, exact = right to the last figure, precise = fine-grained detail,
-      faithful = true to an original or a retelling, true = factually so, wanting
-      a that-clause or "true to". Use exact for numbers, faithful for a version or
-      translation.
+      All of these mean free from error but they grade it: accurate and correct mean no
+      mistakes, exact means right to the last figure, precise means fine-grained
+      detail, faithful means true to an original or a retelling, and true means
+      factually so, usually with a that-clause or "true to". Exact suits numbers,
+      faithful suits a version or translation.
     components:
       - spelling
       - definitions
@@ -293,38 +283,35 @@ words:
       - execute
     syn_avoid:
       realize: >-
-        = make a long-held dream real; it does not take a measurable target, and
-        in US English it also means to become aware of something
+        = make a long-held dream real; it does not take a measurable target, and in US
+        English it can also mean to become aware of something.
       fulfil: >-
-        = satisfy a promise, a role or a potential; the target here is a measured
-        figure nobody promised, so the frame points elsewhere
+        = satisfy a promise, role or potential rather than hit a measured figure.
       attain: >-
-        = arrive at a level by age, status or slow progress; fine with a target,
-        but the deck gives this lifelong-ambition frame to realize and fulfil
+        = arrive at a level by age, status or slow progress, so it fits measurable levels
+        better than a dream of a way of life.
       accomplish: >-
-        = finish a task that has actually been carried out; it fits a goal, though
-        the deck reserves it for completed effort, not for a wish to live abroad
+        = finish a task that has actually been carried out, so it suits completed effort
+        rather than a hoped-for ambition.
       reach: >-
-        = get to a point by moving toward it step by step; natural with targets,
-        but 'reach his ambition of living abroad' fights the sense of progress
+        = get to a point by moving toward it step by step, so it suits a concrete target
+        better than a vague ambition.
       acquire: >-
-        = get something you did not previously have, like a skill or a degree;
-        goals are reached, not picked up, so the verb is wrong here
+        = get something you did not previously have, like a skill or a degree; goals are
+        reached rather than picked up.
       obtain: >-
-        = get a document, a permit or a post by asking for it; it takes something
-        you can apply for, never a goal or a target
+        = get a document, permit or post by asking for it, never a goal or target.
       secure: >-
-        = lock in a job, a contract or a grant against rivals; a firm is offered a
-        job, it does not secure one, so the collocation fails
+        = lock in a job, contract or grant against rivals, not a goal someone merely
+        hopes for.
       execute: >-
-        = carry out a plan, a contract or an order; an ambition is achieved
-        rather than carried out, and 'execute a goal' is not idiomatic English
+        = carry out a plan, contract or order, not an ambition.
     syn_nuance: >-
-      All of these name reaching an intended result, but the object decides which
-      is idiomatic: accomplish is a task finished by effort, attain is a level
-      reached with time, reach is a target approached step by step, realize is a
-      dream made real, fulfil is a promise satisfied. Only reach, attain and
-      accomplish collocate with a measured target.
+      All of these name reaching an intended result, but the kind of result decides
+      which is idiomatic: accomplish is a task finished by effort, attain is a level
+      reached with time, reach is a target approached step by step, realize is a dream
+      made real, and fulfil is a promise satisfied. Reach, attain and accomplish suit a
+      measured target.
     components:
       - spelling
       - definitions
@@ -443,37 +430,32 @@ words:
       - unhealthy
     syn_avoid:
       detrimental: >-
-        = formal, and it most naturally takes "to" or an "effects" frame
-        ("detrimental to health", "detrimental effects"); with the bare noun
-        "economic conditions" the natural modifier is adverse or unfavourable
+        = formal, and it most naturally takes "to" or modifies "effects" or "impact";
+        before a plain noun such as conditions it sounds less natural than adverse or
+        unfavourable.
       unfavourable: >-
-        = merely not to one's advantage, the usual word for conditions, odds or
-        weather, so it is rejected with "side effects" and with "effects on the
-        environment"
+        = merely not to one's advantage, the usual word for conditions, odds or weather;
+        it is too weak for effects that mean actual harm.
       harm: >-
-        = the noun, as in "there is little harm in", or the verb "the drug harms
-        patients"; the slot here sits between "few" and "side effects" and wants
-        an adjective
+        = the noun or the verb, not the adjective needed before "effects" or
+        "conditions".
       deteriorate: >-
-        = to get worse, intransitive and about the condition itself, as in "her
-        health deteriorated"; it cannot modify "side effects" or "conditions"
+        = to get worse, intransitive and about the condition itself; it cannot modify a
+        noun such as effects or conditions.
       undesirable: >-
-        = unwanted but not necessarily harmful, so it is too weak for drug
-        reactions that damage the patient or for economic conditions that slow a
-        recovery
+        = unwanted but not necessarily harmful, so it is too weak for reactions or
+        conditions that cause real damage.
       negative: >-
-        = simply below zero, of results, figures or emotions, far too vague and
-        too weak to be a formal medical or economic judgement about harm
+        = below zero, of results, figures or emotions, too vague and weak for a formal
+        judgement about harm.
       unhealthy: >-
-        = damaging to health, a plain description of diet, air or lifestyle, which
-        says nothing about conditions that hold back an economic recovery
+        = damaging to health, a plain description of diet, air or lifestyle, not a
+        general word for conditions that hold back recovery.
     syn_nuance: >-
-      All four describe a bad effect, and adverse, harmful, detrimental and
-      damaging all sit before a noun (adverse/harmful/detrimental effects).
-      Adverse is the neutral default with conditions and weather, harmful is the
-      plain all-round word, detrimental is the most formal and prefers effects or
-      impact, damaging stresses actual damage, and unfavourable only means not
-      advantageous.
+      All of these describe a bad effect, and most sit before a noun: adverse is the
+      neutral default with conditions and weather, harmful is the plain all-round
+      word, detrimental is the most formal and prefers effects or impact, damaging
+      stresses actual damage, and unfavourable only means not advantageous.
     components:
       - spelling
       - definitions
@@ -562,28 +544,26 @@ words:
       - equivalent
     syn_avoid:
       fallback: >-
-        = the reserve you switch to when the first choice breaks down, as in 'a
-        fallback option'; a cheaper candidate here is a plan on the table, not a
-        breakdown plan
+        = the reserve you switch to when a preferred choice breaks down, not
+        simply another plan under consideration.
       replacement: >-
-        = the item that takes the place of a used or missing one, like a spare
-        tyre; an alternative is chosen from options, not worn out first
+        = the item that takes the place of a used or missing one, like a spare tyre,
+        rather than one option among several.
       rival: >-
-        = a competitor trying to beat another, and it takes a firm or product
-        after it, as in 'a cheaper rival'; a proposal is not a competitor
+        = a competitor trying to beat another, usually a firm or product, not a
+        proposal.
       variant: >-
-        = a slightly different form of the same item, such as another size or
-        model; an alternative is a different course of action, not a variant of
-        one thing
+        = a slightly different form of the same item, such as another size or model, not
+        a different course of action.
       equivalent: >-
-        = something equal in value or function, as in 'no equivalent word exists';
-        it matches one thing against another, not one plan against a current one
+        = something equal in value or function, matching one thing against another rather
+        than choosing among plans.
     syn_nuance: >-
-      All of these are a second course of action, but the pattern is 'an
-      alternative to + noun' and 'a cheaper alternative': option and choice are
-      neutral members of a list, substitute needs 'a substitute for + noun' and
-      stands in for something, while fallback only names the plan you turn to once
-      the first choice fails.
+      All of these are a second course of action: option and choice are neutral members
+      of a list, substitute needs "a substitute for + noun" and stands in for
+      something, fallback names the reserve you turn to when a preferred choice
+      fails, and the family takes "an alternative to + noun" or a modifier such
+      as "cheaper".
     components:
       - spelling
       - definitions
@@ -636,30 +616,28 @@ words:
       - ambiguity
     syn_avoid:
       indistinct: >-
-        = hard to see or hear, a word for shapes, sounds and outlines: a word is
-        either clear or not, and ambiguity is about meaning, not visibility
+        = hard to see or hear, a word for shapes, sounds and outlines; ambiguity is about
+        meaning, not visibility.
       uncertain: >-
-        = not knowing for sure, a state of a person: it fits "I am uncertain" but
-        not "wording", and a deliberate reply is a choice rather than doubt
+        = not knowing for sure, a state of a person; a deliberate reply is a choice
+        rather than doubt.
       vague: >-
-        = too general to be precise, the opposite problem to ambiguity: "highly
-        vague" is fine, but a reply is ambiguous when two clear meanings are left
-        open
+        = too general to be precise, the opposite problem to ambiguity, where two clear
+        meanings remain open.
       ambivalent: >-
-        = holding two opposite feelings at once, a word for people ("she felt
-        ambivalent about it"): a reply can be read two ways without its speaker
-        being torn
+        = holding two opposite feelings at once, a word for people; a text can be read two
+        ways without its speaker being torn.
       duplicitous: >-
-        = deceitfully two-faced, which accuses the speaker of lying: a moral
-        charge that ambiguous, which only describes the text, never makes
+        = deceitfully two-faced, accusing the speaker of lying, while ambiguous only
+        describes the text.
       ambiguity: >-
-        = the noun form, and the frames here need the adjective after "was highly"
-        or before a noun such as "an ambiguous reply"
+        = the noun form, where an adjective is needed after "was highly" or before a noun
+        such as "a reply".
     syn_nuance: >-
-      All of these mean that one clear message does not come through, but the
-      object decides which. A word or a rule takes ambiguous, unclear or
-      equivocal, with equivocal adding a deliberate choice by a speaker. Vague
-      means the opposite problem, lack of detail; indistinct is for shapes, and
+      All of these mean that one clear message does not come through, but the kind of
+      thing described decides which fits. A word or rule takes ambiguous, unclear or
+      equivocal, with equivocal adding a deliberate choice by a speaker. Vague means
+      the opposite problem, lack of detail; indistinct is for shapes and sounds, and
       uncertain is for a person in doubt.
     components:
       - spelling
@@ -739,34 +717,33 @@ words:
       - compare
     syn_avoid:
       evaluate: >-
-        = judge the value or worth of something and pass a verdict on it; causes
-        are looked into rather than rated, so keep it for 'evaluate the impact'
+        = judge the value or worth of something and pass a verdict on it; causes are
+        looked into rather than rated.
       inspect: >-
-        = check a physical object or site closely for faults; it fits 'inspect the
-        equipment' but not the abstract 'causes of the problem'
+        = check a physical object or site closely for faults, not an abstract set of
+        causes.
       assess: >-
-        = judge how good, bad or costly something is; it answers a question of
-        quality, while analyze takes a whole apart to see what is in it
+        = judge how good, bad or costly something is, answering a question of quality
+        rather than taking a whole apart.
       review: >-
-        = look over again once it exists, as in a review meeting or an annual
-        review; the deck wants a first look at data and at causes
+        = look over again once it exists, as in a review meeting or an annual review;
+        analysis is a first careful look.
       interpret: >-
-        = give a meaning to something already grasped; analysis has to come first,
-        so 'interpret the causes' puts the steps in the wrong order
+        = give a meaning to something already grasped; analysis comes first, so
+        interpretation is a later step.
       diagnose: >-
-        = find the fault in a patient or a machine and name it; a report studies a
-        whole field of causes, it does not diagnose them one by one
+        = find and name the fault in a patient or machine, not examine a whole field of
+        causes.
       compare: >-
-        = set two items side by side to see the difference; nothing in the
-        sentence invites a contrast, and the frame has no second term to set
-        against the first
+        = set two items side by side to see the difference, needing two terms to
+        compare.
     syn_nuance: >-
-      All of these mean looking at something carefully, but the object sets the
-      verb: analyze takes data, evidence or a whole situation and breaks it into
-      parts, study and examine are neutral or in-depth, inspect is a physical
-      fault check, evaluate adds a judgement of worth, and investigate implies
-      hunting for causes. Identify only picks out and names which causes are at
-      work, while analyze takes them apart to explain them.
+      All of these mean looking at something carefully, but the object sets the verb:
+      analyze takes data, evidence or a whole situation and breaks it into parts, study
+      and examine are neutral or in-depth, inspect is a physical fault check, evaluate
+      adds a judgement of worth, and investigate implies hunting for causes. Identify
+      only picks out and names which causes are at work, while analyze takes them apart
+      to explain them.
     components:
       - spelling
       - definitions
@@ -828,27 +805,26 @@ words:
       - perceptible
     syn_avoid:
       visible: >-
-        = able to be seen with the eye, so it needs a physical thing after it; the
-        benefits of a policy can be visible, but a that-clause after 'became' is
-        not
+        = able to be seen with the eye, so it needs a concrete thing after it and does not
+        take a that-clause.
       noticeable: >-
-        = describing a change or a detail that draws attention, as in a noticeable
-        drop; it modifies a noun and cannot be handed a that-clause
+        = describing a change or detail that draws attention, so it modifies a noun and
+        cannot take a that-clause.
       explicit: >-
-        = stated word for word in detail, as in explicit instructions; a plan's
-        failure is inferred from signs, not spelled out on the page
+        = stated word for word in detail, as in explicit instructions; a conclusion
+        inferred from signs is not spelled out.
       blatant: >-
-        = shockingly obvious, normally of something wrong or unfair; a conclusion
-        is not blatant, and the word inflates the tone of a neutral report
+        = shockingly obvious, normally of something wrong or unfair; it inflates the tone
+        of a neutral report.
       perceptible: >-
-        = able to be sensed by eye or ear, as in a perceptible shift in tone;
-        correct with a noun after it, not with 'it became perceptible that'
+        = able to be sensed by eye or ear, as in a perceptible shift in tone; it takes a
+        noun, not a that-clause.
     syn_nuance: >-
-      All of these mean easy to see, and apparent, obvious, evident, clear and
-      plain all take 'it became ___ that ...', plain being the formal or literary
-      one. Visible is the odd one out: it needs a concrete thing in front of the
-      eye, as in 'a visible increase'. Evident leans on outside evidence, and
-      clear adds certainty.
+      All of these mean easy to see or understand: apparent, obvious, evident, clear
+      and plain all take "it became ___ that ...", plain being the formal or literary
+      one. Visible is the odd one out, needing a concrete thing in front of the eye, as
+      in "a visible increase". Evident leans on outside evidence, and clear adds
+      certainty.
     components:
       - spelling
       - definitions
@@ -938,48 +914,41 @@ words:
       - despotic
     syn_avoid:
       capricious: >-
-        = changing suddenly and unpredictably, of a person or a process over time;
-        it fits a capricious rule, but a single decision cannot be capricious
+        = changing suddenly and unpredictably, of a person or a process over time, not a
+        single isolated decision.
       random: >-
-        = with no pattern or cause, as if by chance, and at random or a random
-        choice; a written rule can be unreasoned without being chance, so the deck
-        keeps it for a decision
+        = with no pattern or cause, as if by chance, usual in "at random" or "a random
+        choice"; a written rule can be unreasoned without being chance.
       whimsical: >-
-        = playful and charmingly unpredictable, as in a whimsical remark or a
-        whimsical gesture; the light ironic tone does not fit a serious criticism
-        of a rule
+        = playful and charmingly unpredictable, as in a whimsical remark or gesture; the
+        light tone does not fit serious criticism.
       unreasonable: >-
-        = badly judged, when a better reason existed; it fits a rule that is hard
-        to justify, but a decision can have no reason at all and still not be
-        called that
+        = badly judged, when a better reason existed; an unreasoned decision can have no
+        reason at all without being a bad judgement.
       subjective: >-
-        = based on personal feeling, usual in a subjective judgement or decision;
-        it names bias rather than the absence of any reason, which is the gap in
-        the first frame
+        = based on personal feeling, as in a subjective judgement, naming bias rather than
+        absence of any reason.
       autocratic: >-
-        = ruling without listening, of a ruler or regime; it is a near-spelling
-        trap, and it is about power, not about whether a decision has any basis
+        = ruling without listening, of a ruler or regime, a near-spelling trap about power
+        rather than reasoning.
       discretionary: >-
-        = decided at the official's own choice, as in discretionary spending or a
-        discretionary award; an economics and policy term, and it implies a
-        permitted choice to exercise
+        = decided at an official's own choice, as in discretionary spending or an award;
+        it implies a permitted choice rather than no reason.
       erratic: >-
-        = moving or working in an irregular pattern over time, as in erratic
-        weather or erratic behaviour; it describes variation, not a decision that
-        lacks a basis
+        = moving or working in an irregular pattern over time, as in erratic weather or
+        behaviour, describing variation rather than a decision without a basis.
       unfounded: >-
-        = built on nothing at all, the usual frames being an unfounded claim,
-        rumour or accusation; a decision can lack a reason without anyone accusing
-        anyone of anything
+        = built on nothing at all, usual in an unfounded claim, rumour or accusation,
+        which adds an allegation the word "arbitrary" does not make.
       despotic: >-
-        = cruel and dictatorial, of a ruler or regime; far too strong, and it is
-        about power, so it says nothing about whether the reasoning held
+        = cruel and dictatorial, of a ruler or regime, far too strong and about power
+        rather than reasoning.
     syn_nuance: >-
-      All mean not based on reason, but the frame and the degree differ. An
+      All mean not based on reason, but the kind of thing and the degree differ. An
       arbitrary decision, rule, limit or boundary is simply unreasoned, at random
-      points to chance, capricious to sudden unpredictable change, whimsical to
-      playful unpredictability, unreasonable to a bad judgement, and subjective to
-      personal bias.
+      points to chance, capricious to sudden unpredictable change, whimsical to playful
+      unpredictability, unreasonable to a bad judgement, and subjective to personal
+      bias.
     components:
       - spelling
       - definitions
@@ -1073,38 +1042,34 @@ words:
       - segment
     syn_avoid:
       element: >-
-        = a basic part of a system or a substance, as in an element of risk; the
-        deck keeps it for 'one element of a decision', too technical beside 'every
-        element of the issue'
+        = a basic part of a system or substance, as in an element of risk; it is too
+        technical for a general part of a topic.
       factor: >-
-        = a cause that pushes the outcome along, as in a key factor in success;
-        nothing here is a cause of the issue, so the causal frame does not fit
+        = a cause that pushes the outcome along, as in a key factor in success, not merely
+        a part of a subject.
       feature: >-
-        = a quality that marks out a person, product or place, as in a feature of
-        the design; an issue has parts and sides, not features that distinguish it
+        = a quality that marks out a person, product or place, as in a feature of the
+        design, rather than a part of an issue.
       side: >-
-        = one half or viewpoint of a dispute, as in 'the other side of the
-        argument'; the deck sets it beside people who disagree, so it misses
-        'discussed every ___ of'
+        = one half or viewpoint of a dispute, as in "the other side of the argument",
+        rather than a part of a topic.
       respect: >-
-        = a point of concern, used in the fixed phrase 'in this respect'; the
-        sentence wants the plain noun with an every-of pattern, so 'every respect
-        of' fails
+        = a point of concern, used in the fixed phrase "in this respect", not with an
+        "every ___ of" pattern.
       angle: >-
-        = a way of looking at a subject, as in 'a fresh angle on the debate'; it
-        takes 'on' or 'from', never 'every ___ of the issue'
+        = a way of looking at a subject, as in "a fresh angle on the debate"; it takes
+        "on" or "from", not "every ___ of".
       area: >-
-        = a field of activity or study, as in the area of genetics; the sentence
-        is about parts of one topic, so 'every area of the issue' misuses the word
+        = a field of activity or study, as in the area of genetics, not a part of one
+        topic.
       segment: >-
-        = a piece cut off a larger whole, used of data or a market; a topic has
-        parts and sides rather than cut pieces, so the metaphor fails
+        = a piece cut off a larger whole, used of data or a market, not a part of a
+        topic.
     syn_nuance: >-
-      All of these are a part of a larger thing, but the part decides the word:
-      aspect and feature suit 'every ___ of the issue', facet and dimension suit
-      'one ___ of a decision' and add a sense of depth, element is a technical
-      part of a system, factor is a cause, and side belongs to 'the other side of
-      the argument'.
+      All of these are a part of a larger thing, but the kind of part decides the word:
+      aspect and feature name a general part or quality, facet and dimension add a
+      sense of depth, element is a technical part of a system, factor is a cause, and
+      side is one viewpoint in a dispute.
     components:
       - spelling
       - definitions
@@ -1168,37 +1133,32 @@ words:
       - delusion
     syn_avoid:
       belief: >-
-        = something a person is convinced of, not necessarily proved; it fits 'a
-        widely held belief' but not 'test each belief', which concerns a working
-        premise
+        = something a person is convinced of, not necessarily proved; it names conviction
+        rather than a working step in an argument.
       hypothesis: >-
-        = a proposal put forward to be tested and possibly disproved; an argument
-        rests on something already taken for granted, so nothing there is on trial
+        = a proposal put forward to be tested and possibly disproved, not something
+        already taken for granted.
       presumption: >-
-        = a belief held true by default, by law or convention, until proven
-        otherwise; it fits 'on the presumption that', but you do not test a
-        presumption item by item, so it stays out of the second frame
+        = a belief held true by default, by law or convention, until proven otherwise; it
+        is not something a researcher tests item by item.
       guess: >-
-        = a rough estimate with nothing behind it, as in 'have a guess'; an
-        assumption is reasoned inside an argument, not hit on by chance
+        = a rough estimate with nothing behind it, as in "have a guess"; an assumption is
+        reasoned within an argument.
       opinion: >-
-        = a personal view that the speaker owns and defends; an assumption is a
-        step the argument depends on, not a preference to be argued over
+        = a personal view the speaker owns and defends, not a step an argument depends
+        on.
       theory: >-
-        = a developed system of explanation, as in the theory of relativity; it
-        fits 'test each theory' but an argument rests on one starting point, never
-        on a theory
+        = a developed system of explanation, as in the theory of relativity, not a
+        starting point an argument rests on.
       delusion: >-
-        = a false belief held in defiance of evidence; the argument needs
-        something it can correct, while a delusion by definition cannot be given
-        up, so it overstates
+        = a false belief held in defiance of evidence, something that by definition cannot
+        be given up, so it overstates.
     syn_nuance: >-
-      All are taken as true to get work done, and assumption is the general word:
-      a working guess or a case assumed for argument's sake. Supposition is the
-      same idea framed as an argument, presumption is held true by default, by
-      law or convention, until disproved, premise is the base an argument rests
-      on, and hypothesis is the one you put to the test. Belief leans on
-      conviction.
+      All are taken as true to get work done, and assumption is the general word: a
+      working guess or a case assumed for argument's sake. Supposition is the same idea
+      framed as an argument, presumption is held true by default, by law or convention,
+      until disproved, premise is the base an argument rests on, and hypothesis is the
+      one you put to the test. Belief leans on conviction.
     components:
       - spelling
       - definitions
