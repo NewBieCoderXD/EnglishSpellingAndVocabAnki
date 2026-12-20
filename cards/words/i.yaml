@@ -95,47 +95,51 @@ words:
       - speedy
     syn_avoid:
       direct: >-
-        = straight to the point with no step in between, as in a direct result or
-        a direct answer: it fits damage, but a response is a reply, not a link in
-        a chain
+        = straight to the point with no step in between, as in a direct result
+        or a direct answer; it names a link in a chain, not a reply.
       instant: >-
-        = with no delay at all, even between cause and effect: it fits damage and
-        a response, but a priority is judged by urgency, not by zero time
+        = with no delay at all, even between cause and effect; it fits a
+        consequence or a reply, but a matter is judged by urgency, not by zero
+        time.
       pressing: >-
-        = demanding attention before anything else, used of a matter, a need
-        or a priority, as in 'a pressing need'; it points at urgency rather
-        than speed
+        = demanding attention before anything else, used of a matter, a need or
+        an urgent concern, as in 'a pressing need'; it points at urgency rather
+        than speed.
       prompt: >-
-        = quick to act, and it usually describes a person or a firm, as in a
-        prompt reply: the storm is not prompt, and a priority cannot answer
+        = quick to act, and it usually describes a person or an organization, as
+        in 'a prompt reply'; it does not describe a consequence or a matter
+        needing attention.
       swift: >-
-        = fast in movement or in finishing a task, as in swift action or a
-        swift reply; it measures how fast something is done, so an abstract
-        quality such as urgency wants another word
+        = fast in movement or in finishing a task, as in 'swift action' or 'a
+        swift reply'; it measures how fast something is done, so an abstract
+        quality such as urgency wants another word.
       urgent: >-
-        = needing action now, a claim about importance rather than speed: it fits
-        an urgent priority but not the damage a storm caused
+        = needing action now, a claim about importance rather than speed; it
+        fits a matter needing attention but not a consequence that something
+        caused.
       emergency: >-
-        = a noun, so an emergency response is one given during a crisis, not one
-        given at once: the word for speed here is immediate or instant
+        = a noun, so 'an emergency measure' is one taken during a crisis, not
+        one taken at once; the word for speed is immediate or instant.
       imminent: >-
-        = about a danger or event about to happen, as in imminent collapse: it
-        cannot describe a response, damage or a priority
+        = about a danger or event about to happen, as in 'imminent collapse'; it
+        cannot describe a reply, a consequence or a matter needing attention.
       instantaneous: >-
         = a technical or scientific adjective for time of zero length, as in
-        instantaneous velocity: far too clinical for a plain request for a reply
+        'instantaneous velocity'; far too clinical for a plain request for a
+        reply.
       hasty: >-
-        = done with too little care because of speed, and it criticises the work:
-        here the speed is a virtue, so hasty reverses the meaning
+        = done with too little care because of speed, and it criticises the
+        work; where speed is a virtue, hasty reverses the meaning.
       speedy: >-
-        = a light, journalistic form of fast, as in a speedy service: it reads
-        informal in a formal report and fits services better than damage
+        = a light, journalistic form of fast, as in 'a speedy service'; it reads
+        informal in a formal report and fits services better than a consequence.
     syn_nuance: >-
       All point to no delay, but they split by what is fast. Immediate is the
-      neutral adjective for a response, an effect and a priority, with no agent.
-      Instant claims zero time between cause and result, direct marks a link in a
-      chain, prompt and swift describe how fast a person acts, and urgent and
-      pressing fit a problem needing attention now.
+      neutral adjective for a reply, a consequence and a matter needing
+      attention, with no agent. Instant claims zero time between cause and
+      effect, direct marks a link in a chain, prompt and swift describe how fast
+      a person acts, and urgent and pressing fit a problem needing attention
+      now.
     components:
       - spelling
       - definitions
@@ -207,39 +211,36 @@ words:
       - due
     syn_avoid:
       approaching: >-
-        = coming closer step by step, and it is neutral, as in "the approaching
-        deadline"; job losses a firm has already decided are not drawing near,
-        they are about to happen
+        = coming closer step by step, and it is neutral, as in 'the approaching
+        deadline'; it describes something drawing near rather than an event
+        already fixed to happen.
       forthcoming: >-
         = about to be published, issued or announced, so it suits a report, an
-        exam or a wedding; job losses are bad tidings rather than a scheduled
-        publication
+        exam or a wedding; bad tidings are not a scheduled publication.
       incoming: >-
-        = coming in or arriving, and it suits what physically travels towards you,
-        as in incoming flights or an incoming tide; job losses are not on their way
-        to a place, so only the storm frame takes it
+        = coming in or arriving, and it suits what physically travels towards
+        you; it does not describe an event that is merely about to occur.
       impending: >-
-        = about to happen and almost always unwelcome, as in "impending disaster";
-        a storm that has not yet arrived is neutral news, so use approaching or
-        looming
+        = about to happen and almost always unwelcome, as in 'impending
+        disaster'; it suits a threat, not a neutral event still at a distance.
       near: >-
         = close in space, in time or in relationship, and it needs a noun, as in
-        "a near miss" or "the near future"; it cannot stand directly before storm
-        or job losses
+        'a near miss' or 'the near future'; it cannot stand directly before an
+        event noun in this use.
       urgent: >-
         = needing attention now, a quality of a task or a request; it measures
-        pressure on you, not how soon an event will happen
+        pressure on you, not how soon an event will happen.
       instant: >-
-        = happening immediately, the frame of "an instant response or result"; it
+        = happening immediately, as in 'an instant response or result'; it
         describes the speed of an action rather than an event that is about to
-        occur
+        occur.
       insidious: >-
         = working slowly and unseen, so the harm creeps up over months; an
         insidious threat is the opposite of imminent, which means the danger
-        arrives now
+        arrives now.
       due: >-
-        = expected or scheduled, the frame of "due on Friday, due to arrive"; it
-        fixes a date and carries none of the alarm of an imminent event
+        = expected or scheduled, as in 'due on Friday' or 'due to arrive'; it
+        fixes a date and carries none of the alarm of an imminent event.
     syn_nuance: >-
       All six place an event just ahead of us, but the tone and the topic differ.
       Imminent is neutral and strong, impending is almost always bad, looming adds
@@ -307,32 +308,31 @@ words:
       - detached
     syn_avoid:
       even-handed: >-
-        = giving both sides equal weight; it describes a decision or a split ("an
-        even-handed ruling"), not a person who has to stay that way all day
+        = giving both sides equal weight; it describes a decision or a split, as
+        in 'an even-handed ruling', not a person who has to stay that way.
       neutral: >-
-        = not taking sides, and normally it names a stance between others
-        ("neutral sources", "remain neutral"): a neutral assessment suggests an
-        absent middle ground, not balanced evidence
+        = not taking sides, and normally it names a stance between others, as in
+        'neutral sources' or 'remain neutral'; it suggests an absent middle
+        ground rather than a balanced weighing of facts.
       disinterested: >-
-        = having no stake in the outcome, as in a disinterested observer: it needs
-        a person, and in casual English it now means bored or uninvolved
+        = having no stake in the outcome, as in a disinterested observer: it
+        needs a person, and in casual English it now means bored or uninvolved.
       uninvolved: >-
         = not taking part in the event, a fact about participation rather than
-        bias: a judge who stays uninvolved can still be biased
+        bias; a person who stays uninvolved can still be biased.
       uncompromising: >-
-        = refusing to give way, so it means stubborn ("an uncompromising
-        attitude"): used of a person here it suggests bias in the opposite
-        direction
+        = refusing to give way, so it means stubborn, as in 'an uncompromising
+        attitude'; used of a person it suggests bias in the opposite direction.
       detached: >-
-        = free from emotion, and it pairs with a person, a voice or a tone ("a
-        detached tone"): an assessment is called objective or impartial, never
-        detached
+        = free from emotion, and it pairs with a person, a voice or a tone, as
+        in 'a detached tone'; an analysis is called objective or impartial,
+        never detached.
     syn_nuance: >-
-      All mean giving no side special weight, but the object decides which. A
-      judge, jury or reporter takes impartial, neutral or unbiased; a piece of
-      analysis takes objective, which stresses facts rather than feelings.
-      Even-handed is for the decision itself, as in an even-handed ruling, and it
-      always shows the two sides balanced.
+      All mean giving no side special weight, but they differ in what they
+      describe. Impartial, neutral and unbiased suit a person in a deciding or
+      reporting role; objective stresses facts rather than feelings in an
+      analysis. Even-handed describes a decision itself and always shows the two
+      sides balanced.
     components:
       - spelling
       - definitions
@@ -399,41 +399,41 @@ words:
       - paramount
     syn_avoid:
       vital: >-
-        = needed to keep someone or something alive, so it takes "vital to + noun"
-        or names an organ: it suits "it is vital that we act", but pollution
-        control is only essential
+        = needed to keep someone or something alive, so it takes 'vital to +
+        noun' or names an organ; it is stronger than a plain claim that
+        something is essential.
       crucial: >-
-        = the whole outcome turns on it, a decision-level word ("a crucial
-        moment", "crucial to the result"): the register is too high for a whole
-        field of policy
+        = the whole outcome turns on it, a decision-level word, as in 'a crucial
+        moment' or 'crucial to the result'; the register is too high for an
+        ordinary policy field.
       mandatory: >-
         = laid down by a rule, statute or contract, so it needs an enforceable
-        source: nobody is forcing our decision to act
+        source; it does not express a judgement of importance.
       required: >-
-        = needed or formally asked for, with no sense of a near duty: "it is
-        required that we act now" merely states a need, where the frame demands
-        what must not wait
+        = needed or formally asked for, with no sense of a near duty; 'it is
+        required that' merely states a need, where the imperative form demands
+        what must not wait.
       compulsory: >-
-        = imposed by a rule or law and enforceable, so it always has an authority
-        behind it: "it is compulsory that we act now" implies a statute, not a
-        judgement
+        = imposed by a rule or law and enforceable, so it always has an
+        authority behind it; 'it is compulsory that' implies a statute, not a
+        judgement.
       indispensable: >-
-        = you cannot function without it, and it takes a person or a tool ("water
-        is indispensable to life"): it cannot describe a field of policy at all
+        = you cannot function without it, and it takes a person or a tool, as in
+        'water is indispensable to life'; it does not describe a field of
+        policy.
       urgent: >-
-        = needing to happen now, so it is about timing: an urgent case or an
-        urgent problem fits, but pollution control as a whole is essential, not
-        urgent
+        = needing to happen now, so it is about timing; it suits a case or a
+        problem, but a field of policy as a whole is essential rather than
+        urgent.
       paramount: >-
-        = the single most important thing, a superlative that wants "a paramount
-        concern": with nothing to compare it to, "pollution control is paramount"
-        says nothing
+        = the single most important thing, a superlative that wants 'a paramount
+        concern'; with nothing to compare it to, it says nothing.
     syn_nuance: >-
-      All insist that something must be done, but the source of the duty separates
-      them. Imperative, essential, vital and crucial argue from importance, so
-      they fit "it is imperative that", while mandatory, compulsory and required
-      argue from rules someone enforces. Vital and indispensable are
-      life-or-death, too strong for pollution control.
+      All insist that something must be done, but the source of the duty
+      separates them. Imperative, essential, vital and crucial argue from
+      importance, so they fit 'it is imperative that'; mandatory, compulsory and
+      required argue from rules someone enforces. Vital and indispensable are
+      life-or-death and too strong for an ordinary policy field.
     components:
       - spelling
       - definitions
@@ -490,43 +490,38 @@ words:
       - launch
     syn_avoid:
       adopt: >-
-        = to take up officially, which fits "the agreed changes"; it is rejected
-        for stricter rules, where nothing is being chosen for the first time, only
-        brought into force
+        = to take up officially, which suits changes newly chosen; it does not
+        describe stricter rules that are brought into force rather than chosen.
       apply: >-
-        = to put rules into force, but the usual collocation is "apply the rules
-        to conduct"; it is rejected in "Governments must implement stricter
-        rules", where the new rules themselves are the news
+        = to put rules into force, but the usual collocation is 'apply the rules
+        to conduct'; it does not describe rules whose introduction is the news.
       enforce: >-
-        = to make sure people obey, which needs an authority with power to punish;
-        a school bringing in a timetable or a company applying agreed changes has
-        nobody to enforce them on
+        = to make sure people obey, which needs an authority with power to
+        punish; an institution bringing in a schedule or applying existing
+        changes has nobody to enforce them on.
       examine: >-
-        = to inspect closely, a false friend from Latin; the sentences need a verb
-        meaning put into practice, not one meaning study a timetable or a set of
-        changes
+        = to inspect closely, a false friend from Latin; the needed verb means
+        put into practice, not study a schedule or a set of changes.
       comply: >-
-        = to obey a rule, and it always takes "with", as in "comply with the new
-        timetable"; here the school and the government are making the rule, not
-        obeying it
+        = to obey a rule, and it always takes 'with', as in 'comply with the
+        rule'; the actor makes the rule rather than obeying it.
       impose: >-
-        = to force something on people, as in "impose a tax" or "impose a ban"; it
-        fits the announcement of a tax but not bringing agreed changes or a
-        timetable into practice
+        = to force something on people, as in 'impose a levy' or 'impose a ban';
+        it suits an announcement of a new charge but not bringing existing
+        changes or a schedule into practice.
       installation: >-
-        = the noun, as in "the installation of the new system"; every sentence
-        here needs a verb after its subject, so a noun cannot fill the slot before
-        the object
+        = the noun, as in 'the installation of the new system'; a verb is needed
+        after a subject and before an object, so a noun cannot fill that
+        position.
       launch: >-
-        = to start something publicly, as in "launch an app" or "launch a
-        product"; it suits the entrepreneur's app, not the putting of a timetable
-        or agreed changes into effect
+        = to start something publicly, as in 'launch a product'; it suits a new
+        product, not the putting of a schedule or existing changes into effect.
     syn_nuance: >-
-      The family splits between putting something into force and making people
-      obey it. Implement is the neutral policy word, introduce and apply cover a
-      new measure or a rule, adopt stresses official choice, and enforce needs an
-      authority with power to sanction. A firm implements; a government or a court
-      enforces.
+      All cover putting something into practice, and they split between doing so
+      and making people obey it. Implement is the neutral policy word, introduce
+      and apply cover a new measure or a rule, adopt stresses official choice,
+      and enforce needs an authority with power to sanction. An organization
+      implements; an authority enforces.
     components:
       - spelling
       - definitions
@@ -569,31 +564,30 @@ words:
     syn_avoid:
       inherent: >-
         = existing as an essential part of something, a matter of what a thing
-        cannot be separated from: it takes "inherent in + noun" and describes how
-        something is made, not a meaning the words leave unstated
+        cannot be separated from: it takes 'inherent in + noun' and describes
+        how something is made, not a meaning the words leave unstated.
       understood: >-
-        = grasped or known by a person, so it reports what someone knows ("the
-        rules are clearly understood"): a meaning the words merely suggest is not
-        itself known, and "an understood assumption" is not a frame
+        = grasped or known by a person, so it reports what someone knows, as in
+        'the rules are clearly understood'; a meaning the words merely suggest
+        is not itself known, and 'an understood assumption' is not idiomatic.
       latent: >-
-        = present but not yet active or developed, so it pairs with a defect or a
-        potential: an assumption or an agreement is already in use, not waiting to
-        appear
+        = present but not yet active or developed, so it pairs with a defect or
+        a potential; something already in use is not waiting to appear.
       covert: >-
-        = hidden on purpose and usually for a bad reason, as in a covert agenda:
-        something left unsaid is not being hidden from anyone
+        = hidden on purpose and usually for a bad reason, as in a covert agenda;
+        something left unsaid is not being hidden from anyone.
       taciturn: >-
-        = a person who says very little, a word for people ("a taciturn witness"):
-        it cannot modify an assumption or an agreement
+        = a person who says very little, a word for people, as in 'a taciturn
+        witness'; it describes a speaker, not something left unstated.
       unconscious: >-
-        = not in awareness, the usual word for motives, habits and bias: "an
-        unconscious agreement" is not a frame English uses
+        = not in awareness, the usual word for motives, habits and bias; it does
+        not describe a meaning that was never spoken.
     syn_nuance: >-
       Implicit and implied both leave a meaning for the reader to supply, and
       unspoken and tacit stress that nobody said it aloud, as in an unspoken or
-      tacit agreement. Implied is the plainest, tacit the most formal. Inherent is
-      a different idea: it says a quality cannot be separated from the thing, as
-      in risks inherent in the plan, not that anything was left unsaid.
+      tacit understanding. Implied is the plainest, tacit the most formal.
+      Inherent is a different idea: it says a quality cannot be separated from
+      the thing, not that anything was left unsaid.
     components:
       - spelling
       - definitions
@@ -658,51 +652,46 @@ words:
       - serious
     syn_avoid:
       imperative: >-
-        = absolutely necessary, and it takes "it is imperative that" or "imperative
-        to + verb"; it marks urgency, so it does not report a contribution in Diet
-        is important in heart disease
+        = absolutely necessary, and it takes 'it is imperative that' or
+        'imperative to + verb'; it marks urgency, so it does not report a
+        contribution to a subject.
       vital: >-
-        = needed to keep something alive or working, so it takes vital to or vital
-        for (vital to recovery); too absolute and too biological for the general
-        frame Diet is important in heart disease.
+        = needed to keep something alive or working, so it takes 'vital to' or
+        'vital for', as in 'vital to recovery'; too absolute and too biological
+        for a general contribution.
       essential: >-
         = absolutely necessary, pointing at something you cannot do without; too
-        strong for important in heart disease, which reports a contribution, not a
-        requirement.
+        strong where the point is a contribution rather than a requirement.
       significant: >-
-        = large enough to matter, and it wants a measurable result (a significant
-        increase, significant differences), so it says nothing about importance,
-        and the frame significant that we decide is wrong.
+        = large enough to matter, and it wants a measurable result, as in 'a
+        significant increase'; it says nothing about importance, and
+        'significant that' is not English.
       key: >-
-        = the single most important of a set, so it usually needs a countable noun
-        (a key factor) or key to; it ranks items and cannot fill the plain
-        predicate before that ...
+        = the single most important of a set, so it usually needs a countable
+        noun, as in 'a key factor', or 'key to'; it ranks items and cannot fill
+        a plain predicate before 'that'.
       major: >-
-        = big in size, scope or amount, so it needs a countable noun (a major
-        factor); it measures scale, not importance, and major in heart disease is
-        not English.
+        = big in size, scope or amount, so it needs a countable noun, as in 'a
+        major factor'; it measures scale, not importance.
       notable: >-
-        = worth noticing, clearly weaker than important, and it needs notable for
-        or a countable noun (a notable change); too faint for the it is ___ that
-        frame.
+        = worth noticing, clearly weaker than important, and it needs 'notable
+        for' or a countable noun, as in 'a notable change'; it is too faint
+        before 'that'.
       central: >-
-        = at the centre of something, so its frame is central to the argument; it
-        does not work as a plain predicate before that or in the topic frame
-        important in heart disease.
+        = at the centre of something, so it takes 'central to', as in 'central
+        to the argument'; it does not work as a plain predicate before 'that' or
+        after 'in'.
       prime: >-
-        = the single main one of its kind, and it needs a countable noun (prime
-        example, prime target); it cannot stand before that, so it is prime that
-        we decide today is not English.
+        = the single main one of its kind, and it needs a countable noun, as in
+        'a prime example'; it cannot stand before 'that'.
       serious: >-
-        = not trivial or not joking, and it takes serious about or a countable
-        noun (a serious illness); it is serious that we decide today is not
-        idiomatic English.
+        = not trivial or not joking, and it takes 'serious about' or a countable
+        noun, as in 'a serious illness'; it is not idiomatic before 'that'.
     syn_nuance: >-
       Importance is a scale. Crucial, vital, essential and imperative say the
-      outcome depends on it, with imperative adding urgency, so they take it is
-      ___ that we decide. Significant reports a large effect and key names the
-      single most important of a set, which is why both are taken in Diet is ___
-      in heart disease.
+      outcome depends on it, with imperative adding urgency, so they fit 'it is
+      ___ that a choice be made'. Significant reports a large effect and key
+      names the single most important of a set.
     components:
       - synonyms
   - word: imposing
@@ -806,51 +795,45 @@ words:
       - improve
     syn_avoid:
       grow: >-
-        = become larger or more numerous, the word for output or demand; after
-        prices it needs a countable or mass noun, and the general term for figures
-        going up is rise.
+        = become larger or more numerous, the word for output or a quantity; for
+        figures going up the general verb is rise.
       escalate: >-
-        = get steadily worse, usually conflict, crime or prices someone has
-        raised; too negative and too transitive in business for prices tend to
-        escalate or demand continues to escalate.
+        = get steadily worse, usually of conflict, crime or figures someone has
+        raised; it is too negative and too transitive for neutral reporting
+        about a level.
       surge: >-
         = jump up suddenly and sharply, so it needs a one-off event; it cannot
-        describe the winter pattern that repeats in Prices tend to increase, and
-        it is too violent for tensions may increase.
+        describe a pattern that repeats, and it is too violent for a worsening
+        situation.
       climb: >-
         = go up gradually, and it wants a hill, a ladder or a line of figures;
-        prices tend to climb and tensions may climb are not the natural verb
-        choices here, and it is too physical for demand.
+        it is too physical for an abstract quantity.
       rocket: >-
-        = shoot up extremely fast in a sudden leap; far too strong for the gentle
-        seasonal rise in prices, and rocket cannot sit with the modal may in
-        tensions may increase.
+        = shoot up extremely fast in a sudden leap; far too strong for a gentle
+        seasonal rise, and it does not sit naturally with the modal 'may'.
       raise: >-
-        = transitive, so a subject has to raise something (raise prices, the city
-        raised prices); the three frames need an intransitive verb after prices,
-        demand and tensions.
+        = transitive, so a subject has to raise something, as in 'raise the
+        level'; an intransitive verb is needed after a subject that rises on its
+        own.
       boost: >-
-        = lift a figure, transitive and businessy (boost sales); it needs an
-        object, so it cannot stand after prices tend to or after tensions may
-        increase.
+        = lift a figure, transitive and businesslike, as in 'boost a figure'; it
+        needs an object, so it cannot stand after a subject that rises on its
+        own.
       soar: >-
-        = rise very steeply, and it is stronger than increase; prices tend to soar
-        says the opposite of a steady, moderate winter rise, and soar suits a
-        sudden jump in a figure.
+        = rise very steeply, and it is stronger than increase; it says sudden
+        jump rather than a steady, moderate rise.
       expand: >-
-        = grow in size or spread into new areas, and it usually needs an object or
-        expand into; it measures extent, not the level of a figure, so it cannot
-        replace increase here.
+        = grow in size or spread into new areas, and it usually needs an object
+        or 'expand into'; it measures extent, not the level of a figure.
       improve: >-
-        = get better in quality, and it takes improve on or an object; more demand
-        is not the same as better demand, so demand continues to improve would
-        mean something else entirely.
+        = get better in quality, and it takes 'improve on' or an object; more of
+        a quantity is not the same as better quality.
     syn_nuance: >-
       All are intransitive verbs of going up, differing by speed and subject.
-      Prices and demand take rise or climb for a gradual trend and surge or rocket
-      for a sudden jump; grow fits a quantity that becomes more numerous; escalate
-      is reserved for a worsening situation, so tensions take escalate, rise or
-      grow, not the others.
+      Rise and climb suit a gradual trend in figures, while surge and rocket
+      describe a sudden jump; grow fits a quantity that becomes more numerous;
+      escalate is reserved for a worsening situation, where rise and grow also
+      work.
     components:
       - synonyms
   - word: increase
@@ -919,47 +902,42 @@ words:
       - hike
     syn_avoid:
       growth: >-
-        = a gradual rise in size or amount, which takes growth in population or
-        growth in sales and fits a steady trend; it does not fit a sharp jump in
-        prices, where the increase is sudden rather than built up over time.
+        = a gradual rise in size or amount, as in 'growth in a number'; it fits
+        a steady trend and does not fit a sharp jump, which is sudden rather
+        than built up over time.
       surge: >-
-        = a sudden large jump, already sharp in itself, so "a sharp surge in prices"
-        doubles up, and too sudden for the steady increase in population; "a surge
-        in sales" is fine without an adjective.
+        = a sudden large jump, already sharp in itself, so 'a sharp surge'
+        doubles up; it is too sudden for a steady trend, though 'a surge in a
+        measure' is fine without an adjective.
       upsurge: >-
-        = a sudden upward movement in a level, and it takes an upsurge in demand;
-        too dramatic and too wordy for the neutral an increase in sales, and the
-        steadiness of the population frame rules it out.
+        = a sudden upward movement in a level, as in 'an upsurge in a measure';
+        too dramatic and wordy for a neutral rise, and the steadiness of a long
+        series rules it out.
       uptick: >-
-        = a small positive turn in a trend, and it needs an uptick in sales; the
-        sharp in a sharp increase in prices is the wrong size, and an uptick does
-        not suit a long population series.
+        = a small positive turn in a trend, as in 'an uptick in a measure'; it
+        is the wrong size for a sharp rise and does not suit a long series.
       improvement: >-
-        = a change for the better in quality, and it needs an adjective or an
-        improvement in; it names a better state, not simply a higher number, so an
-        increase in sales is not an improvement.
+        = a change for the better in quality, and it needs an adjective or 'an
+        improvement in'; it names a better state, not simply a higher number.
       expansion: >-
-        = a growth in size or scope, and it takes an expansion of or a plural (an
-        expansion of the market); it measures extent, so it cannot fill an
-        increase in sales or in prices.
+        = a growth in size or scope, and it takes 'an expansion of' or a plural,
+        as in 'an expansion of a market'; it measures extent, not a higher
+        level.
       jump: >-
-        = a move from one value to another, and it needs a from ... to ... frame
-        with numbers (a jump from 5% to 8%); an increase in sales names no
-        starting point, so jump is wrong there.
+        = a move from one value to another, and it needs a 'from ... to ...'
+        phrase with numbers; a plain rise names no starting point.
       inflation: >-
-        = a sustained general rise in the price level of a whole economy, and it
-        is uncountable with no number or adjective before it; far too specific for
-        an increase in population or in sales.
+        = a sustained general rise in the price level of a whole economy,
+        uncountable and with no number before it; far too specific for a rise in
+        a level or a number.
       hike: >-
-        = an informal word for a sudden rise in price (a price hike), and it is
-        countable; too chatty and too narrow for the report style of We noted an
-        increase in sales this quarter.
+        = an informal word for a sudden rise in price, as in 'a price hike'; too
+        chatty and too narrow for a formal report of a measured rise.
     syn_nuance: >-
-      All are countables for a higher level, differing in size and speed. Rise is
-      neutral, growth suits a steady rise in size or number, including sales,
-      surge and upsurge are already sudden and large, and uptick is a small
-      positive turn, so a sharp increase takes rise, a steady increase takes
-      growth, and a modest one takes rise, growth or uptick, never surge.
+      All are countables for a higher level, differing in size and speed. Rise
+      is neutral, growth suits a steady rise in size or number, surge and
+      upsurge are already sudden and large, and uptick is a small positive turn
+      in a trend.
     components:
       - synonyms
   - word: indicate
@@ -1004,37 +982,37 @@ words:
     syn_avoid:
       demonstrate: >-
         = to prove a point by showing evidence or examples, the strongest of the
-        family: clouds are not evidence, so only a test can demonstrate an
-        improvement
+        family; a mere sign is not evidence, so only hard evidence can
+        demonstrate an outcome.
       show: >-
-        = to make something visible or evident, which needs firm evidence: the
-        clouds cannot show that rain is coming, they signal or suggest it
+        = to make something visible or evident, which needs firm evidence; a
+        mere sign cannot show what is coming, it signals or suggests it.
       suggest: >-
-        = to put forward a possible reading rather than a certain one, so the
-        clouds suggest that rain is coming, but a measured result shows an
-        improvement or it does not
+        = to put forward a possible reading rather than a certain one, so a sign
+        suggests what may come, while measured evidence shows an outcome or it
+        does not.
       imply: >-
-        = to suggest without stating, and it works in the clouds frame as a weaker
-        hedge, but it is too vague for results that imply a clear improvement
+        = to suggest without stating, and it works with a softer sign as a
+        weaker hedge, but it is too vague for evidence that makes a clear
+        outcome.
       reflect: >-
-        = to mirror something back, as in a report reflects public opinion: it
-        describes a picture, not a piece of evidence, and cannot stand for the
-        data
+        = to mirror something back, as in 'a report reflects public opinion'; it
+        describes a picture, not a piece of evidence.
       highlight: >-
-        = to draw the reader's attention to something, as in the report highlights
-        poverty: it describes what a text does, so it takes a topic, not a finding
+        = to draw the reader's attention to something, as in 'the report
+        highlights a topic'; it describes what a text does, so it takes a topic,
+        not a finding.
       predict: >-
-        = to state what will happen, as in predict a fall in sales: neither the
-        clouds nor the results can forecast an event that has not happened
+        = to state what will happen, as in 'predict a fall'; neither a sign nor
+        evidence can forecast an event that has not happened.
       establish: >-
-        = to prove beyond doubt, the opposite of indicating: the results indicate
-        a trend, while only a large trial can establish it
+        = to prove beyond doubt, the opposite of indicating; a sign points to a
+        trend, while only strong evidence can establish it.
     syn_nuance: >-
       All of them say a sign points to something. Indicate, show and demonstrate
-      need hard evidence, so test, results and data can do all three, and
-      demonstrate is the strongest. Suggest, signal and point to work with softer
-      signs such as clouds or early symptoms, and suggest is the hedged one where
-      the others are not.
+      need hard evidence, and demonstrate is the strongest. Suggest, signal and
+      point to work with softer signs such as a hint or an early symptom, and
+      suggest is the hedged one where the others are not.
     components:
       - spelling
       - definitions
@@ -1173,37 +1151,35 @@ words:
       - bound
     syn_avoid:
       certain: >-
-        = not in doubt, usually reporting what a speaker knows ("the outcome is
-        certain"); it fits "prices were certain", but in "some job losses are
-        certain" it turns a likely outcome into knowledge
+        = not in doubt, usually reporting what a speaker knows, as in 'the
+        outcome is certain'; it turns a likely outcome into knowledge.
       inescapable: >-
-        = you cannot get away from it once it is on you ("an inescapable
-        conclusion"); fine in "job losses are inescapable", but a market rise is
-        no escape from a pursuer, so it is too psychological here
+        = you cannot get away from it once it is on you, as in 'an inescapable
+        conclusion'; it is too psychological for an outcome that simply follows
+        from causes.
       sure: >-
-        = used for what a person knows ("I am sure it will happen"), and it wants
-        of, about or that; no sentence here asserts what anyone believes, and
-        "prices were sure" is not English at all
+        = used for what a person knows, as in 'I am sure it will happen', and it
+        wants 'of', 'about' or 'that'; it reports a belief, not an outcome
+        argued from causes.
       unforeseen: >-
         = not expected in advance; it sits on the opposite axis, since an
         unforeseen rise is a surprise, while an inevitable one is fully
-        predictable from the causes already named
+        predictable from the causes already named.
       fated: >-
-        = destined by fate, literary and grand ("a fated encounter"); the
-        inflation suits a romance, not a price rise, and "higher prices were
-        fated" is strained where inevitable is plain
+        = destined by fate, literary and grand, as in 'a fated encounter'; it
+        suits a romance, not a rise, and a bare adjective after a linking verb
+        is strained where inevitable is plain.
       impending: >-
-        = about to happen very soon ("an impending crisis"); it is a warning that
-        comes before the event, while inevitable argues that the event cannot be
-        dodged whatever the timing
+        = about to happen very soon, as in 'an impending crisis'; it is a
+        warning that comes before the event, while inevitable argues that the
+        event cannot be dodged whatever the timing.
       automatic: >-
-        = happening with no human action at all ("an automatic response"); a price
-        rise follows from decisions people take, and nobody calls a market outcome
-        automatic
+        = happening with no human action at all, as in 'an automatic response';
+        an outcome that follows from decisions people take is not automatic.
       bound: >-
-        = certain to happen, but it only works with "bound to + verb", as in
-        "prices are bound to rise"; as a bare adjective after were it gives the
-        wrong frame, so use inevitable
+        = certain to happen, but it only works with 'bound to + verb', as in 'a
+        rise is bound to come'; as a bare adjective after a linking verb it
+        gives the wrong pattern, so use inevitable.
     syn_nuance: >-
       Certain means not in doubt and reports what a speaker believes, while
       inevitable and unavoidable argue from the causes and take a noun such as an
@@ -1258,24 +1234,25 @@ words:
       - essential
     syn_avoid:
       natural: >-
-        = typical or expected rather than inseparable: "natural risks" reads as the
-        usual risks of an investment, not the ones no design can remove
+        = typical or expected rather than inseparable: it names what is usual,
+        not what cannot be removed.
       innate: >-
-        = inborn, and English keeps it for people, animals and living things ("an
-        innate sense of fear"); risks in a design are built in, not born
+        = inborn, and English keeps it for people, animals and living things, as
+        in 'an innate sense of fear'; a part of a construction is built in, not
+        born.
       integral: >-
-        = necessary to complete something ("integral to the project"): it judges how
-        important a part is, not that the part cannot be taken away
+        = necessary to complete something, as in 'integral to the whole': it
+        judges how important a part is, not that the part cannot be taken away.
       essential: >-
-        = absolutely necessary ("it is essential to reply"), so it ranks by importance
-        rather than claiming the quality cannot be removed at all
+        = absolutely necessary, as in 'it is essential to reply', so it ranks by
+        importance rather than claiming the quality cannot be removed at all.
     syn_nuance: >-
-      Inherent and intrinsic both mean the quality cannot be taken out of the thing,
-      so they overlap whenever the frame allows it; what differs is where each one
-      sits. Inherent takes "in" and describes a part you cannot design out — risks,
-      flaws, limitations. Intrinsic takes "to" and describes worth that belongs to the
-      thing by itself — value, motivation, merit. Built-in and inbuilt are the plainer
-      versions of inherent, and innate is the inborn version used for living things.
+      Inherent and intrinsic both mean the quality cannot be taken out of the
+      thing, so they overlap whenever the grammar allows it; what differs is
+      where each one sits. Inherent takes 'in' and describes a part you cannot
+      remove, while intrinsic takes 'to' and describes worth that belongs to the
+      thing by itself. Built-in and inbuilt are the plainer versions of
+      inherent, and innate is the inborn version used for living things.
     components:
       - spelling
       - definitions
@@ -1383,35 +1360,35 @@ words:
       - unspoilt
     syn_avoid:
       complete: >-
-        = having all its parts, so it says nothing about damage; "the cargo
-        survived the crash complete" would mean the load was not split up, not
-        that it was unmarked
+        = having all its parts, so it says nothing about damage; 'the load
+        survived complete' would mean the parts were not split up, not that
+        nothing was marked.
       pristine: >-
         = in perfect original condition, a word for a new or barely used car, a
-        room or a beach; a cargo that has been through a crash is not pristine,
-        however unmarked it looks
+        room or a beach; something that has been badly used is not pristine,
+        however unmarked it looks.
       unbroken: >-
-        = literally not broken, which fits the cargo but not documents; for
-        evidence you mean that nothing has been altered or removed, so use
-        "complete" or "undamaged"
+        = literally not broken, which fits goods but not records; for a record
+        you mean that nothing has been altered or removed, so use 'complete' or
+        'undamaged'.
       sound: >-
-        = in good condition, as in "a sound argument or a sound structure"; it
-        evaluates a judgement rather than reporting that damage did not occur
+        = in good condition, as in 'a sound argument' or 'a sound structure'; it
+        evaluates a judgement rather than reporting that damage did not occur.
       safe: >-
         = out of danger, so it answers a question about risk rather than
-        condition; "the cargo is safe" says nothing about scratches or broken
-        crates
+        condition; 'the goods are safe' says nothing about marks or broken
+        parts.
       unharmed: >-
-        = used of people, animals and bodies, the frame "unharmed passengers"; for
-        goods you say undamaged, and for files you say complete
+        = used of people, animals and bodies; for goods you say undamaged, and
+        for records you say complete.
       unspoilt: >-
-        = not spoiled, polluted or ruined by use, the frame "unspoilt countryside,
-        an unspoilt meal"; it implies natural quality rather than intact condition
+        = not spoiled, polluted or ruined by use; it implies natural quality
+        rather than intact condition.
     syn_nuance: >-
       All five mean nothing has been lost or spoiled, but each asks a different
       question. Intact is the neutral summary. Whole and complete concern the
-      parts, so they suit cargo and files. Undamaged and unbroken are physical,
-      and pristine adds the idea of never having been touched or used.
+      parts, so they suit goods and records. Undamaged and unbroken are
+      physical, and pristine adds the idea of never having been touched or used.
     components:
       - spelling
       - definitions
@@ -1476,33 +1453,38 @@ words:
       - fundamental
     syn_avoid:
       indispensable: >-
-        = you cannot do without it (a person, a tool): too strong for a component
-        that simply belongs to the whole
+        = you cannot do without it, as of a person or a tool; too strong for a
+        component that simply belongs to the whole.
       key: >-
-        = the single most important of several; needs "a key part" or "key to",
-        and it ranks rather than belongs
+        = the single most important of several; it needs 'a key part' or 'key
+        to', and it ranks rather than belongs.
       intrinsic: >-
-        = worth a thing has by its own nature, and it takes "intrinsic to + noun"
-        or "intrinsic value": too narrow for a part you add (teamwork, exercise) or
-        a member you join
+        = worth a thing has by its own nature, and it takes 'intrinsic to +
+        noun' or 'intrinsic value': too narrow for a part you add or a person
+        you join.
       vital: >-
-        = the whole thing depends on it, as in "a vital part" or "vital to growth";
-        for one person it needs "vital to the team", not "a vital member of"
-      crucial: '= the outcome depends on it, far too dramatic for "part of a healthy life"'
-      compulsory: "= forced on you by a rule, a contract or the law"
-      mandatory: "= the same as compulsory: imposed from outside, not natural to the thing"
+        = the whole thing depends on it, as in 'a vital part' or 'vital to
+        growth'; for one person it needs 'vital to the group', not 'a vital part
+        of the group'.
+      crucial: >-
+        = the outcome depends on it, far too dramatic for a plain part of
+        something.
+      compulsory: >-
+        = forced on you by a rule, a contract or the law.
+      mandatory: >-
+        = the same as compulsory: imposed from outside, not natural to the thing.
       imperative: >-
-        needs "imperative to + verb" or "it is imperative that ..."; it marks
-        urgency, never "an imperative part of"
+        = it needs 'imperative to + verb' or 'it is imperative that ...'; it
+        marks urgency, never 'an imperative part of'.
       fundamental: >-
-        the set phrase is "an integral part"; "fundamental" is stronger and reads
-        oddly with "part of"
+        = the set phrase is 'an integral part'; it is stronger and reads oddly
+        with 'part of'.
     syn_nuance: >-
-      All of these mean necessary, but the frame decides which is natural:
-      integral and essential = a component that makes up the whole, vital =
-      the whole depends on it, indispensable = you cannot function without it,
-      key = the most important of several, and imperative, mandatory and
-      compulsory = imposed from outside.
+      All of these mean necessary, but they differ in what they claim. Integral
+      and essential name a component that makes up the whole, vital says the
+      whole depends on it, indispensable says you cannot function without it,
+      key says it is the most important of several, and imperative, mandatory
+      and compulsory are imposed from outside.
     components:
       - spelling
       - definitions
@@ -1627,48 +1609,47 @@ words:
       - judge
     syn_avoid:
       decode: >-
-        = to crack an encoded message, cipher or unfamiliar system: fine for a
-        code, but findings and a speech carry meaning openly rather than in code
+        = to crack an encoded message, cipher or unfamiliar system; evidence and
+        a sign carry meaning openly rather than in code.
       explain: >-
-        = to make something clear to others by giving reasons, so a person
-        explains the findings: here the analyst draws meaning out of them instead
-        of passing it on
+        = to make something clear to others by giving reasons; the act of
+        interpreting draws meaning out of evidence instead of passing it on.
       read: >-
-        = to attach a meaning to a sign, as in read her silence as agreement, but
-        a speaker does not read a speech, since that is rendering it in another
-        language
+        = to attach a meaning to a sign, as in 'read the gesture as agreement',
+        but a speaker does not read words, since that is rendering them in
+        another language.
       translate: >-
         = to render words from one language into another, so it needs two
-        languages: right for the conference frame, wrong for findings or a silence
+        languages; it suits a bilingual setting and does not describe evidence
+        or a sign.
       understand: >-
-        = to grasp meaning with no argument made about it, but the analyst does
-        not only grasp the findings, he construes them, and a conference does not
-        understand a speech
+        = to grasp meaning with no argument made about it, but the act of
+        interpreting does not only grasp evidence, it construes it.
       comprehend: >-
-        = a formal alternative to understand, and it works in abstract frames, but
-        how should we comprehend these findings is stilted where interpret names
-        the act of construing
+        = a formal alternative to understand, and it works in abstract frames,
+        but it is stilted where interpret names the act of construing.
       convey: >-
-        = to carry a meaning from a speaker to a listener, as in the message
-        conveys a warning: here the analyst takes meaning out of the findings, the
-        other direction
+        = to carry a meaning from a speaker to a listener, as in 'the message
+        conveys a warning'; interpreting takes meaning out of the evidence, the
+        other direction.
       construe: >-
         = to read a meaning into words in a legal or literary register, as in
-        construe an insult: too formal and too narrow for a plain research
-        question
+        'construe an insult'; too formal and too narrow for a plain question
+        about meaning.
       elucidate: >-
-        = a formal transitive verb, so you elucidate the findings, never how
-        should we elucidate: it means clarifying something for others, not
-        construing it
+        = a formal transitive verb, so you elucidate the evidence, never a
+        question with how; it means clarifying something for others, not
+        construing it.
       judge: >-
-        = to assess the worth or quality of something, as in judge the evidence:
-        these sentences ask for a meaning to be read, not a verdict on quality
+        = to assess the worth or quality of something, as in 'judge the
+        evidence'; the question asks for a meaning to be read, not a verdict on
+        quality.
     syn_nuance: >-
       All concern meaning, but the direction differs. Interpret works out a
-      meaning from findings, a silence or symbols, and it takes interpret as.
+      meaning from evidence, a sign or symbols, and it takes 'interpret as'.
       Translate is the two-language sense, decode the cipher sense, and read and
-      understand are plainer, less deliberate versions of construing. Explain runs
-      the other way, giving reasons to others.
+      understand are plainer, less deliberate versions of construing. Explain
+      runs the other way, giving reasons to others.
     components:
       - spelling
       - definitions
@@ -1738,35 +1719,35 @@ words:
       - fussy
     syn_avoid:
       complicated: >-
-        = hard to follow or hard to do, so it reads as a criticism; machinery can
-        be complicated, but calling a pattern complicated is a complaint rather
-        than a compliment
+        = hard to follow or hard to do, so it reads as a criticism; a device can
+        be complicated, but calling a design complicated is a complaint rather
+        than a compliment.
       convoluted: >-
         = twisted and hard to unpick, and it normally takes an abstract noun: a
-        process, an argument, a system; a mechanism or a pattern is intricate, not
-        convoluted
+        process, an argument, a system; a device or a design is intricate, not
+        convoluted.
       detailed: >-
-        = full of fine points, a word for information, a report or a description;
-        machinery has parts rather than details, so use "complex machinery" or
-        "elaborate workings"
+        = full of fine points, a word for information, a report or a
+        description; a device has parts rather than details, so use 'complex' or
+        'elaborate'.
       delicate: >-
-        = finely made and easily damaged, the frame of "a delicate mechanism,
-        balance or instrument"; it warns about fragility, not about the number of
-        interacting parts
+        = finely made and easily damaged, as in 'a delicate mechanism, balance
+        or instrument'; it warns about fragility, not about the number of
+        interacting parts.
       ornate: >-
-        = heavily decorated, the frame of "ornate carving, an ornate facade"; it
-        describes looks and workmanship, not complexity of working
+        = heavily decorated, as in 'ornate carving' or 'an ornate facade'; it
+        describes looks and workmanship, not complexity of working.
       fine: >-
-        = of high quality, or very small in "fine detail"; it is a word for
+        = of high quality, or very small in 'fine detail'; it is a word for
         workmanship and for scale, and it says nothing about how the parts
-        interact
+        interact.
       fussy: >-
         = over-fussy about small details, and it is informal and negative; it
-        criticises a person or a style, not the complexity of a mechanism
+        criticises a person or a style, not the complexity of a device.
     syn_nuance: >-
       These all describe something with many working parts, but the judgement
-      differs. Intricate and elaborate are approving and take "machinery, a
-      pattern, a design". Complex is neutral and suits systems and processes,
+      differs. Intricate and elaborate are approving and suit a device, a design
+      or a piece of work. Complex is neutral and suits structures and processes,
       detailed counts the fine points and fits descriptions, and complicated and
       convoluted are critical, so avoid them in praise.
     components:
@@ -1831,25 +1812,25 @@ words:
       - valuable
     syn_avoid:
       inbuilt: >-
-        = built into a design or a machine ("inbuilt safeguards"); worth is not a
-        part anyone installed, so "inbuilt value" is not a phrase
+        = built into a design or a machine, as in 'inbuilt safeguards'; worth is
+        not a part anyone installed, so 'inbuilt worth' is not a phrase.
       integral: >-
-        = necessary to complete something ("integral to the project"): it ranks a
-        part by how important it is, rather than naming worth that is there already
+        = necessary to complete something, as in 'integral to the whole': it
+        ranks a part by how important it is, rather than naming worth that is
+        there already.
       essential: >-
-        = absolutely necessary, so it belongs to what you must have, not to the value
-        something carries by its own nature
+        = absolutely necessary, so it belongs to what you must have, not to the
+        worth something carries by its own nature.
       valuable: >-
-        = worth a lot in someone's judgement, a money sense; "intrinsic" says the
-        worth is in the thing itself, whether or not the market agrees
+        = worth a lot in someone's judgement, a money sense; intrinsic says the
+        worth is in the thing itself, whether or not the market agrees.
     syn_nuance: >-
-      All of these say the quality is there of its own accord, without anything adding
-      it. Intrinsic takes "to" and covers worth that belongs to the thing itself —
-      value, motivation, merit. Inherent is its near twin but takes "in" and covers an
-      inseparable part: where both fit, as in curiosity intrinsic to human nature, the
-      preposition is the only difference. Innate is the inborn version and belongs to
-      people and animals; inbuilt is the mechanical one; genuine and natural are the
-      plain, looser ways to say the same thing.
+      All of these say the quality is there of its own accord, without anything
+      adding it. Intrinsic takes 'to' and covers worth that belongs to the thing
+      itself. Inherent is its near twin but takes 'in' and covers an inseparable
+      part. Innate is the inborn version and belongs to people and animals;
+      inbuilt is the mechanical one; genuine and natural are the plain, looser
+      ways to say the same thing.
     components:
       - spelling
       - definitions
@@ -1895,38 +1876,37 @@ words:
       - solve
     syn_avoid:
       explore: >-
-        = to look round a field in a broad, open way, as in explore space: it does
-        not fit one past incident and it drops the search for an explanation
+        = to look round a field in a broad, open way, as in 'explore space'; it
+        does not fit one past event and it drops the search for an explanation.
       look into: >-
-        = an informal phrasal verb for checking up, which suits police work but
-        clashes with the formal register of scientific research into a disease
+        = an informal phrasal verb for checking up, which suits official work
+        but clashes with the formal register of scientific research.
       study: >-
         = to give a subject sustained academic attention, so it belongs with
-        scientists and a disease: police study a scene over weeks, but an inquiry
-        into a single incident is narrower
+        researchers and a field; an inquiry into a single past event is
+        narrower.
       uncover: >-
-        = to discover what was hidden, so you uncover a fact, a corruption or the
-        truth: the incident is already known, so uncover takes the wrong object
-        here
+        = to discover what was hidden, so you uncover a fact, a corruption or
+        the truth; the event is already known, so uncover takes the wrong
+        object.
       inspect: >-
         = to check an object or site officially for faults or safety, as in
-        inspect a factory: police do not inspect an incident, they investigate it
+        'inspect a factory'; you do not inspect an event, you investigate it.
       research: >-
-        = to work systematically on a subject or field, as in research a disease:
-        it takes a topic rather than a past event such as an incident
+        = to work systematically on a subject or field, as in 'research a
+        subject'; it takes a topic rather than a past event.
       audit: >-
-        = an official review of money, accounts or a procedure, as in an audit of
-        the system: no criminal or scientific inquiry takes that frame
+        = an official review of money, accounts or a procedure, as in 'an audit
+        of the system'; no formal inquiry into an event takes that pattern.
       solve: >-
-        = to find the answer to a puzzle, so you solve a case or a murder: an
-        inquiry is only just starting in this frame, which solve assumes is
-        finished
+        = to find the answer to a puzzle, so you solve a case or a mystery; an
+        inquiry is only just starting, which solve assumes is finished.
     syn_nuance: >-
       All mean looking into something to find out what happened. Investigate is
-      the formal, neutral verb and takes a case, an incident, a cause or a
+      the formal, neutral verb and takes a case, an event, a cause or a
       complaint. Probe and look into add pressure or informality, examine is the
-      closest plain alternative, while explore and study are broader and belong to
-      research into a field or a cause over time.
+      closest plain alternative, while explore and study are broader and belong
+      to research into a field or a cause over time.
     components:
       - spelling
       - definitions
