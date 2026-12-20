@@ -108,15 +108,16 @@ words:
           - outdated
           - outmoded
           - superseded
-      - the: The old equipment is now obsolete.
+      - the: The 15-year-old computer is now obsolete.
         syns:
           - superseded
           - antiquated
+          - outdated
         avoid:
           archaic: >-
             = belonging to an earlier age, the word for language, spelling and
-            custom, not for machinery put out of use; "now archaic" suggests
-            ancient history rather than equipment retired from service
+            custom, not for a device put out of use; a machine this old is
+            antiquated rather than archaic
     syn_notes:
       outdated: old-fashioned
       outmoded: no longer fashionable
@@ -137,9 +138,6 @@ words:
       archaic: >-
         = belonging to the distant past, used of language and custom; it labels
         a form that survives, not something replaced or put out of use.
-      outdated: >-
-        = behind the times but still usable, the word for views, fashions and
-        information; it does not say that a device is out of action.
       outmoded: >-
         = no longer fashionable or current, of styles, methods and ideas; where
         a replacement is meant, superseded points at the newer version.
