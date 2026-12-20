@@ -915,6 +915,7 @@ words:
     synonyms:
       - vital
       - essential
+      - imperative
       - critical
       - key
       - necessary
@@ -928,12 +929,17 @@ words:
           - essential
           - key
         avoid:
+          imperative: >-
+            = urgent and taking "it is imperative that" or "imperative to + verb",
+            so it does not describe a factor's relation to a noun the way "crucial
+            to the success" does
           necessary: >-
             = required, and it belongs with for, as in "necessary for success"; the
             frame here is "is crucial to + noun", where a plain adjective will not
             take necessary to
       - the: It is crucial that we act quickly.
         syns:
+          - imperative
           - essential
           - necessary
           - vital
@@ -944,6 +950,9 @@ words:
           - essential
           - critical
         avoid:
+          imperative: >-
+            = absolutely necessary, and it takes "it is imperative that" or
+            "imperative to + verb"; it cannot stand before a noun such as "role"
           necessary: >-
             = required, and it belongs with for, as in "necessary for success"; the
             frame here is "play a crucial role", so the word would have to stand
@@ -951,6 +960,7 @@ words:
     syn_notes:
       vital: absolutely needed for success
       essential: indispensable
+      imperative: absolutely necessary, urgent
       critical: decisive, make-or-break
       key: the most important factor
       necessary: needed
