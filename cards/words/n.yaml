@@ -71,41 +71,35 @@ words:
       - superfluous
     syn_avoid:
       required: >-
-        = demanded by a rule, a form or a person ("qualifications are required");
-        right for registration, but "required funding" and "required luggage"
-        suggest an outside rule rather than a speaker's choice
+        = demanded by a rule, a form or a person; it suggests an outside rule
+        rather than a speaker's judgement of need.
       important: >-
         = of great significance, a judgement of value rather than a requirement:
-        it fits luggage that matters, but registering before the deadline and
-        funding research are rules and needs, not things that are merely
-        significant
+        it suits things that matter, but a rule or a need is not merely
+        significant.
       vital: >-
-        = the whole depends on it, a stronger claim ("vital organs"); it fits
-        funding, but not "vital luggage", and for registration it sounds more
-        urgent than a plain requirement
+        = the whole depends on it, a stronger claim, as in 'vital organs'; it
+        suits a need, but it sounds more urgent than a plain requirement.
       feasible: >-
-        = possible to do ("it is feasible to register by post"); it answers
-        whether something can happen, while necessary answers whether it must, so
-        the two test different questions
+        = possible to do, as in 'it is feasible to register by post'; it answers
+        whether something can happen, while necessary answers whether it must.
       beneficial: >-
-        = good for you but not required ("a beneficial habit"); luggage has to be
-        limited, not merely useful, and this sentence counts weight rather than
-        benefit
+        = good for you but not required, as in 'a beneficial habit'; it names a
+        benefit rather than a requirement.
       minimal: >-
-        = the smallest amount possible ("minimal luggage"); it is a quantity word,
-        so it says the aim is a low total, while necessary says only that the
-        requirement is being met
+        = the smallest amount possible; it is a quantity word, so it says the
+        aim is a low total, while necessary says only that the requirement is
+        being met.
       superfluous: >-
-        = more than is needed, the exact opposite; fine in "superfluous items",
-        but it can never fill a slot where necessary is wanted, since it points to
-        excess rather than need
+        = more than is needed, the exact opposite; it is fine in 'superfluous
+        items', but it cannot replace necessary, since it points to excess
+        rather than need.
     syn_nuance: >-
-      Necessary, essential and required all fit a thing you cannot do without, but
-      indispensable is absolute, vital adds the sense that the whole depends on
-      it, and required points to an outside rule. In "it is necessary to + verb"
-      they differ mainly in strength, and important shifts the claim to
-      significance; with a noun such as luggage essential and important stay
-      close, where indispensable overstates.
+      Necessary, essential and required all fit a thing you cannot do without,
+      but indispensable is absolute, vital adds the sense that the whole depends
+      on it, and required points to an outside rule. In the pattern 'it is
+      necessary to + verb' they differ mainly in strength, and important shifts
+      the claim to significance.
     components:
       - spelling
       - definitions
@@ -182,43 +176,42 @@ words:
       - intervene
     syn_avoid:
       bargain: >-
-        = to haggle over terms, normally "bargain with someone for/over
-        something"; the bare verb does not take a direct object, so it cannot
-        simply replace "negotiate" before "a contract" or "a deal"
+        = to haggle over terms, normally 'bargain with someone for/over
+        something'; the bare verb does not take a direct object, so it cannot
+        replace negotiate before a noun naming the agreement.
       discuss: >-
-        = to talk about a subject with no promise of agreement; "met to discuss a
-        deal" is fine, but a contract is settled rather than merely raised, and
-        "met to discuss a contract" understates the bargaining
+        = to talk about a subject with no promise of agreement; it understates
+        the bargaining where terms are being settled.
       arrange: >-
-        = to organize things yourself, in the frames "arrange a meeting" or
-        "arrange for a taxi"; a contract is arranged by both sides after they
-        agree, so it cannot stand for the negotiating itself
+        = to organize things yourself, as in 'arrange a visit' or 'arrange for
+        transport'; an agreement is arranged by both sides after they agree, so
+        it cannot stand for the negotiating itself.
       mediate: >-
-        = to step in as a third party between two others, so it needs "between A
-        and B" or a neutral actor; here the two sides are doing the bargaining and
-        neither is standing between
+        = to step in as a third party between two others, so it needs 'between A
+        and B' or a neutral actor; it describes the intermediary, not the two
+        parties bargaining themselves.
       settle: >-
-        = to bring a matter to a definite end, often a debt or a claim, and it is
-        often intransitive ("settle on a price"); at the stage of meeting to
-        negotiate a deal nothing is closed yet
+        = to bring a matter to a definite end, often a debt or a claim, and it
+        is often intransitive, as in 'settle on a price'; at the stage of
+        talking about terms nothing is closed yet.
       confer: >-
-        = to hold a formal talk, normally "confer with someone"; it reports the
-        meeting rather than the bargaining and takes a person with "with", not a
-        contract as its object
+        = to hold a formal talk, normally 'confer with someone'; it reports the
+        exchange rather than the bargaining and takes a person with 'with', not
+        an agreement as its object.
       arbitrate: >-
         = for an impartial body to impose a binding decision, as in salary
-        arbitration; the parties here agree terms themselves, and a neutral party
-        helps them, it does not rule
+        arbitration; the parties agree terms themselves, and a neutral helper
+        does not rule.
       compromise: >-
-        = the concession each side makes, a noun, or the verb of giving ground; it
-        names the settlement already reached, so nobody negotiates a compromise,
-        they reach one
+        = the concession each side makes, a noun, or the verb of giving ground;
+        it names the settlement already reached, so nobody negotiates a
+        compromise, they reach one.
       intervene: >-
-        = to step in to change a course of events, usually to stop harm ("the
-        government intervened"); it takes no contract or dispute as its object
-        here and implies something was going wrong
+        = to step in to change a course of events, usually to stop harm, as in
+        'the government intervened'; it does not take an agreement or a
+        disagreement as its object and implies something was going wrong.
     syn_nuance: >-
-      Negotiate and mediate both assume two sides working towards terms, but
+      Negotiate and mediate both assume two parties working towards terms, but
       negotiate is the two-sided talk itself, bargain adds haggling over terms,
       and settle means the matter is already closed. Discuss reports the talk
       without any promise of terms, while arrange only puts the result in order.
@@ -297,43 +290,41 @@ words:
       - understanding
     syn_avoid:
       belief: >-
-        = a conviction held to be true, often religious or political; "rejected
-        the belief that" works, but the notion of time travel is an idea to
-        consider, not what anyone holds as true
+        = a conviction held to be true, often religious or political; it needs
+        someone who holds it, while a notion is an idea to consider.
       concept: >-
-        = an idea inside a system of thought, so it needs "of" plus an abstract
-        subject; a concept is a category, so "the concept that change is easy"
-        reads badly and cannot be rejected like a claim
+        = an idea inside a system of thought, so it needs 'of' plus an abstract
+        subject; a concept is a category, so 'the concept that ...' reads badly
+        and cannot be rejected like a claim.
       impression: >-
-        = a vague effect left on the senses or the mind by one encounter ("an
-        impression of danger"); nothing here is a reaction to a scene, and an
-        impression carries no truth-claim to reject
+        = a vague effect left on the senses or the mind by one encounter, as in
+        'an impression of danger'; it is a reaction to a scene and carries no
+        truth-claim to reject.
       view: >-
-        = a personal opinion, so it wants a holder ("her view that") or the frame
-        "a view on"; "the view of time travel" suggests a vantage point from which
-        the idea is seen
+        = a personal opinion, so it wants a holder, as in 'her view that', or a
+        phrase like 'a view on'; 'the view of' a subject suggests a vantage
+        point from which the idea is seen.
       ideology: >-
-        = a whole system of political or social ideas, usually held by a group or
-        a party; far too large for one notion about change, and it carries a
-        strong political charge
+        = a whole system of political or social ideas, usually held by a group
+        or a party; far too large for one notion about a subject, and it carries
+        a strong political charge.
       theory: >-
-        = an explanation built on evidence and testing ("the theory of
-        evolution"); it claims a model, so "the theory of time travel" means a
-        proposed science, not an idea that fascinates people
+        = an explanation built on evidence and testing, as in 'the theory of
+        evolution'; it claims a model, so 'the theory of' a subject means a
+        proposed science, not an idea that fascinates people.
       attitude: >-
-        = a settled, often emotional stance, which normally takes "to" or
-        "towards" ("an attitude to risk"); a that-clause after it describes a
-        stance, not a neutral notion about a subject
+        = a settled, often emotional stance, which normally takes 'to' or
+        'towards', as in 'an attitude to risk'; a that-clause after it describes
+        a stance, not a neutral notion about a subject.
       understanding: >-
-        = the grasp a person has, so it needs a human subject ("a student's
-        understanding of grammar"); the notion of time travel is the idea itself,
-        not anyone's comprehension of it
+        = the grasp a person has, so it needs a human subject, as in 'a person's
+        understanding of a subject'; the notion of a subject is the idea itself,
+        not anyone's comprehension of it.
     syn_nuance: >-
-      Notion is the idea itself, held as a thought to be entertained. Notion, idea
-      and concept all take "of" for a topic ("the notion of time travel"), and
-      notion, idea, belief, view and impression all work before a that-clause, but
-      belief and view need someone who holds them and impression is only a vague
-      first reaction.
+      Notion is the idea itself, held as a thought to be entertained. Notion,
+      idea and concept all take 'of' for a topic, and notion, idea, belief, view
+      and impression all work before a that-clause, but belief and view need
+      someone who holds them and impression is only a vague first reaction.
     components:
       - spelling
       - definitions
