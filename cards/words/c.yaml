@@ -319,7 +319,11 @@ words:
           - effect
           - impact
           - repercussion
-          - outcome
+        avoid:
+          outcome: >-
+            = the final result of a bounded process, as in "the outcome of the
+            trial"; an ongoing effect of a condition is named by "consequence"
+            or "result"
       - the: The new policy had an unforeseen consequence.
         syns:
           - result
@@ -379,8 +383,9 @@ words:
         in 'repercussions for wages'; the singular with an indefinite article is
         not idiomatic for this kind of result.
     syn_nuance: >-
-      Consequence, result and outcome are neutral and take an of-phrase, so they
-      fit any following event. Effect and impact prefer an effect on X, with
+      Consequence, result and outcome are neutral and take an of-phrase, though
+      outcome points to the end of a process rather than an ongoing effect.
+      Effect and impact prefer an effect on X, with
       impact far stronger and usually negative, while repercussion is an
       indirect knock-on, normally plural.
     components:
