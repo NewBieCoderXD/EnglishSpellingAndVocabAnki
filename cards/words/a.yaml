@@ -414,10 +414,13 @@ words:
             the weather; the effects here are harm done to ecosystems, not a
             merely unfavourable deal
       - the: Adverse economic conditions slowed the recovery.
+        notes:
+          detrimental: less common
         syns:
           - unfavourable
           - harmful
           - damaging
+          - detrimental
     syn_notes:
       harmful: causing harm
       detrimental: harmful (formal)
@@ -430,10 +433,6 @@ words:
       - negative
       - unhealthy
     syn_avoid:
-      detrimental: >-
-        = formal, and it most naturally takes "to" or modifies "effects" or "impact";
-        before a plain noun such as conditions it sounds less natural than adverse or
-        unfavourable.
       unfavourable: >-
         = merely not to one's advantage, the usual word for conditions, odds or weather;
         it is too weak for effects that mean actual harm.
@@ -455,8 +454,9 @@ words:
     syn_nuance: >-
       All of these describe a bad effect, and most sit before a noun: adverse is the
       neutral default with conditions and weather, harmful is the plain all-round
-      word, detrimental is the most formal and prefers effects or impact, damaging
-      stresses actual damage, and unfavourable only means not advantageous.
+      word, detrimental is the most formal and prefers effects or impact, though it
+      can also describe conditions, damaging stresses actual damage, and
+      unfavourable only means not advantageous.
     components:
       - spelling
       - definitions
