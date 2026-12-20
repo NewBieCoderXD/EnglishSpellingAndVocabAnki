@@ -97,8 +97,11 @@ words:
           - prevalent
           - common
           - rampant
-          - extensive
         avoid:
+          extensive: >-
+            = covering a large extent, so it describes damage or the ground
+            affected; how often a disease occurs in a population is reported by
+            "prevalent" or "common"
           pervasive: >-
             = spreading through every part of something, so it suits an influence,
             a smell or a system that runs through a whole; "pervasive in rural

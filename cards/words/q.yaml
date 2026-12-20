@@ -18,7 +18,6 @@ words:
       - the: Travelers were kept in quarantine.
         syns:
           - isolation
-          - seclusion
           - confinement
         avoid:
           detention: >-
