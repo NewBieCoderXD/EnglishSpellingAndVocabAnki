@@ -86,51 +86,45 @@ words:
       - overjoyed
     syn_avoid:
       glad: >-
-        = pleased about one piece of news; it takes glad to + verb or glad that,
-        and it never takes the preposition with, so very glad with her exam
-        results is wrong.
+        = pleased about a particular piece of information; it takes 'glad to +
+        verb' or 'glad that' and never takes the preposition 'with'.
       pleased: >-
-        = satisfied with a result, so pleased with her exam results works; it is
-        good English in I am pleased to hear, but more formal and more about
-        satisfaction than about feeling happy.
+        = satisfied with an outcome, so it takes 'pleased with'; it also takes
+        'pleased to + verb' and is more formal and more about satisfaction than
+        about general happiness.
       content: >-
-        = calmly satisfied, and it takes content with; it names a settled, quiet
-        state, so it does not fit the warm reaction in I am happy to hear you got
-        the job.
+        = calmly satisfied, and it takes 'content with'; it names a settled,
+        quiet state rather than a warm reaction to something just heard.
       delighted: >-
-        = very pleased, and almost always about one specific good event, so it
-        needs delighted with or delighted to + verb; the general wellbeing of felt
-        happy after years of stress is too broad.
+        = very pleased, almost always about one specific good event, so it takes
+        'delighted with' or 'delighted to + verb'; it is too narrow for a
+        general state of wellbeing.
       joyful: >-
-        = full of visible joy, and it usually describes an occasion or a person (a
-        joyful celebration); it is bookish for I am joyful to hear and wrong for a
-        private feeling.
+        = full of visible joy, and it usually describes an occasion or a person,
+        as in 'a joyful celebration'; it is bookish with an infinitive and does
+        not describe a private feeling.
       satisfied: >-
-        = content with a result, and it needs satisfied with; it names contentment
-        with an outcome, not the general wellbeing of after years of stress, he
-        finally felt happy.
+        = content with an outcome, and it needs 'satisfied with'; it names
+        contentment with an outcome rather than a general state of wellbeing.
       cheerful: >-
-        = habitually merry, a lasting trait of a person or a tone (a cheerful
-        colleague); it does not describe a private reaction to news or to exam
-        results.
+        = habitually merry, a lasting trait of a person or a tone, as in 'a
+        cheerful colleague'; it does not describe a private reaction to a
+        particular piece of information or outcome.
       elated: >-
-        = extremely happy, usually for a moment and rather literary; far too
-        strong for the plain state of very happy with her exam results or of felt
-        happy after stress.
+        = extremely happy, usually for a moment and rather literary; it is far
+        stronger than a plain state of happiness.
       merry: >-
-        = festive and jolly, and now literary or confined to set phrases like
-        merry Christmas and a merry crowd; it cannot describe one person's private
-        feeling.
+        = festive and jolly, now literary or confined to set phrases such as
+        'merry Christmas'; it does not describe one person's private feeling.
       overjoyed: >-
-        = wild with joy, stronger and more emotional than these frames allow; it
-        wants a named cause and is too extreme for happy to hear or happy with a
-        result.
+        = wild with joy, much stronger and more emotional than the plain word;
+        it wants a named cause and is too extreme for ordinary happiness.
     syn_nuance: >-
-      All five name a positive feeling, but the frame decides. Glad and delighted
-      attach to news (glad to hear, delighted with the result), pleased and
-      content take with (pleased with your marks, content with what you have), and
-      content and joyful are calm settled states, not reactions, so felt happy
-      after stress takes those two.
+      All five name a positive feeling, but they differ in what they attach to.
+      Glad and delighted respond to a specific piece of information and take an
+      infinitive or 'with'; pleased and content take 'with' and name
+      satisfaction; content and joyful can also describe a calm settled state
+      rather than a reaction.
     components:
       - synonyms
   - word: harmony
@@ -230,36 +224,38 @@ words:
       - wholesale
     syn_avoid:
       whole: >-
-        = a complete thing in itself, and it is a count noun: "the whole approach"
-        is fine, but "a whole approach" or "whole measures" does not work here
+        = a complete thing in itself, and it is a count noun; it does not work
+        as an adjective before an indefinite article or before a plural noun in
+        this sense.
       integrated: >-
-        = physically or administratively joined into one system, as in an
-        integrated network: it fits these measures, but a single approach has
-        nothing to be joined to
+        = physically or administratively joined into one system, as in 'an
+        integrated network'; it suits several parts joined together, not a
+        single thing with nothing to join.
       all-round: >-
-        = good at many different things, a British word for a person ('an
-        all-round player'); with a method or approach the usual words are
-        comprehensive or integrated
+        = good at many different things, a British word for a person, as in 'an
+        all-round player'; with a method the usual words are comprehensive or
+        integrated.
       systematic: >-
         = following a fixed, orderly method, so it is about rigour rather than
-        scope: "a systematic approach" is good English but means method, not the
-        whole picture
+        scope; it describes how something is done, not how much of a subject is
+        covered.
       total: >-
-        = the complete amount, and it belongs with numbers ("a total of 200") or
-        with failure and collapse: it cannot modify "approach" or "measures"
+        = the complete amount, and it belongs with numbers, as in 'a total of
+        200', or with failure and collapse; it does not describe coverage across
+        aspects of a subject.
       global: >-
-        = concerning the whole world, as in global warming: in a holistic approach
-        to health the scope is the whole person, not the planet
+        = concerning the whole world, as in 'global warming'; it names worldwide
+        scope rather than coverage of all aspects of a subject.
       wholesale: >-
-        = sweeping and complete, and it normally modifies a change ("wholesale
-        reforms", "wholesale closure"): it says how much is affected, not how many
-        aspects are covered
+        = sweeping and complete, and it normally modifies a change, as in
+        'wholesale reforms'; it says how much is affected, not how many aspects
+        are covered.
     syn_nuance: >-
-      All mean covering the whole subject instead of one part, but the noun after
-      the adjective decides. An approach or a view takes holistic, comprehensive
-      or overall, and measures or systems that merge fields take integrated.
-      All-round is the British word for a person good at many things, and whole is
-      a count noun.
+      All mean covering the whole subject instead of one part, but they differ
+      in what they modify. Holistic, comprehensive and overall suit a method or
+      a view; integrated suits several connected parts joined into one system.
+      All-round is the British word for a person good at many things, and whole
+      is a count noun.
     components:
       - spelling
       - definitions
@@ -305,36 +301,36 @@ words:
       - axiom
     syn_avoid:
       premise: >-
-        = a starting point a whole argument rests on, as in the premise of an
-        argument: data can support or refute a hypothesis, so 'our premise' is
-        never the thing the results back
+        = a starting point an argument rests on, as in 'the premise of an
+        argument'; it is not the statement that evidence supports or refutes.
       assumption: >-
-        = something taken for granted without being tested, so it takes "on the
-        assumption that": testing settles a hypothesis and leaves an assumption
-        standing
+        = something taken for granted without being tested, so it takes 'on the
+        assumption that'; a test settles a hypothesis and leaves an assumption
+        standing.
       thesis: >-
-        = the central claim of a paper, argument or dissertation, argued over many
-        pages rather than tested: it is not one testable statement
+        = the central claim of a paper, argument or dissertation, argued over
+        many pages rather than tested; it is not a single testable statement.
       conjecture: >-
         = a guess built on very little evidence, and the word itself marks low
-        certainty: too weak for "tested the hypothesis with new data"
+        certainty; it is too weak where a tested explanation is meant.
       speculation: >-
-        = open-ended guessing with no evidence behind it, and it takes speculation
-        about or over: it reads wrong after "support our" or "tested the"
+        = open-ended guessing with no evidence behind it, and it takes
+        'speculation about' or 'speculation over'; it does not describe a
+        statement that is supported or tested.
       prediction: >-
         = what you expect to happen next, so the outcome confirms or fails a
-        prediction: a hypothesis explains why something happens and is the one you
-        test
+        prediction; it forecasts an event rather than explaining why something
+        happens.
       axiom: >-
         = a truth taken as self-evident and never proved, the opposite of a
-        hypothesis, which is precisely what evidence tests
+        hypothesis, which is what evidence tests.
     syn_nuance: >-
       All mean a statement put forward, but only some are meant to be tested.
-      Hypothesis and theory = an explanation that data can support or refute,
-      premise = the starting point a whole argument rests on, assumption =
-      something taken for granted to get work done, supposition = a tentative case
-      granted for the sake of argument, and proposition = a claim put forward for
-      debate, not a suggested plan.
+      Hypothesis and theory name an explanation that evidence can support or
+      refute, premise the starting point an argument rests on, assumption
+      something taken for granted to get work done, supposition a tentative case
+      granted for the sake of argument, and proposition a claim put forward for
+      debate rather than a suggested plan.
     components:
       - spelling
       - definitions
