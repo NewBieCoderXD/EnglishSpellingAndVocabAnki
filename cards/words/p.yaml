@@ -115,41 +115,41 @@ words:
       - phenomenal
     syn_avoid:
       development: >-
-        = a new situation that comes about over time ("political developments");
-        it is accepted for globalisation and migration, but the Northern Lights
-        have always been there, so nothing is developing
+        = a new situation that comes about over time, as in 'political
+        developments'; it needs something changing, not a long-standing natural
+        display.
       event: >-
-        = something that happens at a stated time and place ("a sporting event");
-        it is accepted for the Northern Lights, but a pattern seen across many
-        countries is not one dated happening
+        = something that happens at a stated time and place, as in 'a sporting
+        event'; it names one dated happening, not a pattern seen across many
+        places.
       trend: >-
-        = a general direction that figures move in ("a downward trend"); it is
-        accepted for globalisation, but a single display has no direction over
-        time and a phenomenon is not a measured series
+        = a general direction that figures move in, as in 'a downward trend'; it
+        needs a series over time, not a single display or a phenomenon with no
+        direction.
       incidence: >-
-        = the rate at which something happens ("a high incidence of disease"); it
-        is a statistic counting cases in a population, whereas the aurora is the
-        thing itself and is not measured by frequency
+        = the rate at which something happens, as in 'a high incidence of
+        disease'; it is a statistic counting cases in a population, whereas the
+        thing itself is not measured by frequency.
       spectacle: >-
-        = a show put on for an audience, as in "the opening spectacle"; fine in "a
-        natural spectacle", but the word adds scale and entertainment that the
-        plain report of the Northern Lights does not need
+        = a show put on for an audience, as in 'the opening spectacle'; a
+        natural spectacle adds scale and entertainment that a plain report does
+        not need.
       anomaly: >-
-        = something that departs from what is normal ("a statistical anomaly");
-        the display is rare, so the word overstates the oddity and frames it as a
-        deviation rather than a regular process
+        = something that departs from what is normal, as in 'a statistical
+        anomaly'; it frames a rare sight as a deviation rather than a regular
+        process.
       outbreak: >-
-        = the sudden start of a disease or a fire across an area ("a disease
-        outbreak"); it needs a harmful event that spreads, and nothing is
-        spreading when the sky lights up
+        = the sudden start of a disease or a fire across an area, as in 'a
+        disease outbreak'; it needs a harmful event that spreads.
       phenomenal: >-
-        = an adjective meaning outstanding ("a phenomenal athlete"); good English,
-        but it is the wrong part of speech for a noun slot after "a natural ___"
+        = an adjective meaning outstanding, as in 'a phenomenal athlete'; it is
+        the wrong part of speech where a noun is needed.
     syn_nuance: >-
-      A phenomenon is a thing that can be observed, and the family splits by what
-      it stresses. Occurrence is the neutral count of something happening, trend
-      and development need change over time, and event needs a single dated
-      happening. A natural phenomenon can last minutes, so it has no direction.
+      A phenomenon is a thing that can be observed, and the family splits by
+      what it stresses. Occurrence is the neutral count of something happening,
+      trend and development need change over time, and event needs a single
+      dated happening. A natural phenomenon can be brief, so it has no
+      direction.
     components:
       - spelling
       - definitions
@@ -215,35 +215,32 @@ words:
       - tenable
     syn_avoid:
       credible: >-
-        = believable because the source is trustworthy, so it judges a witness, a
-        story or an account rather than how well a claim fits the facts; "a credible
-        explanation" rates the person giving it, and a link between two events is
-        judged on the evidence, not on who describes it
+        = believable because the source is trustworthy, so it judges a source or
+        an account rather than how well a claim fits the facts.
       convincing: >-
-        = so persuasive that it settles the question, the frame of "a convincing
-        argument or witness"; a suspected link between events is only reasonable
-        or possible, never convincing yet
+        = so persuasive that it settles the question, as in 'a convincing
+        argument'; a suspected connection is only reasonable or possible, never
+        convincing yet.
       possible: >-
-        = able to happen at all, which admits far more than plausible; "a possible
-        explanation" leaves room for one that is merely imaginable
+        = able to happen at all, which admits far more than plausible; a
+        possible claim leaves room for one that is merely imaginable.
       feasible: >-
-        = possible to carry out in practice, the frame of "a feasible plan,
-        timetable or option"; it is about practicality and logistics, not about
-        whether a claim is believable
+        = possible to carry out in practice, as in 'a feasible plan' or 'a
+        feasible option'; it is about practicality, not about whether a claim is
+        believable.
       logical: >-
-        = following from the premises, so it grades the structure of an argument;
-        an argument can be logical and still rest on false facts
+        = following from the premises, so it grades the structure of an
+        argument; an argument can be logical and still rest on false facts.
       tenable: >-
-        = able to be defended against criticism, a formal word for a hypothesis, a
-        theory or a position; it does not fit an explanation, which is judged on
-        its truth
+        = able to be defended against criticism, a formal word for a hypothesis,
+        a theory or a position; it does not fit a claim that is judged on how
+        well it fits the facts.
     syn_nuance: >-
-      All five say a statement can be accepted, but they grade how far. Plausible
-      means it fits the facts and could be true, so it is the default hedge. Likely
-      grades probability and fits both "a likely explanation" and "a likely link",
-      credible judges the trustworthiness of the source and convincing the strength
-      of the case, reasonable rates the judgement itself, and possible admits far
-      more than plausible does.
+      All five say a statement can be accepted, but they grade how far.
+      Plausible means it fits the facts and could be true, so it is the default
+      hedge. Likely grades probability, credible judges the trustworthiness of a
+      source, convincing the strength of a case, reasonable rates the judgement
+      itself, and possible admits far more than plausible does.
     components:
       - spelling
       - definitions
@@ -332,29 +329,28 @@ words:
       - expectation
     syn_avoid:
       supposition: >-
-        = a tentative case granted for the sake of argument, so it needs 'that':
-        'on the supposition of innocence' is not English, and the word never
-        carries the legal sense of a presumption
+        = a tentative case granted for the sake of argument, so it needs 'that';
+        the fixed legal phrase uses 'presumption', not 'supposition'.
       guess: >-
         = hit on by chance with nothing behind it; a presumption is held until
-        disproved, which is the opposite of a guess
+        disproved, which is the opposite of a guess.
       hypothesis: >-
-        = an explanation you put to the test; a presumption is taken as true with
-        no test at all, which is how law and convention keep it in place
+        = an explanation you put to the test; a presumption is taken as true
+        with no test at all, which is how law and convention keep it in place.
       opinion: >-
-        = a view the speaker owns and argues for; a presumption goes unstated and
-        unargued, held by law or by custom
+        = a view the speaker owns and argues for; a presumption goes unstated
+        and unargued, held by law or by custom.
       theory: >-
-        = a developed system of explanation tested against data, so 'on the theory
-        that' changes the meaning: a theory has to earn the truth
+        = a developed system of explanation tested against data, so 'on the
+        theory that' changes the meaning: a theory has to earn the truth.
       expectation: >-
-        = what you expect to happen next; a presumption is about something already
-        taken as true, not about a future outcome
+        = what you expect to happen next; a presumption is about something
+        already taken as true, not about a future outcome.
     syn_nuance: >-
       Presumption is the confident, by-default member of the family: law or
-      convention holds it true until disproved, as in 'on the presumption of
-      innocence'. Assumption is the neutral everyday word, supposition is the same
-      idea framed as an argument, and a guess has nothing behind it at all.
+      convention holds it true until disproved. Assumption is the neutral
+      everyday word, supposition is the same idea framed as an argument, and a
+      guess has nothing behind it at all.
     components:
       - spelling
       - definitions
@@ -451,42 +447,39 @@ words:
       - speed up
     syn_avoid:
       put first: >-
-        = a separable phrasal verb, so its object goes between the parts ("put
-        safety first"); it cannot drop into the single-word slot of the target,
-        where "put first safety above all" reads wrong
+        = a separable phrasal verb, so its object goes between the parts, as in
+        'put the item first'; it cannot be packed into a single-word verb
+        position.
       emphasize: >-
-        = to give extra weight to a point in speech or text ("emphasized the
-        risks"); it stresses a message instead of choosing between two things, so
-        it has no slot for studies over socialising
+        = to give extra weight to a point in speech or text, as in 'emphasized
+        the risks'; it stresses a message instead of choosing between options.
       favour: >-
-        = to prefer one option as a matter of taste, and the frame is a person
-        plus a noun ("she favours her studies"); it ranks nothing, so it cannot
-        express a plan in which something comes first
+        = to prefer one option as a matter of taste, and the pattern is a person
+        plus a noun, as in 'a person favours an option'; it ranks nothing, so it
+        cannot express a plan in which something comes first.
       prefer: >-
-        = to like A more than B, and it needs both options, as in "prefer A to B"
-        or "prefer A over B"; "we must prefer safety above all" is wrong, as no
-        rival option and no ranking are given
+        = to like A more than B, and it needs both options, as in 'prefer A to
+        B' or 'prefer A over B'; without a rival option there is no ranking.
       focus on: >-
-        = a phrasal verb that must take "on" ("focus on the urgent tasks"), so it
-        is fine English here, but it narrows attention to one topic instead of
-        deciding what comes first in a plan
+        = a phrasal verb that must take 'on', as in 'focus on the item'; it
+        narrows attention to one topic instead of deciding what comes first in a
+        plan.
       value: >-
-        = to hold something in high esteem ("we value safety"); it states a
-        standing attitude, not a decision to do one thing before another, so
-        "value safety above all" praises rather than sequences
+        = to hold something in high esteem, as in 'to value a principle'; it
+        states a standing attitude, not a decision to do one thing before
+        another.
       promote: >-
-        = to advance someone in rank, or to advertise a product ("promote a new
-        line"); it changes status or publicity, whereas here the tasks are only
-        being ordered, so nothing is promoted
+        = to advance someone in rank, or to advertise a product, as in 'promote
+        a new line'; it changes status or publicity, whereas the items are only
+        being ordered.
       speed up: >-
-        = to make a process happen faster; nothing here is accelerated, only
-        rearranged, and the supervisor who keeps work moving would speed it up
-        only in a rush
+        = to make a process happen faster; the items are rearranged rather than
+        accelerated, and an overseer who keeps work moving would speed it up
+        only in a rush.
     syn_nuance: >-
       All of these decide what comes first, but the object differs. Prioritize,
-      put first and rank work on a list of jobs and take the item itself
-      ("prioritize the urgent tasks"), whereas prefer and favour compare two named
-      options ("prefer studies to socialising"), and emphasize only adds weight to
+      put first and rank work on a list and take the item itself, whereas prefer
+      and favour compare two named options, and emphasize only adds weight to
       what you say.
     components:
       - spelling
@@ -590,46 +583,43 @@ words:
     syn_avoid:
       issue: >-
         = a topic or matter under discussion, the neutral word in business
-        English; too bland for the main problem is a lack of funding, which names
-        a fault, and housing can be an issue in other writing.
+        English; too bland where the point is a fault, though it can name a
+        topic in other writing.
       challenge: >-
         = a task that tests your ability, usually positive; it needs a challenge
-        of doing something, and it cannot name the main fault here, where the
-        point is what is broken, not what tests you.
+        of doing something and cannot name a fault where the point is what is
+        broken.
       obstacle: >-
-        = a barrier that blocks progress, so it needs a noun of movement (an
-        obstacle to progress); too narrow for traffic in general or for a shortage
-        of money, which is not something you must get past.
+        = a barrier that blocks progress, so it needs a noun of movement, as in
+        'an obstacle to progress'; too narrow for a general nuisance or a
+        shortage, which is not something you must get past.
       drawback: >-
-        = a disadvantage attached to a plan or product, so the frame is the main
-        drawback of X is ...; the sentences contain no option or advantage to set
-        the disadvantage against.
+        = a disadvantage attached to a plan or product, so the pattern is 'the
+        main drawback of X is ...'; it needs an option or advantage to set the
+        disadvantage against.
       trouble: >-
-        = difficulty in general, and it is uncountable (have trouble finding); too
-        vague for a serious problem in most big cities, which names a named fault
-        of a system.
+        = difficulty in general, and it is uncountable, as in 'have trouble
+        finding'; too vague for a serious fault in a system.
       flaw: >-
-        = a defect in how something is made, so it needs a flaw in the design;
-        traffic and a lack of funding are not defects in an object, and a problem
-        can be a shortage rather than a fault.
+        = a defect in how something is made, so it needs a flaw in the design; a
+        shortage is not a defect in an object, and a problem can be a lack
+        rather than a fault.
       dilemma: >-
-        = a hard choice between two options, and it needs a dilemma about or a
-        dilemma for; the three sentences describe a fault, not a decision to be
-        made.
+        = a hard choice between two options, and it needs 'a dilemma about' or
+        'a dilemma for'; the point is a fault, not a decision to be made.
       worry: >-
-        = something that causes anxiety, and it takes a worry about or a worry
-        for; it frames the trouble as a person's unease, while these sentences
-        state an objective fault.
+        = something that causes anxiety, and it takes 'a worry about' or 'a
+        worry for'; it frames trouble as a person's unease rather than an
+        objective fault.
       snag: >-
         = a small unexpected obstacle, and it is informal; far too minor for a
-        serious problem in most big cities, where the fault is large and
-        structural.
+        serious fault that is large and structural.
     syn_nuance: >-
-      Problem is the general word and the others narrow it. Difficulty is trouble
-      in doing something, obstacle is a barrier to progress, issue is the neutral
-      topic word, challenge frames a task as a test, and drawback is a
-      disadvantage of a choice, so a lack of funding takes obstacle or drawback,
-      while traffic takes issue or difficulty.
+      Problem is the general word and the others narrow it. Difficulty is
+      trouble in doing something, obstacle is a barrier to progress, issue is
+      the neutral topic word, challenge frames a task as a test, and drawback is
+      a disadvantage of a choice, so a shortage takes obstacle or drawback,
+      while a widespread nuisance takes issue or difficulty.
     components:
       - synonyms
   - word: profit
@@ -798,46 +788,44 @@ words:
       - proceed with
     syn_avoid:
       chase: >-
-        = to run after something in order to catch it ("chase the thief"); it
-        needs a physical runner, so "chase a career" is not English, though "chase
-        the suspect on foot" is exactly right
+        = to run after something in order to catch it, as in 'chase the thief';
+        it needs a physical runner, so it does not describe following a line of
+        work.
       seek: >-
-        = to search for something not yet known, and it takes a plain noun ("seek
-        advice", "seek permission"); nothing is being searched for in "pursue
-        every possible option", and effort is not a hunt
+        = to search for something not yet known, and it takes a plain noun, as
+        in 'seek advice'; it describes a hunt, not a course followed through.
       follow: >-
-        = to go after someone ahead of you, or to obey a rule ("follow the
-        guidelines"); it presupposes a leader or an instruction, and a career is
-        neither, so "follow a career" does not work
+        = to go after someone ahead of you, or to obey a rule, as in 'follow the
+        guidelines'; it presupposes a leader or an instruction, not a line of
+        work.
       strive for: >-
-        = to make a continuous, often strained effort towards a goal ("strive for
-        excellence"); it names the effort, not the course of action, and "strive
-        for the suspect" would mean aiming to catch him
+        = to make a continuous, often strained effort towards a goal, as in
+        'strive for excellence'; it names the effort rather than the course of
+        action.
       aim for: >-
-        = to intend to reach a goal, so it stays on the planning side; "the police
-        aim for the suspect" means they intend to catch him, while pursuing him
-        means actually closing in on him
+        = to intend to reach a goal, so it stays on the planning side; it does
+        not describe actually closing in on someone or something.
       explore: >-
-        = to look into a subject or travel round a place ("explore the options");
-        fine English in the third sentence, but it describes the search itself,
-        not a course of action followed through to the end
+        = to look into a subject or travel round a place, as in 'explore the
+        possibilities'; it describes the search itself, not a course of action
+        followed through to the end.
       hunt: >-
-        = to search hard for something hidden or wanted, in the frames "hunt for"
-        and "hunt down"; it cannot take a bare career or option, and it adds a
-        secretive, aggressive tone
+        = to search hard for something hidden or wanted, with 'hunt for' or
+        'hunt down'; it cannot take a bare goal and adds a secretive, aggressive
+        tone.
       continue: >-
-        = to keep on with an activity already begun ("continue her career");
-        pursuing a career means starting one and working towards it, and it fits
-        neither the suspect nor a list of options
+        = to keep on with an activity already begun, as in 'continue the work';
+        pursuing a line of work means starting it and working towards it, and it
+        does not describe following someone ahead.
       proceed with: >-
-        = a formal phrasal verb that needs "with" plus a noun or "to" plus a verb;
-        it means to go ahead, not to follow something through, and "proceed with
-        the suspect" is not English
+        = a formal phrasal verb that needs 'with' plus a noun or 'to' plus a
+        verb; it means to go ahead, not to follow something through.
     syn_nuance: >-
-      Pursue means following something through in order to reach or obtain it, and
-      it takes that object directly, as in a career, an option or a clue. Seek and
-      strive for search or strain towards the goal, aim for states the intention
-      only, and follow and chase need someone or something ahead of you.
+      Pursue means following something through in order to reach or obtain it,
+      and it takes that object directly, as in a line of work, a course or a
+      clue. Seek and strive for search or strain towards the goal, aim for
+      states the intention only, and follow and chase need someone or something
+      ahead of you.
     components:
       - spelling
       - definitions
