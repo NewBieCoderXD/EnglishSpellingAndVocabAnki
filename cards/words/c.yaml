@@ -102,31 +102,31 @@ words:
       - absolute
     syn_avoid:
       all-inclusive: >-
-        = a package that includes every extra, as in an all-inclusive holiday; the
-        sentence already states the coverage, and the hyphenated label reads
-        clunky beside 'overview'
+        = a hyphenated label for a package that includes every extra, usual with
+        holidays and deals rather than as a general adjective of coverage.
       full: >-
-        = total and undivided, as in 'the full picture'; 'full support' suggests
-        blanket backing with no thought for what is offered, so the deck sets it
-        aside
+        = total and undivided, as in 'the full picture'; before a noun naming a
+        service it suggests blanket backing rather than the extent of what is
+        provided.
       detailed: >-
         = full of small points, as in a detailed report; it measures how much
-        information is packed in, not how wide the coverage runs
+        information is packed in, not how wide the coverage runs.
       broad: >-
-        = wide-ranging, and it belongs with 'overview' and 'outline'; it measures
-        width, while comprehensive claims that nothing has been left out
+        = wide-ranging, measuring width or scope rather than completeness; it
+        pairs with nouns of outline or range rather than claiming that nothing
+        is left out.
       rigorous: >-
         = strict and exact about method, as in rigorous testing; it praises how
-        carefully something was done, not how much of the field it covered
+        carefully something was done, not how much of the field it covered.
       absolute: >-
-        = complete without any limit, as in absolute certainty; far too strong for
-        a report or a support package, which always leave some gaps
+        = complete without any limit, as in absolute certainty; it overstates
+        where coverage is only being described.
     syn_nuance: >-
-      All of these claim that nothing has been left out, but comprehensive
-      describes the coverage of a whole area: it takes 'overview', 'review',
-      'support' or 'insurance', while thorough praises the care of the method,
-      complete stresses that no part is missing, and extensive measures sheer size
-      or spread.
+      All of these claim that nothing has been left out, but they differ in what
+      they measure: comprehensive describes the coverage of a whole area,
+      thorough praises the care taken by a method, complete stresses that no
+      part is missing, extensive measures sheer size or spread, and
+      all-inclusive is the label for a package that includes every extra.
     components:
       - spelling
       - definitions
@@ -248,40 +248,36 @@ words:
     syn_avoid:
       consent: >-
         = permission given by one person who has the authority, as in written
-        consent or consent to + verb; consensus is a group agreeing after
-        discussion, not one party allowing something
+        consent or consent to + verb; a consensus is a group agreeing after
+        discussion, not one party allowing something.
       harmony: >-
-        = peaceful good relations between people, as in in harmony with; it says
-        people get on, not that a question was settled, so a committee does not
-        reach it
+        = peaceful good relations between people, as in 'in harmony with'; it
+        says people get on, not that a question was settled, so it does not take
+        a verb of arriving at a view.
       unanimity: >-
-        = total agreement with no dissent, and reached unanimity is fine, but it
-        clashes with a growing consensus that ..., where the shared view is still
-        forming
+        = total agreement with no dissent, which suits a settled vote rather
+        than a view that is still forming.
       unanimous: >-
-        = the adjective of unanimity, so the frames are a unanimous decision,
-        unanimous support and voted unanimously; it cannot stand as the noun after
-        reached
+        = the adjective of unanimity, used in 'a unanimous decision' or 'voted
+        unanimously'; it cannot stand as the noun after a verb of reaching.
       concord: >-
-        = formal and mostly uncountable, as in 'in concord with'; the frame
-        here is the countable 'reach a consensus', so 'reach a concord' is not
-        the natural phrasing
+        = formal and mostly uncountable, as in 'in concord with'; it is not the
+        countable noun used with a verb of reaching.
       common ground: >-
         = shared ground on which discussion can continue, as in find or reach
-        common ground on X; it names the overlap, not a settled agreement
+        common ground on X; it names the overlap, not a settled agreement.
       majority: >-
-        = more than half, which allows for dissent, so it is a different count;
-        the frames are a majority decision and majority support, never reached a
-        majority
+        = more than half, which allows for dissent, so it names a different
+        count; it combines with 'decision' or 'support', not with a verb of
+        reaching.
       compromise: >-
         = each side giving something up to settle a dispute, as in reach a
-        compromise; it names the settlement of differences, not a shared belief
+        compromise; it names the settlement of differences, not a shared belief.
     syn_nuance: >-
       A consensus is a shared view reached after discussion by a group, and it
-      need not be unanimous. Unanimity adds total agreement and takes with
-      unanimity, accord and agreement are the plainer nouns, consent is one person
-      giving permission, and harmony is good relations rather than a settled
-      position.
+      need not be unanimous. Unanimity adds total agreement, accord and
+      agreement are the plainer nouns, consent is one person giving permission,
+      and harmony is good relations rather than a settled position.
     components:
       - spelling
       - definitions
@@ -360,33 +356,33 @@ words:
       - implication
     syn_avoid:
       cause: >-
-        = the thing that produces the effect, not the effect itself: it fills the
-        other half of the pair, as in the cause of climate change, so it cannot
-        follow the adjective a serious
+        = the thing that produces an effect, not the effect itself; it fills the
+        other half of the cause-and-effect pair rather than naming a result
+        after a modifier.
       consequential: >-
-        = an adjective, meaning following as a result or simply very important:
-        the noun slot here needs a noun, since a serious consequential is not
-        English
+        = an adjective, meaning following as a result or simply very important;
+        it cannot occupy a noun slot after an adjective or a determiner.
       aftermath: >-
-        = the whole state of disorder that follows an event, and it takes the, as
-        in the aftermath of the flood: a serious aftermath of climate change
-        misses the determiner and the frame
+        = the whole state of disorder that follows an event, and it takes 'the'
+        with an of-phrase, as in 'the aftermath of the flood'; it does not take
+        an indefinite article or a modifier in the result slot.
       implication: >-
-        = a likely effect on someone or a hidden meaning, and it runs implications
-        for or the implication is that: it never combines with a serious plus of +
-        noun
+        = a likely effect on someone or a hidden meaning, used in 'implications
+        for' or 'the implication is that'; it does not take a following
+        of-phrase in the result slot.
       impact: >-
-        = a powerful effect, normally with on, as in an impact on coastal towns: a
-        serious impact of needs that on phrase, so the of + noun frame here fails
+        = a powerful effect, normally followed by 'on', as in 'an impact on
+        coastal towns'; it does not take a following of-phrase in the result
+        slot.
       repercussion: >-
-        = an indirect knock-on that is usually unwelcome and is normally plural,
-        as in repercussions for wages: singular "an unforeseen repercussion" is
-        not idiomatic in this frame
+        = an indirect knock-on that is usually unwelcome and normally plural, as
+        in 'repercussions for wages'; the singular with an indefinite article is
+        not idiomatic for this kind of result.
     syn_nuance: >-
-      Consequence, result and outcome are neutral and take the of + noun frame, so
-      they fit any following event. Effect and impact prefer an effect on X, with
-      impact far stronger and usually negative, while repercussion is an indirect
-      knock-on, normally plural.
+      Consequence, result and outcome are neutral and take an of-phrase, so they
+      fit any following event. Effect and impact prefer an effect on X, with
+      impact far stronger and usually negative, while repercussion is an
+      indirect knock-on, normally plural.
     components:
       - spelling
       - definitions
@@ -449,29 +445,25 @@ words:
     syn_avoid:
       account for: >-
         = to be a share or the cause, so it needs a figure or a causer, as in
-        women account for 60%: it never means to equal a whole, so the single
-        payment cannot account for the whole fee
+        'they account for 60%'; it never means to equal a whole.
       compose: >-
-        = to put parts together into a text, a tune or a whole, and the passive
-        runs composed of: a subject cannot compose its own majority, so the
-        direction is reversed in both frames
+        = to put parts together into a text, a tune or a whole, with the passive
+        'composed of'; the part cannot be the subject of the active verb in this
+        pattern.
       consist: >-
-        = intransitive and only ever takes of, as in the workforce consists of
-        women: standing alone before a noun it fails both the majority frame and
-        the fee frame
+        = intransitive and only ever followed by 'of', as in 'the group consists
+        of women'; it cannot stand alone before a noun naming a whole.
       construct: >-
-        = to build a physical thing or a system out of parts, a making word rather
-        than an equals word, so it fits neither the majority sentence nor the fee
-        sentence
+        = to build a physical thing or a system out of parts, a making word
+        rather than an equals word.
       establish: >-
-        = to set up an institution, to prove a fact or to fix a price: it never
-        means to make up a whole, so a payment cannot establish the entire fee
+        = to set up an institution, to prove a fact or to fix a price; it never
+        means to make up a whole.
     syn_nuance: >-
-      Constitute, form and make up all put the part first and the whole second, as
-      in women constitute the majority, while comprise reverses that with the
-      whole as subject. Constitute is the formal, legal register of make up.
-      Represent means to stand for, and account for takes a share or a cause, so
-      it never equals one whole.
+      Constitute, form and make up all put the part before the whole, while
+      comprise reverses that with the whole as subject. Constitute is the
+      formal, legal register of make up. Represent means to stand for, and
+      account for takes a share or a cause rather than equating a whole.
     components:
       - spelling
       - definitions
@@ -535,37 +527,34 @@ words:
       - nowadays
     syn_avoid:
       modern: >-
-        = the loose, everyday word for the present era, as in modern art: in the
-        research frame the journal reports work that is current, recent or up to
-        date, not merely work of this era
+        = the loose everyday word for the present era, as in 'modern art'; it
+        does not say how fresh the information is.
       recent: >-
-        = dated to the near past, so it wants an event, a change or a report that
-        has a date: a style or a school of art is not recent, it is contemporary
+        = dated to the near past, so it wants an event, a change or a report
+        that has a date; it does not describe an era or a school of thought.
       up-to-date: >-
-        = carrying the newest information, and it is the right word for a guide or
-        a database: here it measures how fresh a piece of content is, not which
-        era an art style belongs to
+        = carrying the newest information, the right word for a guide or a
+        database; it measures freshness rather than which era a subject belongs
+        to.
       new: >-
-        = recently made and not yet established, and it adds a hint of novelty, as
-        in a new theory: for a style, a field or a body of research the era word
-        is contemporary
+        = recently made and not yet established, with a hint of novelty, as in
+        'a new theory'; it does not name an era.
       latest: >-
-        = the most recent item in a series, so it always names one specific thing,
-        as in the latest report: it cannot describe a whole era, a style or a
-        discipline
+        = the most recent item in a series, so it names one specific thing, as
+        in 'the latest report'; it cannot describe a whole era or discipline.
       cutting-edge: >-
-        = at the very frontier of innovation, and it is a journalistic word: right
-        for cutting-edge technology, but far too narrow and too informal for a
-        whole style or discipline
+        = at the very frontier of innovation, and it is a journalistic word: it
+        suits frontier technology, but is too narrow and too informal for a
+        whole style or discipline.
       nowadays: >-
         = an adverb of time, meaning in these days, and it can never modify a
-        noun: the adjective with that sense is present-day, as in present-day art
+        noun: the adjective with that sense is present-day, as in present-day
+        art.
     syn_nuance: >-
       Contemporary means of the present era, and it is the fixed term for art,
-      design and the scholarship of today, set against historical. Current, up to
-      date and recent grade how fresh the information is, which is what a journal
-      covers, modern is the loose everyday word, and present-day is an adjective
-      placed before a noun.
+      design and the scholarship of today, set against historical. Current,
+      up-to-date and recent grade how fresh information is, modern is the loose
+      everyday word, and present-day is an adjective placed before a noun.
     components:
       - spelling
       - definitions
@@ -664,51 +653,41 @@ words:
       - attribute
     syn_avoid:
       add to: >-
-        = to make a total bigger, so it takes a quantity as its object: it fits
-        the cost frame ("add to the rising cost"), but add to local charities has
-        no amount to add, and "ideas" cannot be its object
+        = to make a total bigger, so it takes a quantity as its object; it does
+        not take a recipient or an idea as its object.
       chip in: >-
-        = informal, and it is always a small gift of money or a share of the work:
-        it fits the ideas and the charity frames, but a factor cannot chip in,
-        because a factor gives nothing
+        = informal, and it is always a small gift of money or a share of the
+        work; its subject must be someone able to give.
       donate: >-
-        = to give money or goods to a charity, an institution or a fund: it needs
-        a giver and a recipient, so it cannot name a cause or an idea
+        = to give money or goods to a charity, an institution or a fund: it
+        needs a giver and a recipient, so it cannot name a cause or an idea.
       help: >-
-        = to make a person's task easier, and it takes a person as its object, as
-        in help the team: factors help to the cost and help to charities both
-        fail, and the right pattern is help with ideas
+        = to make a person's task easier, and it takes a person as its object,
+        as in 'help the team'; it does not take a cause or a recipient after
+        'to'.
       play a part in: >-
         = to be one contributing cause, and it needs a noun of activity after
-        "in": it fits an "in" frame, but these sentences supply "to" (contribute
-        to the cost) or a direct object (contribute ideas), so it cannot replace
-        the single word contribute here
+        'in'; it does not take 'to' or a direct object.
       give: >-
-        = the general verb of transfer, which needs to or an indirect object: give
-        to the cost and give ideas to the discussion are not idiomatic, so only
-        the charity frame works
+        = the general verb of transfer, which needs 'to' or an indirect object;
+        it does not take the cause sense of contribute.
       input: >-
-        = a noun for a contribution, and it takes an input to or input into: as a
-        verb it means to enter data, so no frame here accepts it in the contribute
-        slot
+        = a noun for a contribution, used in 'an input to' or 'input into'; as a
+        verb it means to enter data.
       support: >-
-        = to hold up or finance something, which keeps it going rather than making
-        it bigger: it takes a bare object, as in support charities, so the
-        family's to + noun pattern fails too
+        = to hold up or finance something, keeping it going rather than adding
+        to it; it takes a bare object rather than 'to'.
       foster: >-
         = to encourage the growth of something positive, such as trust or
-        innovation: it will not take the rising cost as the thing that grows, and
-        it cannot mean to give to a charity
+        innovation; it does not describe a cost or a gift to a recipient.
       attribute: >-
-        = to explain the cause of something, and it needs an agent plus attribute
-        X to Y: the direction runs the other way here, so a factor cannot
-        attribute the cost
+        = to explain the cause of something, needing an agent in the pattern
+        'attribute X to Y'; the cause is the object, not the subject.
     syn_nuance: >-
-      Contribute to + noun is the core frame, taking a cause, as in factors
-      contribute to the cost, or a destination, as in contribute to charity.
-      Contribute something to something adds a gift of money, time or ideas.
-      Donate takes only money or goods, play a part in marks one cause among
-      others, chip in is informal, and help needs a person.
+      Contribute to + noun is the core frame, taking either a cause or a
+      destination, and contribute something to something adds a gift of money,
+      time or ideas. Donate takes only money or goods, play a part in marks one
+      cause among others, chip in is informal, and help needs a person.
     components:
       - spelling
       - definitions
@@ -754,35 +733,30 @@ words:
       - sensitive
     syn_avoid:
       arguable: >-
-        = open to argument in principle, and it usually governs a clause, as in it
-        is arguable that: placed before a noun it does not describe the decision
-        itself, so a controversial decision is the frame
+        = open to argument in principle, and it usually governs a clause, as in
+        'it is arguable that'; before a noun it does not describe the subject
+        itself.
       divisive: >-
-        = it splits people into opposing camps, and its subject is a group: it
-        works for the policy, but a decision cannot be divisive on its own, since
-        the reaction is what divides
+        = splitting people into opposing camps; it points to the reaction a
+        measure provokes rather than to the measure's own quality.
       controversy: >-
-        = a noun for the public argument itself, and it takes over, as in a
-        controversy over: the copula needs an adjective here, so is highly
-        controversy fails
+        = a noun for the public argument itself, used in 'a controversy over';
+        it cannot follow a copula or an adverb where an adjective is needed.
       problematic: >-
-        = full of practical faults or difficulties, which is a criticism of
-        quality: it fits a decision or a design, but it says nothing about the
-        argument the public is having
+        = full of practical faults or difficulties, a criticism of quality
+        rather than of public disagreement.
       polarizing: >-
-        = an American, journalistic word for driving people into opposite camps:
-        natural after a policy or an issue, but too informal and too narrow before
-        a decision in IELTS prose
+        = an American journalistic word for driving people into opposite camps;
+        it is informal and narrower than controversial.
       sensitive: >-
-        = delicate or painful to handle, as in a sensitive issue or a sensitive
-        subject: it marks tact rather than disagreement, so the highly + decision
-        frame fails
+        = delicate or painful to handle, as in 'a sensitive issue'; it marks
+        tact rather than disagreement.
     syn_nuance: >-
       All say a matter is open to argument. Controversial and contentious mark
       public conflict, disputed implies a formal challenge, as in disputed
       figures, debatable and arguable mean open to debate, and arguable often
-      takes it is arguable that, while divisive means a subject that splits people
-      into camps. All take a copula, never an adverb.
+      takes 'it is arguable that', while divisive means a subject that splits
+      people into camps. All take a copula, never an adverb.
     components:
       - spelling
       - definitions
@@ -983,42 +957,37 @@ words:
       - urgent
     syn_avoid:
       critical: >-
-        = the decisive, make or break moment, and it wants a following noun, as in
-        critical to the project or a critical stage: in the that + clause frame
-        use essential, vital or necessary
+        = the decisive, make-or-break moment, and it wants a following noun, as
+        in 'critical to the outcome' or 'a critical stage'; it does not take a
+        that-clause.
       key: >-
         = the single most important of several, and it always names the thing it
-        labels, as in a key role: it cannot stand alone before that + clause,
-        where the noun is missing
+        labels, as in 'a key role'; it cannot stand alone before a that-clause.
       necessary: >-
-        = required, and it belongs with to or for, as in necessary for success: it
-        will not sit in the frames with to after a plain adjective or before role,
-        though it is right in the that + clause
+        = required, and it belongs with 'to' or 'for', as in 'necessary for
+        success'; it does not modify a noun such as 'role'.
       important: >-
-        = plain and of any degree, so it is far weaker: it loses the sense that
-        the outcome depends on the timing, and it carries no frame of its own
+        = plain and of any degree, so it is weaker and loses the sense that the
+        outcome depends on the thing described.
       major: >-
-        = big in size or importance, and it modifies a following noun, as in
-        'a major role in'; the frames here are 'crucial to + noun', 'it is
-        crucial that ...' and 'a crucial role', none of which it fills
+        = big in size or importance, and it modifies a following noun, as in 'a
+        major role in'; it does not take a 'to'-phrase or a that-clause.
       prime: >-
-        = first in importance or the best example, and it lives in set phrases
-        such as of prime importance and a prime example: it has no slot in any of
-        these three frames
+        = first in importance or the best example, living in set phrases such as
+        'of prime importance' and 'a prime example'.
       paramount: >-
-        = supreme, and it is usually followed by of with importance or concern, as
-        in of paramount importance: the preposition is of, not to, and it will not
-        modify role
+        = supreme, usually followed by 'of' with 'importance' or 'concern', as
+        in 'of paramount importance'; it takes 'of' rather than 'to' and does
+        not modify a noun like 'role'.
       urgent: >-
-        = needing immediate action, a different sense altogether from deciding the
-        outcome: it fits tasks, requests and calls, so none of these three frames
-        will take it
+        = needing immediate action, a different sense from being decisive; it
+        fits tasks, requests and calls.
     syn_nuance: >-
-      Crucial, vital and essential all take a following noun with to, for or in,
-      as in timing is crucial to success, and all accept it is crucial that +
-      clause. Crucial and critical also modify a noun, as in a crucial stage, and
-      take part in, as in plays a crucial role. Key is the most important of
-      several, and necessary is only required.
+      Crucial, vital and essential all take a following noun with 'to', 'for' or
+      'in', and all accept 'it is crucial that + clause'. Crucial and critical
+      also modify a noun, as in 'a crucial stage', and appear in the pattern
+      'play a ... role'. Key is the most important of several, and necessary is
+      only required.
     components:
       - spelling
       - definitions
