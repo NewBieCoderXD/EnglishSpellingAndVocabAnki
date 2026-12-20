@@ -39,38 +39,35 @@ words:
       - ambition
     syn_avoid:
       aim: >-
-        = a purpose one sets out to reach, usually with "at" plus a gerund ("an
-        aim at reducing costs"); when you fix the destination before starting, the
-        noun you want is goal or objective
+        = a purpose one sets out to reach, usually with 'at' plus a gerund; when
+        the destination is fixed in advance, the noun is goal or objective.
       intention: >-
-        = the private plan in someone's mind, so it wants a person as subject and
-        often a gerund ("her intention of leaving"); in "our main objective is to
-        cut costs" the aim belongs to a plan, not a person
+        = the private plan in someone's mind, so it wants a person as subject
+        and often a gerund; where the aim belongs to a plan rather than a
+        person, use objective.
       target: >-
-        = a measurable figure or date to be hit, as in "a sales target of 20%";
-        that is the standard word for a number, but "set a clear target before
-        starting" asks for the destination, not a quota
+        = a measurable figure or date to be hit, as in 'a target of 20%'; it
+        names a quota rather than the destination itself.
       mission: >-
-        = a broad assignment given to a person or team, often idealistic ("a
-        mission to help the poor"); it overstates a practical end point like
-        cutting costs and sounds informal in a plan
+        = a broad assignment given to a person or team, often idealistic, as in
+        'a mission to help others'; it overstates a practical end point and
+        sounds informal in a plan.
       task: >-
-        = a piece of work to be carried out, normally with a verb ("a task of
-        sorting files"); it names an action, not the state you are working
-        towards, so it fails in "set a clear objective"
+        = a piece of work to be carried out, normally with a verb, as in 'a task
+        of sorting documents'; it names an action, not the state being worked
+        towards.
       milestone: >-
-        = a dated checkpoint on a project timeline, as in "a milestone in the
-        plan"; it marks progress along the way and can never stand for the end
-        point itself
+        = a dated checkpoint on a project timeline, as in 'a milestone in the
+        plan'; it marks progress along the way and cannot stand for the end
+        point itself.
       ambition: >-
-        = a long-term personal aspiration, often about status or achievement; too
-        grand and self-focused for a clear operational destination like cutting
-        costs
+        = a long-term personal aspiration, often about status or achievement;
+        too grand and self-focused for a clear operational destination.
     syn_nuance: >-
-      All of these name the end being worked towards, but the frame sorts them. An
-      objective or goal is a defined destination, an aim takes "at" plus a gerund
-      ("an aim at cutting costs"), a target is a number or date to be hit, an
-      intention belongs to a person, and a purpose explains why something is done.
+      All of these name the end being worked towards, but they differ in what
+      they stress. An objective or goal is a defined destination, an aim takes
+      'at' plus a gerund, a target is a number or date to be hit, an intention
+      belongs to a person, and a purpose explains why something is done.
     components:
       - spelling
       - definitions
@@ -134,49 +131,43 @@ words:
       - redundant
     syn_avoid:
       antiquated: >-
-        = judged too old for practical use, formal and disapproving; it fits old
-        equipment but means hopelessly dated, not out of service like obsolete;
-        skills merely overtaken are outmoded
+        = judged too old for practical use, formal and disapproving; it means
+        hopelessly dated rather than out of service, while a practice merely
+        overtaken is outmoded.
       archaic: >-
-        = belonging to the distant past, used of language, spelling and custom;
-        it labels a form that survives, not a replaced skill or equipment put out
-        of use
+        = belonging to the distant past, used of language and custom; it labels
+        a form that survives, not something replaced or put out of use.
       outdated: >-
         = behind the times but still usable, the word for views, fashions and
-        information; the equipment frame wants a machine that is out of action,
-        not merely old
+        information; it does not say that a device is out of action.
       outmoded: >-
-        = no longer fashionable or current, of styles, methods and ideas; for a
-        machine the deck wants superseded by a newer model, which points at a
-        replacement
+        = no longer fashionable or current, of styles, methods and ideas; where
+        a replacement is meant, superseded points at the newer version.
       obsolescent: >-
-        = about to become obsolete, as in 'an obsolescent system'; it points
-        at something still in use for now, whereas the target says put out of
-        use entirely
+        = about to become obsolete, as in 'an obsolescent system'; it points at
+        something still in use for now, not something put out of use entirely.
       defunct: >-
         = no longer existing or functioning, the usual register for bodies,
-        companies and systems, so defunct equipment is not the natural frame for a
-        machine in a report
+        companies and systems; it is not the natural label for a device in a
+        report.
       dated: >-
-        = old-fashioned but still in use, and milder, whereas the target says put
-        out of use entirely, so a dated method can still be taught
+        = old-fashioned but still in use, and milder; something put out of use
+        entirely is not merely dated.
       antique: >-
-        = a collectable object of some age, or belonging to the trade in antiques;
-        it names a thing you could own, not a skill that has died out of use
+        = a collectable object of some age, or belonging to the trade in
+        antiques; it names a thing you could own, not a practice that has died
+        out of use.
       redundant: >-
         = no longer needed because a person or a new system does the job, as in
-        staff made redundant; fine English for jobs and IT systems, but it is a
-        workplace term, not a label for skills or equipment
+        staff made redundant; it is a workplace term, not a label for practices
+        or devices.
     syn_nuance: >-
-      Both frames say something has been dropped from current use, but they take
-      different synonyms. For skills, outdated and outmoded are natural, and
-      superseded works when a newer version has taken over. For equipment,
-      superseded points at the replacement, as in "superseded by a newer model",
-      while antiquated is the looser, more formal choice: it judges the gear too
-      old to be of practical use but does not say it has been switched off, which
-      is what obsolete does. Archaic is out in both frames: it names a form that
-      survives from an earlier age and belongs to language, spelling and custom,
-      as in an archaic spelling, not gear that has been retired or replaced.
+      All say something has been dropped from current use, but they differ in
+      what they describe. Outdated and outmoded suit practices, methods and
+      ideas, and superseded works when a newer version has taken over.
+      Antiquated judges something too old to be of practical use, archaic names
+      a form surviving from an earlier age in language or custom, and obsolete
+      means put out of use entirely.
     components:
       - spelling
       - definitions
@@ -294,42 +285,41 @@ words:
       - privilege
     syn_avoid:
       possibility: >-
-        = simply something that can happen, with no luck or favour in it ("a
-        possibility of rain"); fine as a plural in "new possibilities", but a
-        once-in-a-lifetime opening is not just an outcome
+        = simply something that can happen, with no luck or favour in it; it is
+        neutral and often plural, but a rare favourable chance is more than a
+        bare outcome.
       prospect: >-
-        = something likely to happen later, normally a plural ("job prospects", "the
-        prospect of a rise"); it looks forward, so it cannot report an opening
-        already handed to someone
+        = something likely to happen later, normally a plural, as in 'prospects
+        for growth' or 'the prospect of a rise'; it looks forward, so it cannot
+        report a chance already handed to someone.
       opening: >-
-        = a vacant post, a gap in a diary or a slot for entry ("an opening in the
-        team", "job openings"); it names a post, not a chance, and needs in / at
-        / for
+        = a vacant post, a gap in a diary or a slot for entry, as in 'an opening
+        in a field'; it names a post or gap, not a chance, and needs in / at /
+        for.
       occasion: >-
-        = a particular time when an event happens ("on this occasion", "a formal
-        occasion"); it dates an event rather than naming a favourable opening, and
-        "the occasion of a lifetime" is a different idiom
+        = a particular time when an event happens, as in 'on this occasion' or
+        'a formal occasion'; it dates an event rather than naming a favourable
+        chance.
       window: >-
-        = it only works inside the fixed phrase "a window of opportunity"; on its
-        own a window is glass or a gap in a wall, and the bare noun cannot fill
-        "the ___ of a lifetime"
+        = it only works inside the fixed phrase 'a window of opportunity'; on
+        its own a window is glass or a gap in a wall, and the bare noun cannot
+        fill that role.
       option: >-
-        = one choice from a list ("a cheaper option"); it is neutral, with no luck
-        or favour involved, so it drops the sense of a good chance worth taking up
+        = one choice from a list, as in 'a cheaper option'; it is neutral, with
+        no luck or favour involved, so it drops the sense of a good chance worth
+        taking up.
       break: >-
-        = a lucky opening in a career, informal ("she got her big break"); the
-        tone is journalistic and vague, and the phrase does not combine with "of a
-        lifetime"
+        = a lucky opening in a career, informal, as in 'a big break'; the tone
+        is journalistic and vague, and it does not combine with the fixed idiom.
       privilege: >-
-        = an honour or an advantage others do not get ("a privilege to work
-        here"); it praises a social or moral advantage, which is not the same as a
-        practical opening that came along
+        = an honour or an advantage others do not get, as in 'a rare
+        privilege'; it praises a social or moral advantage, which is not the
+        same as a practical chance that came along.
     syn_nuance: >-
       All name a chance that something good can happen, but chance adds luck,
-      possibility is neutral and often plural ("new possibilities"), and prospect
-      looks forward to what is likely ("job prospects"). Opportunity is the
-      neutral one and the only member that takes "of a lifetime" or "an ___ to +
-      verb"; opening needs "an opening in / at".
+      possibility is neutral and often plural, and prospect looks forward to
+      what is likely. Opportunity is the neutral one and the only member that
+      takes 'an ___ to + verb'; opening needs 'an opening in / at'.
     components:
       - spelling
       - definitions
