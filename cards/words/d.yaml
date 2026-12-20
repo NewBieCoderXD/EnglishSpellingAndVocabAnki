@@ -118,51 +118,40 @@ words:
       - ease
     syn_avoid:
       decline: >-
-        = go down gradually on its own, which fits the sales series; but it cannot
-        act on an object, so it fails the deliberate policy act of we must
-        decrease our use of plastic.
+        = go down gradually on its own, an intransitive verb that takes the
+        shrinking quantity as its subject; it cannot act on an object.
       reduce: >-
-        = make less, and it is transitive, so it needs an object (reduce plastic
-        use); sales cannot reduce themselves, so it fails the intransitive frame
-        Sales continue to decrease every quarter.
+        = make less, and it is transitive, so it needs an object; a quantity
+        cannot reduce itself.
       diminish: >-
-        = become or make less, mainly of quality, importance or numbers, and it is
-        formal; it is too vague and too high-register for a sales series that
-        names a measurable quantity.
+        = become or make less, mainly of quality, importance or numbers; it is
+        formal and less precise about a measurable quantity.
       drop: >-
-        = go down suddenly, and it needs a number or a scale; sales drop every
-        quarter is possible but too abrupt for a steady series, and it is
-        intransitive, so it cannot take our use of plastic.
+        = go down suddenly, and it needs a number or a scale; it is intransitive
+        and too abrupt for a steady decline.
       fall: >-
-        = go down, intransitive, and it fits the sales series; it cannot act on
-        the object in we must decrease our use of plastic, and a fall in prices is
-        good English but needs a subject, not an object.
+        = go down, intransitive, taking the shrinking quantity as its subject;
+        as a noun it takes an of-phrase, but the verb cannot take an object.
       lower: >-
-        = transitive, so a subject lowers a figure (lower our use of plastic);
-        that is fine in the policy frame, but sales continue to lower is
-        impossible, since it needs an object.
+        = transitive, so a subject lowers a figure; it always needs an object
+        and has no intransitive use.
       cut: >-
-        = transitive and blunt, and it mainly goes with costs, prices or jobs (cut
-        our use of plastic); it is too casual and too much about a decision for a
-        neutral policy report.
+        = transitive and blunt, mainly going with costs, prices or jobs; it is
+        too casual and too much about a decision for neutral reporting.
       lessen: >-
-        = make smaller, transitive and formal, and it usually takes risks or
-        effects (lessen the risk); it cannot stand after sales continue to and it
-        is too high-register for plastic use.
+        = make smaller, transitive and formal, usually taking risks or effects;
+        it has no intransitive use and is high-register.
       slump: >-
-        = fall steeply and suddenly, intransitive and dramatic; a slump suggests a
-        collapse, far stronger than the gradual quarterly fall in Sales continue
-        to decrease every quarter.
+        = fall steeply and suddenly, intransitive and dramatic; it suggests a
+        collapse, far stronger than a gradual fall.
       ease: >-
-        = become less intense, and it needs ease off or a noun (ease the
-        pressure); decrease our use of plastic needs a verb with a direct object,
-        and ease does not take one in that frame.
+        = become less intense, used in 'ease off' or with a noun such as 'ease
+        the pressure'; it does not take a direct object in the sense of reduce.
     syn_nuance: >-
-      The family splits by transitivity as much as by speed. Decline, drop and
-      fall are intransitive and take sales or prices as their subject, while
-      reduce and diminish are transitive and need an object, which is why we must
-      decrease our use of plastic takes reduce, not fall. Drop is sudden, decline
-      steady, and diminish is formal.
+      Decrease and its close synonyms split by transitivity as much as by speed.
+      Decline, drop and fall are intransitive and take the shrinking quantity as
+      their subject; reduce, diminish and lower are transitive and need an
+      object. Drop is sudden, decline steady, and diminish is formal.
     components:
       - synonyms
   - word: decrease
@@ -212,43 +201,37 @@ words:
       - slump
     syn_avoid:
       drop: >-
-        = a sudden, often large fall, and it wants a figure or a scale (a 5% drop
-        in sales); that clashes with the small size of a slight decrease in
-        demand, though a sharp drop in demand is good English.
+        = a sudden, often large fall, and it wants a figure or a scale, as in 'a
+        5% drop in sales'; it collocates with 'sharp' rather than 'slight'.
       dip: >-
-        = a small, short fall in a trend, and it collocates with prices, demand
-        and confidence; a dip in funding is possible but suggests a blip, whereas
-        the sentence means a lasting cut in money.
+        = a small, short fall in a trend, collocating with prices, demand and
+        confidence; it suggests a brief blip rather than a lasting cut.
       fall: >-
-        = a plain word for a lower level, and it takes a fall in demand, which
-        fits the chart frame; in the funding frame the sentence describes a
-        deliberate cut, and a fall in funding sounds like a collapse.
+        = a plain word for a lower level, used in 'a fall in + noun'; it names
+        the level rather than a deliberate act of cutting.
       reduction: >-
-        = the act of making something less, so it takes a reduction in funding,
-        which fits the money frame; in the chart frame the noun names the smaller
-        quantity itself, not the act, so slight clashes.
+        = the act of making something less, used in 'a reduction in + noun'; it
+        names the act rather than the smaller level itself.
       cut: >-
-        = an informal countable reduction, and it needs a following in or of (a
-        cut in funding); it is too chatty and too much about a decision for the
-        neutral frame A decrease in funding would harm research.
+        = an informal countable reduction, followed by 'in' or 'of', as in 'a
+        cut in funding'; it is chatty and stresses a decision rather than a
+        neutral measure.
       loss: >-
-        = the fact of losing something, and it takes a loss in sales; it suggests
-        something is gone for good, so a 5% decrease is not a loss, and a slight
-        decrease is far too small for it.
+        = the fact of losing something, used in 'a loss in sales'; it suggests
+        something is gone for good and does not collocate with 'slight' or a
+        small percentage.
       shortfall: >-
-        = the gap between an actual figure and a target, so it needs a number or a
-        mention of the target (a shortfall of 3 million); a slight decrease in
-        demand says nothing about any target.
+        = the gap between an actual figure and a target, needing a number or a
+        mention of the target, as in 'a shortfall of 3 million'.
       slump: >-
-        = a steep, dramatic fall, and it takes a slump in sales or in demand; it
-        is far too strong for a 5% decrease in sales and for the slight decrease
-        shown on a chart.
+        = a steep, dramatic fall, used in 'a slump in sales' or 'in demand'; it
+        is far too strong for a small or slight fall.
     syn_nuance: >-
-      All these countables name a lower level, and the frame fixes the size.
-      Decline is the neutral or gradual one, drop is sudden, fall is a plain word
-      that also takes figures and slight, reduction names the act of making less
-      so it wants a funding frame, and dip is a small blip, so the chart frame
-      takes dip, decline or fall, not drop.
+      All these countables name a lower level, but they grade it and differ in
+      what they measure. Decline is the neutral, often gradual one, drop is
+      sudden, fall is a plain word that also takes figures, reduction names the
+      act of making something less rather than the level itself, and dip is a
+      small short-lived fall in a trend.
     components:
       - synonyms
   - word: defend
@@ -345,36 +328,35 @@ words:
       - showcase
     syn_avoid:
       exhibit: >-
-        = to display goods or a specimen in public, so it wants a physical object:
-        you can exhibit a machine, but not a "how" clause about how it works
+        = to display goods or a specimen in public, so it wants a physical
+        object: you can exhibit a machine, but not a how-clause about how it
+        works.
       illustrate: >-
-        = to explain a point with examples, and it takes a noun object such as a
-        report, a sentence or an argument: it does not take a how + clause, so the
-        machine frame fails
+        = to explain a point with examples, taking a noun object such as a
+        report or an argument; it does not take a how-clause.
       prove: >-
-        = to establish that a claim is true, and it needs a claim as its object:
-        examples do not prove a point and prove never takes a how + clause, though
-        it fits the link in the study frame
+        = to establish that a claim is true, and it needs a claim as its object;
+        it never takes a how-clause, and examples illustrate a point rather than
+        proving it.
       establish: >-
-        = to show that a claim or a link is true, and it wants a finding as its
-        object: a study establishes a link, but examples illustrate a point and a
-        how + clause describes a machine, so only the study frame takes it
+        = to show that a claim or a link is true, and it wants a finding or a
+        claim as its object; it does not take a how-clause or a point being
+        argued.
       reveal: >-
-        = to make known something that was hidden or secret; a point you are
-        arguing is not a hidden fact, so "reveal her point" is off, where
-        illustrate or show is the natural verb
+        = to make known something that was hidden or secret; it does not
+        describe a point being argued, which is shown or illustrated.
       display: >-
-        = to put a visible object before people, and it wants a thing or a figure
-        on a screen, as in display a chart: a point and a how + clause are not
-        displayable in this verb sense
+        = to put a visible object before people, and it wants a thing or a
+        figure on a screen, as in 'display a chart'; a point and a how-clause
+        are not displayable in this verb sense.
       confirm: >-
-        = to verify something already believed, so it is stronger than demonstrate
-        and needs a prior claim: it will not take a point to illustrate or a how +
-        clause
+        = to verify something already believed, so it is stronger than
+        demonstrate and needs a prior claim; it will not take a point to
+        illustrate or a how-clause.
       showcase: >-
-        = to display a product or an achievement in order to impress, and it is
-        marketing English, fine in a launch report: too promotional for a study,
-        and it takes neither a point nor a how + clause
+        = to display a product or an achievement in order to impress, a
+        marketing word that is too promotional for neutral reporting; it takes
+        neither a point nor a how-clause.
     syn_nuance: >-
       Demonstrate is the formal report verb for making a fact or a link clear, and
       it takes a noun, a that + clause or a how + clause. Show is the neutral
@@ -486,48 +468,43 @@ words:
       - erode
     syn_avoid:
       decrease: >-
-        = a smaller number or quantity, and it sits with falling figures such as
-        demand, costs or output: it is flat and mechanical, so it does not fit the
-        abstract rights a policy can spoil
+        = a smaller number or quantity, sitting with falling figures such as
+        demand, costs or output; it is flat and mechanical and does not describe
+        abstract things that can be spoilt.
       decline: >-
         = intransitive, a downward movement in a trend, as in sales or standards
-        declined: it cannot take workers' rights as its object, though a decline
-        in pay is a fine noun phrase
+        declining; it cannot take an object, though 'a decline in pay' is a fine
+        noun phrase.
       lessen: >-
-        = to make or become less, and it is right with risk, harm or pain, as in
-        lessen the risk: for what a policy does to a right the natural verb is
-        reduce, weaken or undermine
+        = to make or become less, right with risk, harm or pain, as in 'lessen
+        the risk'; for rights or value the natural verb is reduce, weaken or
+        undermine.
       reduce: >-
-        = transitive, to bring a number or a level down by deliberate action:
-        demand is not doing that, so demand continues to reduce fails and an
-        intransitive verb is needed
+        = transitive, to bring a number or a level down by deliberate action; it
+        has no intransitive use for a quantity shrinking on its own.
       weaken: >-
-        = to make or become weaker, and it fits a force, a link, a control or an
-        argument: weakening evidence is good English, but demand falling is a drop
-        in quantity, not a loss of strength
+        = to make or become weaker, fitting a force, a link, a control or an
+        argument; it describes a loss of strength, not a drop in quantity.
       lower: >-
-        = transitive and numerical, as in lower prices or lower the risk: it has
-        no intransitive use, so demand continues to lower is ungrammatical
+        = transitive and numerical, as in 'lower prices' or 'lower the risk'; it
+        has no intransitive use.
       drop: >-
-        = intransitive by default and it wants a figure after by, as in demand
-        dropped by 5%: it will not take workers' rights as an object in this use
+        = intransitive by default and often followed by 'by' with a figure, as
+        in 'dropped by 5%'; it will not take an object in this use.
       dwindle: >-
         = intransitive and literary, a steady shrinking of something already
-        small, such as funds or interest: a policy cannot dwindle anyone's rights
+        small, such as funds or interest; it has no transitive use.
       curb: >-
-        = to restrain and hold back, a transitive verb for spending, emissions or
-        speeds: it has no intransitive use, so the frame with demand as subject
-        fails
+        = to restrain and hold back, a transitive verb for spending, emissions
+        or speeds; it has no intransitive use.
       erode: >-
-        = to wear away gradually, and it usually takes confidence, support or
-        rights: it is transitive and slow, so demand continues to erode is not
-        idiomatic
+        = to wear away gradually, usually taking confidence, support or rights;
+        it is transitive and slow rather than a plain fall in quantity.
     syn_nuance: >-
-      Diminish covers both directions, being intransitive with a shrinking
-      quantity, as in demand continues to diminish, and transitive with something
-      a policy can spoil, as in diminish workers' rights. Reduce is transitive
-      only, decrease and decline are intransitive, lessen goes with risk and harm,
-      and weaken is about strength, not size.
+      Diminish covers both directions, intransitive with a shrinking quantity
+      and transitive with something that can be spoilt, such as rights or value.
+      Reduce is transitive only, decrease and decline are intransitive, lessen
+      goes with risk and harm, and weaken is about strength, not size.
     components:
       - spelling
       - definitions
@@ -604,44 +581,43 @@ words:
       - asymmetry
     syn_avoid:
       difference: >-
-        = plain unlikeness, too neutral for the wide gap frame, though a
-        difference between regions is fine; income and other measures want a noun
-        that flags the size or the unfairness
+        = plain unlikeness, too neutral for a large measurable gap; though 'a
+        difference between' groups is fine, a measure of that kind wants a noun
+        that flags size or unfairness.
       discrepancy: >-
-        = a mismatch between figures that should agree, as in a discrepancy
-        between two sets of data; an income gap is a real difference between
-        groups, not an error to be explained
+        = a mismatch between figures that should agree, as in 'a discrepancy
+        between two sets of data'; it describes an error to be explained, not a
+        real difference between groups.
       imbalance: >-
-        = a distribution tipped off balance, so it wants the in + noun form, as in
-        an imbalance in income; it pushes a judgement, which the neutral between
-        frame does not
+        = a distribution tipped off balance, used in 'an imbalance in + noun';
+        it pushes a judgement rather than neutrally reporting a gap.
       inequality: >-
-        = unfairness, a moral and political judgement, so it fits income and pay;
-        it is too loaded for the measured gap a study reports between two regions
+        = unfairness, a moral and political judgement, too loaded for a merely
+        measured gap.
       gulf: >-
-        = a very wide difference between two groups, and the frame is a gulf
-        between A and B, as in the gulf between rich and poor, never a gulf in
-        income
+        = a very wide difference between two groups, used in 'a gulf between A
+        and B', as in 'the gulf between rich and poor'; it does not take an 'in
+        + noun' complement.
       divergence: >-
         = two trends moving apart over time, a standard economics word such as
-        economic divergence; it reads as a process, not a single measured gap
+        economic divergence; it reads as a process, not a single measured gap.
       contrast: >-
-        = a striking difference between comparable things, taking between or with,
-        as in a contrast between the two styles; it is not used of a measured
-        spread in a quantity
+        = a striking difference between comparable things, taking between or
+        with, as in 'a contrast between the two styles'; it is not used of a
+        measured spread in a quantity.
       mismatch: >-
-        = a bad fit between things that ought to correspond, as in a mismatch
-        between supply and demand; it reports a fault rather than mere inequality
+        = a bad fit between things that ought to correspond, as in 'a mismatch
+        between supply and demand'; it reports a fault rather than mere
+        inequality.
       asymmetry: >-
         = a lack of symmetry, a technical word for shapes, systems or tax rules,
         as in fiscal asymmetry; it is too specialist for a general gap between
-        groups
+        groups.
     syn_nuance: >-
-      A disparity is a large, measurable gap between two groups or figures, and it
-      takes a wide disparity in + noun or a disparity between + A and + B.
-      Inequality adds the judgement that it is unfair, imbalance suggests a
-      distribution tipped off balance, discrepancy means two figures that should
-      match do not.
+      A disparity is a large, measurable gap between two groups or figures, used
+      with 'in + noun' or 'between + A and + B'. Inequality adds the judgement
+      that it is unfair, imbalance suggests a distribution tipped off balance,
+      and discrepancy means two figures that should match do not.
     components:
       - spelling
       - definitions
