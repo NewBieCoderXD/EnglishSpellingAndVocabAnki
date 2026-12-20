@@ -71,40 +71,36 @@ words:
       - grandiloquent
     syn_avoid:
       articulate: >-
-        = able to express ideas clearly, a word for a person, as in an articulate
-        speaker or an articulate student; a book or a written case is expressive
-        or forceful instead
+        = able to express ideas clearly, a word for a person or spoken delivery;
+        it does not describe a written work, which is expressive or forceful.
       fluent: >-
-        = speaking a language easily and without pauses, so it takes a speaker or
-        a language, as in a fluent speaker and fluent Russian; a written defence
-        cannot be fluent
+        = speaking a language easily and without pauses, so it takes a speaker
+        or a language; it does not describe writing.
       forceful: >-
-        = powerful and hard-hitting, and it fits a forceful defence or argument,
-        but after a speech it only says there was impact, not that the language
-        was finely handled
+        = powerful and hard-hitting, describing the impact of an argument or
+        defence rather than the fine handling of language.
       rhetorical: >-
         = relating to persuasion as a technique, as in a rhetorical device or a
-        rhetorical question; it names the strategy and hints at effect rather than
-        skill
+        rhetorical question; it names the strategy and hints at effect rather
+        than skill.
       moving: >-
-        = touching the emotions, as in a moving tribute or a moving speech; good
-        English, but it describes the effect on the audience, not the speaker's
-        command of language
+        = touching the emotions, as in a moving tribute or a moving speech; it
+        describes the effect on the audience, not the speaker's command of
+        language.
       inspiring: >-
-        = filling people with enthusiasm and hope; again the effect on others,
-        where the target praises the writing or the speech itself
+        = filling people with enthusiasm and hope; it describes the effect on
+        others rather than the quality of the writing or speech itself.
       flowery: >-
         = crowded with fancy, over-ornamented words, and it is always faintly
-        critical; it insults a speech that the target praises
+        critical.
       grandiloquent: >-
         = inflated and pompous, as in grandiloquent phrasing; a near-spelling
-        trap, and far too strong and far too dismissive
+        trap, and far too strong and far too dismissive.
     syn_nuance: >-
-      All describe the power of language, but the frame picks the word. An
-      eloquent speech, address or witness praises control of expression, and an
-      eloquent defence of X is a written case. Articulate and fluent belong to a
-      person and to spoken delivery, expressive and forceful describe the impact
-      of a text.
+      All describe the power of language, but they differ in what they praise.
+      Eloquent commends control of expression in speech or in a written case;
+      articulate and fluent belong to a person and to spoken delivery, while
+      expressive and forceful describe the impact of a text.
     components:
       - spelling
       - definitions
@@ -152,32 +148,30 @@ words:
     syn_avoid:
       accentuate: >-
         = to make a contrast sharper, usually between two things: it needs a
-        difference or a feature, so "accentuate the need for reform" points at
-        nothing to contrast
+        difference or a feature as its object.
       spotlight: >-
-        = to put something in the public eye, a word of campaigns and media: "to
-        spotlight the need for reform" suggests publicity, while the report simply
-        gives the point weight
+        = to put something in the public eye, a word of campaigns and media that
+        suggests publicity rather than giving a point weight.
       mention: >-
-        = to say briefly and without weight: fine in "she mentioned the need for
-        reform", but that reports a remark instead of insisting on the point
+        = to say briefly and without weight, reporting a remark rather than
+        insisting on a point.
       insist: >-
-        = to demand firmly, and its frames are "insist on + noun" and "insist that
-        ...": the patterns here are emphasize plus a noun or a that-clause
+        = to demand firmly, using 'insist on + noun' or 'insist that ...'; it
+        does not take a plain noun object in the sense of emphasize.
       exaggerate: >-
         = to overstate something beyond the truth: too strong for stressing a
-        claim the writer believes to be accurate
+        claim the writer believes to be accurate.
       advertise: >-
-        = to promote a product or service to the public: wrong register for a
-        report that simply gives a point importance
+        = to promote a product or service to the public, the wrong register for
+        neutral reporting.
       amplify: >-
-        = to increase the strength of a sound or an electrical signal: it belongs
-        to voices, radio and feedback, not to the force of an argument
+        = to increase the strength of a sound or an electrical signal: it
+        belongs to voices, radio and feedback, not to the force of an argument.
     syn_nuance: >-
       All five single out one point as important, and they differ in force.
-      Stress, highlight and underline are the neutral report words and take
-      emphasize plus a noun; accentuate adds a contrast, as in "accentuate the
-      difference", and spotlight suggests deliberate exposure to public view.
+      Stress, highlight and underline are the neutral report words that take a
+      noun object; accentuate adds a contrast, as in 'accentuate the
+      difference', and spotlight suggests deliberate exposure to public view.
     components:
       - spelling
       - definitions
@@ -224,37 +218,34 @@ words:
       - statistical
     syn_avoid:
       evidence-based: >-
-        = resting on tested evidence, the usual frame being an evidence-based
-        approach, policy or treatment; with data it turns circular, since data is
-        the evidence itself
+        = resting on tested evidence, usual before an approach, policy or
+        treatment; before a word for evidence itself it turns circular.
       experimental: >-
-        = of a designed trial, so with support it means support from experiments;
-        narrower than empirical, which also covers observation and measurement.
-        Prefer 'experimental evidence' for trial output
+        = of a designed trial, narrower than empirical, which also covers
+        observation and measurement; it suits evidence produced by a trial.
       scientific: >-
         = connected with science as a field, so it is far wider and says nothing
         about the source of the knowledge; it suits the standing of a discipline
-        rather than a claim
+        rather than a claim.
       proven: >-
-        = shown to be true, of a result, a cure or a method, so it directly
-        contradicts lacks support; the frames here are about the kind of backing,
-        not about proof
+        = shown to be true, of a result, a cure or a method; it asserts proof
+        rather than describing how knowledge was obtained.
       objective: >-
         = free of personal bias and fair, a word for a judgement, a report or a
-        decision; it does not say how the knowledge was obtained
+        decision; it does not say how the knowledge was obtained.
       data-driven: >-
-        = decided by analysing numbers, business jargon for a decision, a strategy
-        or a team; it normally sits before an action, and saying data is
-        data-driven is circular
+        = decided by analysing numbers, business jargon for a decision, a
+        strategy or a team; it normally sits before an action and is circular
+        before a word for evidence itself.
       statistical: >-
         = resting on numbers from a sample, so it is narrower, and it excludes
-        plain observation, case work and designed experiments
+        plain observation, case work and designed experiments.
     syn_nuance: >-
       All say the knowledge comes from observation and measurement rather than
-      theory, and the noun after them shows which. Empirical takes support,
-      evidence, research and data. Experimental says the work came from a designed
-      trial, evidence-based modifies an approach or a policy, and factual is the
-      looser, everyday member.
+      theory. Empirical is the general term for knowledge gained this way;
+      experimental says the work came from a designed trial, evidence-based
+      modifies an approach or a policy, and factual is the looser, everyday
+      member.
     components:
       - spelling
       - definitions
@@ -350,30 +341,28 @@ words:
       - maximize
     syn_avoid:
       augment: >-
-        = add to the size or number of a thing: it fits "augment productivity",
-        where output grows, but "augment the learning experience" sounds like
-        adding items to an experience
+        = add to the size or number of a thing, so it suits output that grows
+        but sounds odd with an abstract quality.
       increase: >-
-        = a plain rise in a number or amount: too weak for "enhance the learning
-        experience", which is about a better quality
+        = a plain rise in a number or amount, too weak where the point is better
+        quality.
       intensify: >-
-        = to make something already forceful stronger, as in "intensify the heat":
-        sound English, but it wants a force or a degree, not a neutral experience
+        = to make something already forceful stronger, as in 'intensify the
+        heat'; it wants a force or a degree rather than a neutral quality.
       expand: >-
-        = to widen the size or scope, as in "expand the business": it adds
-        coverage, whereas enhance adds quality
+        = to widen the size or scope, as in 'expand the business': it adds
+        coverage, whereas enhance adds quality.
       enlarge: >-
         = to make physically bigger, usual of photos and buildings: a change of
-        size, with none of the sense of a better quality
+        size, with none of the sense of a better quality.
       maximize: >-
-        = to push something up to its maximum, common in US business English: far
-        too strong for a feature designed to improve rather than to perfect
+        = to push something up to its maximum, common in US business English; it
+        is far too strong for a plain improvement in quality.
     syn_nuance: >-
-      Improve and enhance are the neutral pair, and enhance is the more formal of
-      the two; it suits abstract qualities such as reputation or the learning
-      experience. Boost, strengthen and heighten each pick a scale, a structure or
-      an intensity, and augment counts extra units, which fits productivity but
-      not experience.
+      Improve and enhance are the neutral pair, and enhance is the more formal
+      of the two; it suits abstract qualities such as reputation or experience.
+      Boost, strengthen and heighten each pick a scale, a structure or an
+      intensity, while augment counts extra units.
     components:
       - spelling
       - definitions
@@ -421,44 +410,39 @@ words:
     syn_avoid:
       businessperson: >-
         = anyone in business, including a salaried manager with no venture of
-        their own; it is fine in "gives every entrepreneur free business advice"
-        but loses the risk in "launched an app"
+        their own; it loses the sense of personal risk.
       founder: >-
-        = the person who started the firm, so "it takes courage to become a
-        successful founder" fails: an inherited chairmanship is not a foundation
+        = the person who started the firm, not one who inherited or was
+        appointed to it.
       innovator: >-
-        = someone who introduces a new method, and it needs a field or a practice,
-        as in "a medical innovator", so it is rejected when advice goes to "every
-        entrepreneur"
+        = someone who introduces a new method, usually with a field or practice
+        named, as in 'a medical innovator'.
       pioneer: >-
-        = the first person in a field, so late entrants named in a support
-        programme are not pioneers; the word also belongs to exploration, sport
-        and New World settlement
+        = someone who is earliest in a field; it also belongs to exploration,
+        sport and New World settlement.
       businessman: >-
-        = a gendered label that many style guides now avoid, and it also
-        covers salaried managers; the sentence wants the neutral term for
-        someone who starts or runs a business
+        = a gendered label that many style guides now avoid, and it also covers
+        salaried managers.
       freelancer: >-
         = someone paid job by job, often working inside somebody else's company,
-        whereas an entrepreneur usually owns the venture and risks their own money
-        in it
+        whereas an entrepreneur usually owns the venture and risks their own
+        money in it.
       risk-taker: >-
-        = a general description of bold behaviour rather than a job title, so
-        "become a successful risk-taker" is loose where entrepreneur names an
-        occupational role
+        = a general description of bold behaviour rather than an occupational
+        title.
       tycoon: >-
         = a very rich, powerful business figure, far more intense than
         entrepreneur, which covers everyone from a market trader to a small shop
-        owner
+        owner.
       entrepreneurial: >-
-        = the adjective, as in "an entrepreneurial spirit" or "an entrepreneurial
-        culture"; the card needs a count noun for a person, and the slot already
-        ends the sentence
+        = the adjective, as in 'an entrepreneurial spirit' or 'an
+        entrepreneurial culture'; it is not a count noun for a person.
     syn_nuance: >-
-      All can describe someone who builds a business, but the frame sorts them:
-      entrepreneur = the person who takes the financial risk, founder = the person
-      who started the firm rather than inherited it, businessperson is the neutral
-      gender-neutral term, and innovator and pioneer add novelty or being first.
+      All can describe someone who builds a business, but they differ in
+      emphasis: entrepreneur is the person who takes the financial risk, founder
+      is the person who started the firm rather than inherited it,
+      businessperson is the neutral gender-neutral term, and innovator and
+      pioneer add novelty or being first.
     components:
       - spelling
       - definitions
@@ -525,47 +509,40 @@ words:
       - nature
     syn_avoid:
       surroundings: >-
-        = the physical area and objects around a person, the frame of "protect the
-        surroundings"; it is plural and takes no article, so it cannot stand after
-        "a calm learning ___", and it is too small for coral reefs, where a whole
-        living system is meant rather than what stands nearby
+        = the physical area and objects around a person; it is plural and takes
+        no article, and it names what stands nearby rather than a whole living
+        system.
       ecosystem: >-
         = a community of living things plus the physical conditions around them,
-        so "marine environment" reads oddly; the natural frames are "a fragile
-        ecosystem" or "marine ecosystems"
+        usually countable and often described as fragile or marine.
       habitat: >-
-        = the natural home of a species or group, so it is rejected in "protect
-        the environment for future generations"; in early-years education "a
-        learning habitat" is a specialist use
+        = the natural home of a species or group; 'learning habitat' is a
+        specialist use in early-years education.
       setting: >-
-        = the scene or context in which something happens, as in "a calm learning
-        setting" or "a rural setting"; "protect the setting" and "marine setting"
-        miss the wider sense
+        = the scene or context in which something happens, as in 'a calm
+        learning setting' or 'a rural setting'; it does not carry the wider
+        natural or biological sense.
       environmental: >-
-        = the adjective, as in "environmental protection" or "environmental
-        conditions"; the sentence here needs the noun that can follow the definite
-        article after protect
+        = the adjective, as in 'environmental protection' or 'environmental
+        conditions'; it is not the noun.
       ambience: >-
-        = the mood or atmosphere of a place, felt rather than built up, so it can
-        stand for "a calm learning environment" but never for coral reefs or the
-        natural world
+        = the mood or atmosphere of a place, felt rather than built up; it does
+        not describe a natural system.
       milieu: >-
         = the social or cultural setting a person moves in, a word of sociology
-        and arts criticism, far too narrow for a marine system or a stretch of
-        countryside
+        and arts criticism, far too narrow for a natural system.
       context: >-
         = the circumstances and background that give something meaning, abstract
-        and countable, and it has no room for a physical or biological system
+        and countable, and it has no room for a physical or biological system.
       nature: >-
-        = the physical world with its plants and animals, the opposite of nurture;
-        "protect nature" is good English, but the card wants the single countable
-        noun
+        = the physical world with its plants and animals, the opposite of
+        nurture; it is uncountable and does not take an article or a modifier
+        such as 'a marine'.
     syn_nuance: >-
       Environment is the broadest term, covering natural, social and learning
-      contexts. Surroundings is the physical area around you, setting the scene in
-      which something happens, ecosystem a community of living things plus its
-      conditions, and habitat the natural home of a species, which is why it takes
-      marine and wildlife contexts.
+      contexts. Surroundings is the physical area around you, setting the scene
+      in which something happens, ecosystem a community of living things plus
+      its conditions, and habitat the natural home of a species.
     components:
       - spelling
       - definitions
@@ -643,42 +620,37 @@ words:
       - compulsory
     syn_avoid:
       crucial: >-
-        = make-or-break, so the outcome turns on it: a stronger and more dramatic
-        word than the neutral "an essential part of teamwork", though fine in
-        "crucial to the project"
+        = make-or-break, so the outcome turns on it; it is stronger and more
+        dramatic than the plain word for something that cannot be missing.
       indispensable: >-
-        = you cannot do without it, usual of a person, a tool or a quality: it
-        fits "an indispensable part of teamwork", but with water and life it makes
-        an absolute claim the sentence does not need
+        = you cannot do without it, usual of a person, a tool or a quality; it
+        makes an absolute claim where plain necessity is meant.
       required: >-
-        = demanded by a rule, a contract or an employer: the frames here are
-        natural necessity, as in "essential for life", and belonging, as in "an
-        essential part of", not external demand
+        = demanded by a rule, a contract or an employer; it names external
+        demand rather than natural necessity or belonging.
       main: >-
-        = the chief or most important one, whose frame is "the main + noun": "the
-        main part" is right, but it clashes with the article in "an ___ part of",
-        and "main to any relationship" is not English
+        = the chief or most important one, used in 'the main + noun'; it does
+        not take a 'to'-phrase or follow an indefinite article in the sense of
+        necessary.
       critical: >-
         = of the greatest importance, as in 'a critical part' or 'critical to
-        success'; it is stronger than the plain necessity these frames ask
-        for, and 'critical for life' is not its frame
+        success'; it is stronger than plain necessity and does not take 'for' in
+        that sense.
       pivotal: >-
-        = acting as the turning point of a process: "a pivotal part" is good
-        English elsewhere, but it points at a decisive moment, not at what simply
-        cannot be missing
+        = acting as the turning point of a process; it points at a decisive
+        moment, not at what simply cannot be missing.
       prime: >-
-        = first in importance, or the best of its kind, as in a prime example; it
-        ranks rather than naming what is simply necessary, so "a prime part of
-        teamwork" claims top billing
+        = first in importance, or the best of its kind, as in 'a prime example';
+        it ranks rather than naming what is simply necessary.
       compulsory: >-
-        = required by a rule, a contract or the law: nobody compels you to drink
-        water, and a team does not make communication compulsory
+        = required by a rule, a contract or the law; it names an imposed duty
+        rather than a natural need.
     syn_nuance: >-
-      All five say nothing can be done without them, but the frame sets the
+      All five say nothing can be done without them, but they differ in
       register. Vital and indispensable carry life or total dependency, crucial
-      pushes the stakes to make-or-break, and necessary and required stay neutral,
-      with required imposed by a rule. Only essential and necessary pass both X is
-      ___ for life and an ___ part of.
+      pushes the stakes to make-or-break, necessary and required stay neutral,
+      with required imposed by a rule, and essential is the plain all-round
+      word.
     components:
       - spelling
       - definitions
@@ -774,48 +746,42 @@ words:
       - construct
     syn_avoid:
       set up: >-
-        = arrange or organize, usual of a company, a meeting or a system: it is
-        the everyday match for "establish a new company", but a link is found,
-        not arranged
+        = arrange or organize, usual of a company, a meeting or a system; it
+        does not describe discovering a fact or finding a link.
       found: >-
-        = create an institution and put it on a lasting footing: it fits "found a
-        new company", but it does not govern draft rules and it has nothing to do
-        with evidence
+        = create an institution and put it on a lasting footing; it does not
+        take rules or facts as its object.
       create: >-
-        = to make something new that did not exist before: right for a company or
-        a set of rules, but a link is discovered rather than created
+        = to make something new that did not exist before: it suits a company
+        or a set of rules, but a link is discovered rather than created.
       institute: >-
-        = put a rule or a system into force, and it takes a policy, a procedure or
-        a practice: it cannot start a company, and nobody institutes a link
+        = put a rule or a system into force, and it takes a policy, a procedure
+        or a practice: it cannot start a company, and nobody institutes a link.
       launch: >-
-        = to start with publicity and energy, usual of a product, a campaign or a
-        ship: too showy for drawing up clear rules, and impossible for a link
+        = to start with publicity and energy, usual of a product, a campaign or
+        a ship; it does not describe making rules or finding facts.
       prove: >-
-        = show that something is true, and the frame is "prove that ..." or "prove
-        a claim": it fits the study, but a company or a set of rules cannot be
-        proved
+        = show that something is true, using 'prove that ...' or 'prove a
+        claim'; it takes a fact or claim as its object, not an institution or a
+        set of rules.
       confirm: >-
         = state or check that a doubt is settled, so it needs something already
-        reported or believed: it matches the study's finding, but not setting up a
-        company or drawing up rules
+        reported or believed; it does not describe creating something.
       initiate: >-
-        = to start a process, as in "initiate talks": standard with an activity,
-        but "initiate a new company" would mean opening an application, and
-        "initiate clear rules" reverses the sense
+        = to start a process, as in 'initiate talks'; it takes an activity, not
+        the body or rules that result.
       demonstrate: >-
-        = to show clearly by example or evidence, and the frame is "demonstrate
-        that ...": it fits the study, but it cannot start a company or draw up
-        rules
+        = to show clearly by example or evidence, using 'demonstrate that ...';
+        it takes a claim or finding as its object, not an institution or rules.
       verify: >-
-        = to check that something is true, and it needs a concrete claim: "verify
-        a link" is right, but it can neither set up a company nor institute rules
+        = to check that something is true, and it needs a concrete claim as its
+        object.
       determine: >-
-        = to find out or to decide, which is the frame for the study: "failed to
-        determine a link" is correct, but it cannot create a company or put rules
-        in force
+        = to find out or to decide; it takes a fact or a question as its object,
+        not an institution or rules.
       construct: >-
-        = to build a physical or abstract thing, as in "construct an argument":
-        "construct a new company" and "construct clear rules" are not idiomatic
+        = to build a physical or abstract thing, as in 'construct an argument';
+        it is not used of founding an institution or drafting rules.
     syn_nuance: >-
       Establish splits into two senses. With people and bodies it means bring into
       lasting existence, so set up, found, create and launch work, with found for
@@ -868,32 +834,28 @@ words:
       - critique
     syn_avoid:
       appraise: >-
-        = to put a formal value on property, work or damage: it matches "experts
-        will appraise each proposal", but "we must appraise the results carefully"
-        sounds like an auction or an insurance office
+        = to put a formal value on property, work or damage; with research
+        results it sounds like an auction or an insurance office.
       judge: >-
-        = to form an opinion, at its strongest in legal and competitive frames
-        such as "judge an entry": a panel measuring research results is described
-        as assessing, not judging
+        = to form an opinion, at its strongest in legal and competitive settings
+        such as 'judge an entry'; it is not the neutral word for weighing
+        research findings.
       estimate: >-
-        = to calculate an approximate figure, so it wants a measurable quantity:
-        fine in "estimate the cost of delays", but it cannot weigh the worth of a
-        proposal
+        = to calculate an approximate figure, so it wants a measurable quantity
+        rather than something whose worth is being weighed.
       grade: >-
-        = to give a mark or a class, a schoolroom word that is also standard in US
-        courses: "experts will grade each proposal" narrows the judgement to a
-        score
+        = to give a mark or a class, a schoolroom word that narrows a judgement
+        to a score.
       rank: >-
-        = to place in an order of merit, so the frame is "rank applicants from
-        first to last": a useful step inside a wider evaluation, not the whole of
-        it
+        = to place in an order of merit, as in 'rank applicants from first to
+        last'; it is a step inside a wider evaluation, not the whole of it.
       audit: >-
-        = to check accounts or compliance formally, an institutional register: too
-        narrow for the general "evaluate the results" of a piece of research
+        = to check accounts or compliance formally, an institutional register
+        too narrow for general weighing of value.
       critique: >-
         = to give a critical analysis of a work, usually as a set piece of
-        reviewing: it points to fault-finding rather than to the neutral weighing
-        of value
+        reviewing: it points to fault-finding rather than to the neutral
+        weighing of value.
     syn_nuance: >-
       All five put a value on something, but the process behind the word differs.
       Examine and review only mean looking at closely, assess is the general word
@@ -997,38 +959,32 @@ words:
       - transparent
     syn_avoid:
       noticeable: >-
-        = large enough to catch the eye, and it modifies a thing such as "a
-        noticeable improvement": it does not take the clause frame "it was
-        noticeable that ..."
+        = large enough to catch the eye, and it modifies a noun; it does not
+        take a that-clause.
       obvious: >-
-        = impossible to miss, the loudest word in this family: it clashes with the
-        measured claim in "the improvement was obvious in the latest figures",
-        which only says the change shows
+        = impossible to miss, the loudest word in this family; it overstates a
+        measured claim that only says a change shows.
       visible: >-
-        = able to be seen, so it fits "visible in the figures", but it needs
-        something the eye or the data can show: "it was visible that she was tired"
-        is not the frame
+        = able to be seen, needing something the eye or the data can show; it
+        does not take a that-clause.
       manifest: >-
         = plainly visible, in a formal or literary register, as in 'it was
-        manifest that she was tired'; that is correct English, but too formal
-        for this neutral sentence, where evident is plainer
+        manifest that ...'; it is too formal for neutral reporting.
       conspicuous: >-
-        = very noticeable because it is deliberately unusual, as in "a conspicuous
-        absence": the figures here show a change, not something put on display
+        = very noticeable because it is deliberately unusual, as in 'a
+        conspicuous absence'; it describes something put on display rather than
+        a change shown by data.
       undeniable: >-
-        = impossible to deny, an absolute: it suits a moral or legal claim, but
-        "the improvement was undeniable in the figures" overstates what the data
-        can support
+        = impossible to deny, an absolute that suits a moral or legal claim and
+        overstates what data can support.
       transparent: >-
-        = see-through, or open and easy to inspect: right for "a transparent
-        process", but a tired person is not transparent, so it reads oddly after
-        "it was"
+        = see-through, or open and easy to inspect, as in 'a transparent
+        process'; it does not describe a person's state.
     syn_nuance: >-
-      All six describe something a reader can see for themselves, but they differ
-      in volume and frame. Clear, plain and apparent stay quiet and suit a clause,
+      All six describe something a reader can see for themselves, but they
+      differ in force. Clear, plain and apparent stay quiet and suit a clause,
       obvious announces that nothing could be missed, noticeable points to the
-      size of a change, and visible needs something the eye or data can show, as
-      in "visible in the figures".
+      size of a change, and visible needs something the eye or data can show.
     components:
       - spelling
       - definitions
@@ -1087,27 +1043,25 @@ words:
       - aggravation
     syn_avoid:
       compound: >-
-        = to make worse by adding a further cause, which fits "can compound the
-        problem"; it is rejected with "inequalities" and "health problems", where
-        the verb should name a single worsening agent
+        = to make worse by adding a further cause; it implies more than one
+        agent piling on.
       exasperate: >-
-        = to annoy a person deeply, always with a person as object, as in "she was
-        exasperated by the delay"; the slots here take a problem or a condition
+        = to annoy a person deeply, always with a person as object, as in 'she
+        was exasperated by the delay'; it does not take a problem or condition
+        as its object.
       escalate: >-
-        = to rise in scale or intensity, mostly intransitive or with tensions and
-        disputes, as in "the dispute escalated"; it is not the transitive verb for
-        making a problem worse
+        = to rise in scale or intensity, mostly intransitive or with tensions
+        and disputes, as in 'the dispute escalated'; it is not the transitive
+        verb for making a problem worse.
       inflame: >-
         = to set alight, or to stir up strong feeling, as in 'inflame the
-        debate'; it points at heat and anger, while the sentence is a neutral
-        claim about money and health
+        debate'; it points at heat and anger rather than a neutral worsening.
       strengthen: >-
-        = to make something firmer or better, the opposite of the sense wanted
-        here, and it never combines with "the problem" in this pattern
+        = to make something firmer or better, the opposite of worsening, and it
+        does not take 'the problem' as its object in this sense.
       aggravation: >-
-        = the noun, as in "a skin aggravation" or "the aggravation of the
-        dispute"; the sentence needs a full verb after "can" and before "the
-        problem"
+        = the noun, as in 'a skin aggravation' or 'the aggravation of the
+        dispute'; it is not the verb form.
     syn_nuance: >-
       All make an existing fault worse, but register and image differ: worsen is
       neutral and also runs intransitive, aggravate is formal and medical,
