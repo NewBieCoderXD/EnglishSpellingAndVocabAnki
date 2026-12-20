@@ -53,49 +53,48 @@ words:
       - plead
     syn_avoid:
       account for: >-
-        = to answer for something, so he accounts for his decision is fine, but
-        the evidence does not explain the step, it grounds it
+        = to answer for something, as in 'someone accounts for a choice';
+        grounds do not explain a claim, they support it.
       argue: >-
-        = to put forward a case for a position, and it needs that-clauses or for:
-        you argue for a decision, but the frames here are explain or defend and
-        warrant or support
+        = to put forward a case for a position, and it needs a 'that'-clause or
+        'for'; it does not take a choice or a claim as a direct object in this
+        sense.
       defend: >-
-        = to protect someone or something from attack, so it fits the personal
-        frame: the evidence does not defend a conclusion, it makes the step valid
+        = to protect someone or something from attack, so it suits an agent as
+        subject; grounds do not defend a claim, they make the step valid.
       explain: >-
-        = to give reasons so that others can follow, which fits the person as
-        subject: the evidence frame asks what makes the step valid, and English
-        uses warrant or support there
+        = to give reasons so that others can follow, which suits an agent as
+        subject; where grounds are the subject, English uses warrant or support.
       rationalize: >-
         = to invent a plausible reason after the event, with a sense of
-        self-deception: only a person rationalises, evidence grounds a conclusion
+        self-deception: only a person rationalizes, grounds validate a claim.
       support: >-
-        = to back up a position with evidence, so it fits the evidence frame: a
-        person justifies or explains a decision rather than supporting it
+        = to back up a position with proof, so it suits grounds as subject; an
+        agent explains or defends a choice rather than supporting it.
       warrant: >-
-        = to make something reasonable or deserved, as in a warrant for search: it
-        fits the evidence frame but cannot follow a person explaining his own
-        choice
+        = to make something reasonable or deserved, as in 'a warrant for
+        search'; it suits grounds as subject but cannot follow an agent
+        explaining a choice.
       condone: >-
         = to accept or overlook wrongdoing, so you condone behaviour, never a
-        decision or a conclusion: it drops the idea of giving good reasons
+        choice or a claim: it drops the idea of giving good reasons.
       excuse: >-
-        = to apologise for or play down an offence: excusing a decision is good
-        English, but it means minimising it rather than showing it was reasonable
+        = to apologise for or play down an offence: excusing a choice is
+        idiomatic, but it means minimising it rather than showing it was
+        reasonable.
       entitle: >-
-        = to give someone the right to something, as in entitled to compensation:
-        the frame is entitle somebody to + noun, and no evidence is entitled to a
-        conclusion
+        = to give someone the right to something, as in 'entitled to
+        compensation': the pattern is 'entitle somebody to + noun', and grounds
+        are not entitled to a claim.
       plead: >-
-        = to state reasons as an excuse or argue a case in court, as in plead
-        ignorance: it takes reasons, a plea or a case, not a decision or a
-        conclusion
+        = to state reasons as an excuse or argue a case in court, as in 'plead
+        ignorance': it takes reasons, a plea or a case, not a choice or a claim.
     syn_nuance: >-
-      All mean giving grounds for something, but the two frames split them. With a
-      person as subject, justify goes with explain, defend, account for and
-      rationalize, and rationalize adds self-justification. With evidence as
-      subject, justify goes with support and warrant, since the evidence grounds
-      the step rather than defending anyone.
+      All mean giving grounds for something, but the subject separates them.
+      With a person as subject, justify goes with explain, defend, account for
+      and rationalize, and rationalize adds self-justification. With proof as
+      subject, justify goes with support and warrant, since the grounds make the
+      step valid rather than defending an agent.
     components:
       - spelling
       - definitions
