@@ -85,43 +85,45 @@ words:
       - elicit
     syn_avoid:
       cause: >-
-        = the general verb of bringing about a consequence: right for "a lot of
-        debate", but not for electricity or jobs, which the subject makes or
-        brings into being
+        = the general verb of bringing about a consequence; it takes an event or
+        state that follows, not an output the subject makes.
       create: >-
-        = bring something new into existence: natural for electricity and jobs,
-        but a debate is not built, it is caused or sparked
+        = bring something new into existence, so it suits outputs that are made;
+        it does not describe a consequence that is sparked or brought about.
       give rise to: >-
-        = a formal phrase meaning lead to, used for consequences: a scheme gives
-        rise to controversy, but not to jobs or electricity
+        = a formal phrase meaning lead to, used for consequences; it does not
+        name an output the subject produces.
       produce: >-
-        = make or bring out, the plainest of the family: fine for electricity, but
-        "produce a debate" is not the natural collocation
+        = make or bring out, the plainest of the family; it takes an output the
+        subject makes rather than a consequence it brings about.
       yield: >-
-        = give a result or return, usually measured, as in yield a profit: "yield
-        jobs" and "yield a debate" are not idiomatic
+        = give a result or return, usually measured; it does not collocate with
+        a made output or with an ensuing consequence.
       manufacture: >-
-        = make goods in a factory: right for electricity or equipment, but too
-        narrow for jobs and wrong for a debate, which is caused rather than built
+        = make goods in a factory, a word for industrial production; it is too
+        narrow for abstract outputs and unsuitable for a consequence that is
+        caused rather than built.
       fabricate: >-
-        = make something artificially, and often dishonestly, as in fabricate
-        data: too loaded for electricity or jobs and out of place with debate
+        = make something artificially, and often dishonestly, as in 'fabricate
+        data'; it is too loaded for a neutral output and out of place for a
+        consequence.
       kindle: >-
-        = a literary fire metaphor used of interest, enthusiasm or feeling: it
-        cannot take electricity or jobs, and for debate the plain verbs are cause
-        and spark
+        = a literary fire metaphor used of interest, enthusiasm or feeling; it
+        does not take a concrete output, and for a consequence the plain verbs
+        are cause and spark.
       incite: >-
-        = stir people up to act, so it takes people or an action, as in incite
-        violence: not electricity, not jobs, not a debate
+        = stir people up to act, so it takes people or an action, as in 'incite
+        violence'; it does not describe making an output or causing a
+        consequence.
       elicit: >-
-        = draw out a response, an answer or a confession: an academic option for
-        sparking debate, but it cannot take electricity or jobs
+        = draw out a response, an answer or a confession; it can describe
+        provoking a reaction, but it cannot name an output the subject makes.
     syn_nuance: >-
-      All five mean bring into being or bring about. Generate is neutral between
-      output and consequence, taking electricity, jobs, income and interest.
-      Produce and create fit things made or brought into existence, yield fits a
-      measured return, and cause and give rise to fit consequences such as a
-      debate or a reaction.
+      All five mean bring something into being or bring about a result. Generate
+      is neutral between producing an output and causing a consequence. Produce
+      and create fit things made or brought into existence, yield fits a
+      measured return, and cause and give rise to fit consequences that follow
+      from something else.
     components:
       - spelling
       - definitions
@@ -216,47 +218,47 @@ words:
       - satisfactory
     syn_avoid:
       beneficial: >-
-        = producing a good result for someone, and it needs a beneficiary
-        ("beneficial to health"): feedback is not a thing that benefits, so it has
-        nobody to benefit
+        = producing a good result for someone, and it needs a beneficiary; it
+        takes 'beneficial to + noun' or 'beneficial for + noun' rather than
+        describing the subject's own quality.
       advantageous: >-
         = giving you a better position than an alternative, so it takes
-        "advantageous to + -ing" or "advantageous for + noun": a medicine or a
-        habit has no rival to beat
+        'advantageous to + -ing' or 'advantageous for + noun'; it needs a rival
+        to compare against rather than naming an absolute quality.
       favourable: >-
-        = showing approval, or giving someone an advantage ("a favourable
-        reaction", "favourable terms"): it describes a response or a deal, so it
-        fits the feedback but not the medicine
+        = showing approval, or giving someone an advantage, as in 'a favourable
+        reaction' or 'favourable terms'; it describes a response or a deal
+        rather than the inherent quality of a thing.
       positive: >-
-        = showing approval or a gain, and it wants a sign, a trend or a result ("a
-        positive response"): a medicine working well is a matter of effectiveness,
-        not positivity
+        = showing approval or a gain, and it wants a sign, a trend or a result;
+        it describes an evaluation or a measure rather than the effectiveness of
+        a method.
       effective: >-
-        = producing the result you want, so it describes a method, medicine or
-        policy ("an effective treatment"): feedback is not something a result can
-        come out of
+        = producing the result you want, so it describes a method or a policy;
+        it needs an agent or method from which a result follows.
       healthy: >-
-        = in good condition itself, as in a healthy diet or healthy children: it
-        names the subject's own state, so "healthy for your health" doubles the
-        frame
+        = in good condition itself, as in a healthy diet or healthy children; it
+        names the subject's own state rather than a benefit it gives to someone
+        else.
       useful: >-
-        = able to be used, and it takes "useful for + noun" or "useful to + noun":
-        "useful at + -ing" is the trap here, because the set phrase is "good at"
+        = able to be used, and it takes 'useful for + noun' or 'useful to +
+        noun'; it does not take 'at + -ing', which belongs to the plain word
+        'good'.
       great: >-
-        = informal and emphatic, and it resists the double marking of "very": say
-        really great, since "very great feedback" sounds odd in a formal report
+        = informal and emphatic, and it resists the double marking of 'very';
+        the intensifier is 'really' rather than 'very' in formal use.
       superior: >-
-        = better than something else, so it needs "superior to + noun": the
-        medicine cannot be superior at treating when no second medicine is named
+        = better than something else, so it needs 'superior to + noun'; it does
+        not take 'at + -ing' unless a rival is named.
       satisfactory: >-
-        = only good enough to pass a test ("a satisfactory result"): it sets a low
-        bar and belongs in reports about a product, not in praise of feedback
+        = only good enough to pass a test, as in 'a satisfactory result'; it
+        sets a low bar and belongs in factual reports rather than warm praise.
     syn_nuance: >-
       Good is the plain word, and the family says which kind of good is meant.
-      Beneficial needs a beneficiary, so it is good for or good to; effective
-      needs a result, so it describes a method, medicine or policy; favourable and
-      positive belong to reactions and reviews; advantageous compares you with an
-      alternative.
+      Beneficial needs a beneficiary, so it takes 'for' or 'to'; effective needs
+      a result, so it describes a method or a policy; favourable and positive
+      belong to responses and evaluations; advantageous compares one option with
+      an alternative.
     components:
       - synonyms
   - word: govern
@@ -330,45 +332,42 @@ words:
       - politician
     syn_avoid:
       authorities: >-
-        = the people holding power, plural and deliberately vague, so it works in
-        "the authorities announced" or "must tackle inequality" but the sentence
-        pledging money names one continuing body
+        = the people holding power, plural and deliberately vague, used where
+        the actors need not be named individually; it does not present a single
+        continuing institution.
       administration: >-
-        = the team in office for a given period, as in "the previous
-        administration", and also the civil service; it is rejected for the
-        long-term duty "must tackle growing inequality"
+        = the team in office for a given period, as in 'the previous
+        administration', and also the civil service; it points to a finite term
+        rather than a long-term duty.
       state: >-
-        = the country as a political body, so it is rejected where a tax is
-        announced; elsewhere, as in "the state has pledged more money for
-        schools", it is perfectly good English
+        = the country as a political body, used in 'the state + verb' where the
+        institution acts; it is a standard choice, not a marked or critical one.
       regime: >-
-        = a government carrying a political judgement, as in "the former regime";
-        that criticism makes it wrong for a tax announcement and for routine
-        duties such as tackling inequality
+        = a government carrying a political judgement, as in 'the former
+        regime'; the critical tone makes it unsuitable where a neutral
+        institutional actor is wanted.
       governance: >-
-        = the abstract process of running a country, as in "good governance", and
-        it never announces or pledges anything; the card needs a countable body
-        that acts
+        = the abstract process of running a country, as in 'good governance'; it
+        names a process rather than a countable body that can act.
       govern: >-
-        = the verb behind the noun, as in "governments must implement rules"; all
-        three sentences already carry a determiner before the blank, so a verb
-        cannot go there
+        = the verb behind the noun, as in 'governments must implement rules'; it
+        is a verb and cannot replace a noun after a determiner.
       ministry: >-
-        = one department of government, so it is the wrong level of scale for a
-        body that announces a national tax or pledges money for schools
+        = one department of government, so it names a part of the administration
+        rather than the national body as a whole.
       council: >-
-        = a local or advisory body, such as a city council or a safety council,
-        not the national government that can set national policy on inequality
+        = a local or advisory body, such as a city council or a safety council;
+        it does not name the national body that sets national policy.
       politician: >-
-        = a person holding office rather than the institution itself, so it names
-        an individual where the sentence needs a collective body to act for a
-        whole country
+        = a person holding office rather than the institution itself; it names
+        an individual rather than the collective body that acts for a country.
     syn_nuance: >-
-      All can stand for the state, but register differs: government is the neutral
-      everyday word, state names the country as a political body, administration
-      is the team in office for a period, authorities stresses the people in
-      power, and regime adds a hint of authoritarian rule. Choose by who acts, not
-      by judgement.
+      All can stand for the state, but they differ in register and focus.
+      Government is the neutral everyday word, state names the country as a
+      political body, administration is the team in office for a period,
+      authorities stresses the people in power, and regime adds a hint of
+      authoritarian rule. The choice turns on who acts and on how the body is
+      regarded.
     components:
       - spelling
       - definitions
