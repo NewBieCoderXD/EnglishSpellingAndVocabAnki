@@ -157,48 +157,43 @@ words:
       - praise
     syn_avoid:
       suggest: >-
-        = to put an idea forward as a mere possibility ("I suggest trying it"); in
-        a clinic or a committee report a hint carries no weight, and the expected
-        verb there is recommend or advise
+        = to put an idea forward as a mere possibility, as in 'suggest trying
+        something'; it carries less weight than a considered recommendation.
       advise: >-
-        = to tell someone what to do, so it needs a hearer ("she advised me to
-        rest", "advise a patient"); "I advise trying the local food" leaves out
-        the listener, and a committee advises nobody
+        = to tell someone what to do, so it needs a hearer, as in 'advise
+        someone to act' or 'advise a patient'; it does not take a bare gerund
+        with no listener.
       counsel: >-
-        = to give careful, serious advice, usually professional, as in "counsel a
-        patient" or "counsel him to seek help"; it takes a person rather than an
-        activity, so nothing here can counsel trying the food
+        = to give careful, serious advice, usually professional, as in 'counsel
+        a patient' or 'counsel someone to seek help'; it takes a person rather
+        than an activity.
       propose: >-
-        = to put a plan or motion forward as its author ("propose a motion"), which
-        is why "propose the new plan" suggests the committee invented it while
-        "recommend the new plan" backs one already on the table; beside a doctor's
-        advice it suggests a meeting rather than guidance to a patient
+        = to put a plan or motion forward as its author, as in 'propose a
+        motion'; it suggests originating a plan rather than backing one that
+        already exists.
       endorse: >-
-        = to lend public, official support, as a politician backs a policy or a
-        star promotes a brand; nobody endorses a dish or an exercise routine
-        unless they are lending their name to it
+        = to lend public, official support, as when a politician backs a policy
+        or a star promotes a brand; it implies lending one's name to something.
       prescribe: >-
-        = a doctor orders a specific medicine ("prescribe antibiotics"); an
-        exercise routine can be advised but not prescribed, and a committee
-        prescribes nothing at all
+        = to order a specific medicine, as in 'prescribe antibiotics'; an
+        activity can be advised but not prescribed in this sense.
       urge: >-
-        = to press a person towards action, so it takes a person as object ("she
-        urged me to rest"); "I urge trying the local food" leaves out the person
-        being urged, so the pressure, not the sense, is wrong
+        = to press a person towards action, so it takes a person as object, as
+        in 'urge someone to act'; it does not take a bare gerund with no person
+        being urged.
       nominate: >-
-        = to formally name someone or something for a post ("nominate a
-        candidate"); naming a plan for approval is not supporting it, and a plan
-        is proposed, never nominated
+        = to formally name someone or something for a post, as in 'nominate a
+        candidate'; naming a plan for approval is not supporting it.
       praise: >-
-        = to express admiration for something already judged good, and its object
-        is a person or an achievement; a dish you have not tried cannot be
-        praised, and a committee does not praise a plan
+        = to express admiration for something already judged good, with a person
+        or an achievement as object; it does not recommend an untried course of
+        action.
     syn_nuance: >-
-      These all point someone towards an action, but the frame decides which.
-      Recommend is the neutral verb and takes a gerund ("I recommend trying it"),
-      advise and counsel need a hearer ("counsel a patient"), suggest offers a
-      possibility, propose originates a plan rather than backing one already on
-      the table, and endorse lends public support to a product.
+      These all point someone towards an action, but they differ in what they
+      add. Recommend is the neutral verb and takes a gerund, advise and counsel
+      need a hearer, suggest offers a possibility, propose originates a plan
+      rather than backing one already on the table, and endorse lends public
+      support to a product.
     components:
       - spelling
       - definitions
@@ -320,43 +315,39 @@ words:
       - direct
     syn_avoid:
       govern: >-
-        = to rule a country or an organisation with lasting authority ("a
-        governing body", "governed by law"); a supervisor keeping work in order
-        has no such power, so the verb here is not govern
+        = to rule a country or an organisation with lasting authority, as in 'a
+        governing body' or 'governed by law'; it implies formal power rather
+        than the day-to-day ordering of work.
       monitor: >-
-        = to watch and check over time without changing anything ("monitor the
-        temperature"); a government or a rulebook is shaping conduct, not just
-        watching it, so neither fits the first two sentences
+        = to watch and check over time without changing anything, as in 'monitor
+        the temperature'; it observes rather than shapes conduct.
       manage: >-
-        = to run the day-to-day operation, with a person or team as subject
-        ("manage a team"); neither a government regulating a market nor a rule
-        regulating a system is doing the day-to-day running
+        = to run the day-to-day operation, with a person or team as subject, as
+        in 'manage a team'; it does not describe an authority setting standards.
       oversee: >-
-        = to watch over a task or a junior member to check quality ("oversee the
-        work", "oversee trainees"); it needs a person or a committee, so
-        impersonal rules or a national authority never oversee
+        = to watch over a task or a junior member to check quality, as in
+        'oversee the work' or 'oversee trainees'; it needs a person or a
+        committee as subject.
       enforce: >-
-        = to make people obey a rule, and the doer is normally the police or a
-        regulator ("enforce the ban"); with the rules themselves as subject the
-        sense is shaping conduct, not punishing a breach
+        = to make people obey a rule, normally by the police or a regulator, as
+        in 'enforce the ban'; it punishes a breach rather than shaping conduct.
       restrict: >-
-        = to limit the size, amount or range of something ("restrict access"); it
-        names a fixed limit, not the steady job of keeping a system to agreed
-        standards, and a supervisor restricts nothing
+        = to limit the size, amount or range of something, as in 'restrict
+        access'; it names a fixed limit rather than the steady job of keeping a
+        system to standards.
       check: >-
-        = a plain, one-off verb for looking at something to see if it is right
-        ("check the figures"); too casual and too brief for the continuous,
-        rule-based sense of regulate in the first two sentences
+        = a plain, one-off verb for looking at something to see if it is right,
+        as in 'check the figures'; it is too brief for the continuous,
+        rule-based sense of regulate.
       direct: >-
-        = to give orders about what people should do ("direct the team"); it needs
-        a human instructor and describes issuing instructions, not holding a
-        market or a workflow to a standard
+        = to give orders about what people should do, as in 'direct the team';
+        it names issuing instructions rather than holding a system to a
+        standard.
     syn_nuance: >-
       All of these keep a system working as intended, but the actor separates
-      them. Regulate, control and govern take a system ("regulate the market",
-      "new rules regulate how companies operate"), with govern marking formal
-      state or organisational authority, while monitor, manage and oversee want a
-      person and describe the daily running.
+      them. Regulate, control and govern take a system as object, with govern
+      marking formal state or organisational authority; monitor, manage and
+      oversee name the daily running by a person or team.
     components:
       - spelling
       - definitions
@@ -407,34 +398,32 @@ words:
       - useful
     syn_avoid:
       apt: >-
-        = suited to a purpose, and by extension quick-witted; it rates fitness,
-        not connection, so it cannot modify the bare noun information
+        = suited to a purpose, and by extension quick-witted; it rates fitness
+        rather than connection to a topic.
       germane: >-
-        = relevant to the point at issue, a formal and slightly bookish word that
-        wants a stated topic, as in germane to the discussion
+        = relevant to the point at issue, a formal and slightly bookish word
+        that wants a stated topic, as in 'germane to the discussion'.
       important: >-
-        = a learner reaches for it because the two feel alike in speech, but
-        importance is about consequence, not about a link to the topic or the
-        duties
+        = about consequence rather than a link to a topic; importance and
+        relevance make different claims.
       significant: >-
         = large or important enough to matter, an intensifier for a figure or a
-        change, not a word for a connection to a subject
+        change, not a word for a connection to a subject.
       necessary: >-
-        = required, which makes the link one of obligation; experience can be
-        relevant to a job without being necessary for it
+        = required, which makes the link one of obligation; something can be
+        relevant to a task without being necessary for it.
       suitable: >-
-        = a quality judgement about fit for a use or a role, so it would rate the
-        experience as qualified rather than connected to the work
+        = a quality judgement about fit for a use or a role, so it rates
+        qualification rather than connection.
       useful: >-
         = of practical help, a value judgement; relevance can be purely
-        informational, with no benefit attached, as when you ask for all relevant
-        information
+        informational, with no benefit attached.
     syn_nuance: >-
       The family all say connected to the point, with relevant, pertinent,
-      applicable, related and germane able to sit before a noun. Pertinent is the
-      formal word for details, germane wants a stated topic, applicable means
-      brought to bear on the case, related is the loose everyday link, and apt
-      rates fitness rather than connection.
+      applicable, related and germane able to sit before a noun. Pertinent is
+      the formal word for details, germane wants a stated topic, applicable
+      means brought to bear on the case, related is the loose everyday link, and
+      apt rates fitness rather than connection.
     components:
       - spelling
       - definitions
@@ -554,42 +543,41 @@ words:
     syn_avoid:
       analysis: >-
         = working on a body of data that already exists, so it needs material in
-        hand; the team conducted analysis into the disease has the wrong
-        preposition
+        hand and takes 'analysis of', not 'analysis into'.
       exploration: >-
         = a wide and often untargeted look around a field or a place, with the
-        frame an exploration of; it lacks the systematic sense that research
-        carries
+        pattern 'an exploration of'; it lacks the systematic sense that research
+        carries.
       inquiry: >-
-        = the act of asking questions, which takes an inquiry by or an inquiry
-        into; doing inquiry on climate change drops both the article and the
-        preposition
+        = the act of asking questions, which takes 'an inquiry by' or 'an
+        inquiry into'; the patterns 'inquiry on' and bare 'doing inquiry' do not
+        work.
       investigation: >-
         = a systematic hunt for causes or faults, usually of a crime, and it
-        weighs heavier than a routine study on a subject
+        weighs heavier than a routine study of a subject.
       survey: >-
         = asking a sample of people the same questions, so it belongs to opinion
-        or customer work; her study of climate change is not a survey of the
-        public
+        or customer work; a study of a subject is not a survey of the public.
       experiment: >-
-        = a planned test in which something is varied on purpose, and it takes an
-        experiment on or with a sample rather than the wide frame of research on +
-        topic
+        = a planned test in which something is varied on purpose, and it takes
+        'an experiment on' or 'with' a sample rather than the wide pattern
+        'research on + topic'.
       trial: >-
-        = a test of a drug or a method in the field, so a trial of or a trial on
-        is its frame and it names the test itself, not the body of work
+        = a test of a drug or a method in the field, so 'a trial of' or 'a trial
+        on' names the test itself, not the body of work.
       paper: >-
-        = the written report, so a paper on + topic is the article while research
-        is the activity; she is doing research, not publishing
+        = the written report, so 'a paper on + topic' is the article while
+        research is the activity.
       poll: >-
-        = a snapshot of opinion from a sample of voters, with the frames a poll of
-        or in a poll; it fits election or market work, not climate science
+        = a snapshot of opinion from a sample of voters, with the patterns 'a
+        poll of' or 'in a poll'; it fits election or market work, not systematic
+        study of a subject.
     syn_nuance: >-
-      Research is the general word for systematic enquiry and it takes on, into
-      and for. Study names a body of written work as much as the activity,
-      investigation adds a hunt for causes, analysis needs data that already
-      exists, and inquiry wants into or by. The frame, not the sense, tells you
-      which member fits the sentence in front of you.
+      Research is the general word for systematic enquiry and it takes 'on',
+      'into' and 'for'. Study names a body of written work as much as the
+      activity, investigation adds a hunt for causes, analysis needs data that
+      already exists, and inquiry wants 'into' or 'by'. The choice turns on the
+      activity and its preposition, not on the sense alone.
     components:
       - spelling
       - definitions
