@@ -155,46 +155,41 @@ words:
       - golden handshake
     syn_avoid:
       termination: >-
-        = the formal ending of a contract or of employment, the frame "termination
-        of employment"; you name the money as a severance or redundancy package,
-        not as a large termination
+        = the formal ending of a contract or of employment, as in 'termination
+        of employment'; it names the ending, while the money paid is a severance
+        or redundancy package.
       dismissal: >-
-        = the act of being fired, so it heads "dismissal for misconduct" or "a
-        dismissal"; a payment for leaving is a package, and the act itself carries
-        no money
+        = the act of being fired, as in 'dismissal for misconduct'; it names the
+        act and carries no payment.
       separation: >-
-        = the state of being apart, the frame "separation from + noun" or "a
-        voluntary separation"; in British usage the payment that follows a cut is
-        called redundancy pay
+        = the state of being apart, as in 'separation from + noun' or 'a
+        voluntary separation'; in British usage the payment after a cut is
+        called redundancy pay.
       redundancy: >-
-        = losing a job because the post was cut, the frame of "a redundancy
-        payment or package"; a business contract that ends is terminated, not made
-        redundant
+        = losing a job because the post was cut, as in 'a redundancy payment or
+        package'; it belongs to employment, while a contract that ends is
+        terminated.
       compensation: >-
-        = money paid to make up for a loss, the frame "compensation for injuries
-        or delay"; when a contract simply ends there is no loss to compensate, so
-        the ending is the severance itself
+        = money paid to make up for a loss, as in 'compensation for injuries or
+        delay'; where a contract simply ends there is no loss to make good.
       settlement: >-
-        = the agreed sum that ends a dispute, the frame "a settlement with + the
-        other side"; money paid when a contract ends is not a settlement
+        = the agreed sum that ends a dispute, as in 'a settlement with the other
+        side'; money paid when a contract ends is not a settlement.
       payout: >-
         = any lump sum handed over, as in a lottery payout; it is informal and
-        general, and it names the money rather than the ending of the contract
+        names the money rather than the ending.
       notice: >-
-        = the warning period before you leave or before a change; it goes with
-        "give or receive notice" and a number of weeks, not with the payment
-        itself
+        = the warning period before a change or before someone leaves, as in
+        'give or receive notice'; it is a span of time, not a payment.
       golden handshake: >-
-        = the informal British label for a generous severance package for a
-        departing employee; it is journalistic, and a contract would say severance
-        payment
+        = the informal British label for a generous severance package, now
+        journalistic; a contract would say severance payment.
     syn_nuance: >-
       Severance covers the money and the ending in one word, and it splits two
-      ways. For a job it is the payment, so "a severance package or payment" goes
-      with redundancy and compensation. For a contract it is the act of ending,
-      so "severance of the agreement" goes with termination, but "lengthy" needs
-      a span: it fits separation, while termination and dismissal only take
-      "lengthy" with a process noun.
+      ways. For employment it names the payment, so it goes with redundancy and
+      compensation; for a contract it names the act of ending, so it goes with
+      termination. Separation can describe a lengthy parting, while termination
+      and dismissal name the act rather than a span.
     components:
       - spelling
       - definitions
@@ -286,50 +281,42 @@ words:
       - relevant
     syn_avoid:
       substantial: >-
-        = large in amount, and it is accepted with the rise; but "a substantial
-        improvement" and "substantial differences" claim a big size, whereas the
-        study reports the strength of a measured gap
+        = large in amount, so it suits a quantity; with a measured result it
+        claims a big size where the point is the strength of the finding.
       considerable: >-
-        = quite large in amount, so it is right for the rise; but "a considerable
-        improvement" and "considerable differences" overstate the size and still
-        leave out statistical weight
+        = quite large in amount, so it suits a quantity; with a measured result
+        it overstates the size and leaves out statistical weight.
       major: >-
-        = of high importance or big size, and it fits the rise; but "a major
-        improvement" and "major differences" talk of importance, where the study
-        reports a measurable gap, not a ranking
+        = of high importance or big size, so it suits a quantity; with a
+        measured result it ranks importance rather than reporting a measurable
+        gap.
       marked: >-
-        = clearly noticeable ("marked differences"), and it fits the differences;
-        but "a marked improvement" and "a marked rise" promise a striking change,
-        which is a stronger claim than significant
+        = clearly noticeable, as in 'marked differences'; it promises a striking
+        change, a stronger claim than a result that is merely significant.
       notable: >-
-        = worth remarking on ("a notable achievement"), and it fits the
-        differences; but "a notable improvement" and "a notable rise" say only
-        that it deserved a comment, not that it was large or measurable
+        = worth remarking on, as in 'a notable achievement'; it says the result
+        deserved comment, not that it was large or measurable.
       appreciable: >-
-        = large enough to be noticed ("an appreciable rise"); correct in the rise
-        sentence, but it measures how noticeable an effect is, so it cannot report
-        the weight of a finding or a difference
+        = large enough to be noticed, as in 'an appreciable rise'; it measures
+        how noticeable an effect is, not the weight of a finding or a
+        difference.
       dramatic: >-
-        = sudden and far bigger than expected, or done for effect ("a dramatic
-        fall in sales"); it adds shock and speed that significant does not, so "a
-        dramatic improvement" overstates a plain gain
+        = sudden and far bigger than expected, or done for effect, as in 'a
+        dramatic fall'; it adds shock and speed that significant does not.
       sizeable: >-
-        = the same as substantial but less formal; it can only mean large in size
-        or amount, so it fails for "significant differences" and for the
-        statistical weight of a finding
+        = the less formal word for substantial; it can only mean large in size
+        or amount and cannot report the weight of a finding.
       sharp: >-
-        = rising or falling fast, as in "a sharp rise in costs"; it describes the
-        shape of the change, and here the data report size and weight rather than
-        speed
+        = rising or falling fast, as in 'a sharp rise in costs'; it describes
+        the shape of a change, not its size or statistical weight.
       relevant: >-
-        = connected to the matter in hand ("relevant evidence"); it says what
-        relates, not what matters or how large it is, so "relevant differences"
-        answers a different question
+        = connected to the matter in hand, as in 'relevant evidence'; it says
+        what relates, not what matters or how large it is.
     syn_nuance: >-
-      Significant covers two senses. With a quantity ("a significant rise") it
-      means large, like substantial, considerable and major, and with a result
-      ("significant differences") it means large enough to be trusted, which is
-      where marked and notable belong. Sharp and dramatic add speed and shock.
+      Significant covers two senses. With a quantity it means large, like
+      substantial, considerable and major; with a measured result it means large
+      enough to be trusted, which is where marked and notable belong. Sharp and
+      dramatic add speed and shock rather than size or weight.
     components:
       - spelling
       - definitions
@@ -391,42 +378,35 @@ words:
       - roadmap
     syn_avoid:
       method: >-
-        = a set of steps for doing a task, and it modifies the doing, as in a
-        method of teaching; we agreed on a new method points at a technique, not a
-        chosen course of action
+        = a set of steps for doing a task, as in 'a method of teaching'; it
+        points at a technique rather than a chosen course of action.
       scheme: >-
-        = an organised plan, but in British English a scheme is a government or
-        local authority programme, so their marketing scheme reads as a funded
-        project
+        = an organised plan, but in British English a government or local
+        authority programme; it reads as a funded project rather than a chosen
+        direction.
       tactic: >-
-        = one clever move inside a larger plan, so it needs a tactic for doing
-        something; we agreed on a new tactic names a single step, not the whole
-        approach
+        = one clever move inside a larger plan, as in 'a tactic for doing
+        something'; it names a single step, not the whole approach.
       policy: >-
-        = a rule set that an organisation adopts and applies to everyone, so it is
-        an institutional frame rather than something two people settle between
-        them
+        = a rule set an organisation adopts and applies to everyone; it is
+        institutional rather than a course two people settle between them.
       campaign: >-
-        = a burst of activity to win publicity or votes over a few weeks, so it
-        covers one push, not the long-term positioning behind it
+        = a burst of activity to win publicity or votes over a few weeks; it
+        covers one push, not the long-term positioning behind a strategy.
       technique: >-
-        = a knack or skill for performing a task well, so it describes doing
-        something, not choosing what to do; a marketing technique is the craft,
-        not the strategy
+        = a knack or skill for performing a task well; it describes doing
+        something rather than choosing what to do.
       programme: >-
-        = a named set of scheduled projects, or a television series; a company
-        programme is a budgeted plan of activities, not the thinking behind a
-        strategy
+        = a named set of scheduled projects, or a television series; it names a
+        budgeted plan of activities, not the thinking behind a strategy.
       roadmap: >-
-        = business jargon for a phased timeline, and it needs a roadmap to or a
-        roadmap for; we agreed on a new roadmap sounds like project management
-        talk
+        = business jargon for a phased timeline, as in 'a roadmap to' or 'a
+        roadmap for'; it sounds like project management talk.
     syn_nuance: >-
-      Strategy is the reasoning behind a course of action, and it takes on, for
-      and in + field. Plan is the plain word, approach the neutral one, method the
-      set of steps, tactic a single move, and scheme usually a government
-      programme in British English. A verb phrase like targets young adults asks
-      for the approach, not the scheme.
+      Strategy is the reasoning behind a course of action, and it takes 'on',
+      'for' and 'in + field'. Plan is the plain word, approach the neutral one,
+      method the set of steps, tactic a single move, and scheme usually a
+      government programme in British English.
     components:
       - spelling
       - definitions
@@ -572,41 +552,40 @@ words:
       - convincing
     syn_avoid:
       adequate: >-
-        = good enough for a named purpose, and it needs adequate for or adequate
-        to; with space there is no task to be adequate for, so we fall back on
-        enough or ample
+        = good enough for a named purpose, and it needs 'adequate for' or
+        'adequate to'; where no task is named, the plain choice is enough or
+        ample.
       plenty: >-
-        = a quantifier that needs of before its noun, so plenty cannot stand where
-        sufficient stands before a bare noun; there is plenty of space is the
-        natural frame
+        = a quantifier that needs 'of' before its noun, so it cannot stand
+        directly before a bare noun as sufficient can.
       satisfactory: >-
-        = meeting a standard or expectations, so it is a verdict on quality; we
-        have satisfactory funds asks how good the money is, not how much there is
+        = meeting a standard or expectations, a verdict on quality; it asks how
+        good something is rather than how much there is.
       abundant: >-
-        = present in large quantities, which stresses supply rather than adequacy
-        for a task; abundant funds is fine English, but the point of the sentence
-        is having just enough to proceed
+        = present in large quantities, which stresses supply rather than
+        adequacy for a task; it says more than the amount needed.
       spacious: >-
-        = physically roomy, and it describes a room, a car or a layout rather than
-        space as a mass noun; there is spacious space collides with itself
+        = physically roomy, describing a room, a car or a layout rather than
+        space as a mass noun.
       substantial: >-
-        = large in amount or importance, a finance and academic word; a
-        substantial amount of is its frame, and it says well over the needed
-        amount, not exactly enough
+        = large in amount or importance, a finance and academic word, as in 'a
+        substantial amount of'; it says well over the needed amount, not exactly
+        enough.
       complete: >-
-        = whole, with nothing missing, a real collocation before evidence but the
-        opposite idea, since a complete set suggests everything, not a threshold
+        = whole, with nothing missing, a real collocation before 'evidence' but
+        the opposite idea, since a complete set suggests everything rather than
+        a threshold.
       convincing: >-
-        = so persuasive that it settles a doubt, with the frames convincing
-        evidence and convincing proof; it answers a different question from
-        whether enough has been shown
+        = so persuasive that it settles a doubt, as in 'convincing evidence' or
+        'convincing proof'; it answers a different question from whether enough
+        has been shown.
     syn_nuance: >-
       Sufficient is a formal adjective that stands before a bare noun, as in
-      sufficient funds or sufficient evidence, and it means exactly the amount
-      needed. Enough is the everyday equivalent, adequate is tied to a stated
-      purpose, and satisfactory judges quality. Ample adds surplus, so it suits
-      ample time or space but overshoots "enough to proceed", while plenty is a
-      quantifier that needs of plus its noun.
+      'sufficient funds' or 'sufficient evidence', and it means exactly the
+      amount needed. Enough is the everyday equivalent, adequate is tied to a
+      stated purpose, and satisfactory judges quality. Ample adds surplus, so it
+      suits time or space but overshoots a stated threshold; plenty is a
+      quantifier that needs 'of' before its noun.
     components:
       - spelling
       - definitions
@@ -666,29 +645,31 @@ words:
       - presumption
     syn_avoid:
       belief: >-
-        = a conviction the person holds; you grant a supposition for an argument,
-        but 'grant the belief that' is not English
+        = a conviction a person holds; 'grant the belief that' is not English
+        where a supposition is granted for an argument.
       guess: >-
         = hit on by chance with nothing behind it; a supposition is introduced
-        deliberately, with a reason, even where it is doubted
+        deliberately, with a reason, even where it is doubted.
       theory: >-
-        = a developed system of explanation tested against data; a supposition is a
-        single doubtful case, never a system
+        = a developed system of explanation tested against data; a supposition
+        is a single doubtful case, never a system.
       conjecture: >-
         = a guess built on very little evidence, and the word itself marks low
-        certainty, so nothing so shaky can be granted for an argument
+        certainty, so nothing so shaky can be granted for an argument.
       speculation: >-
-        = open-ended guessing about what may happen, and it takes speculation
-        about or over; a supposition is introduced for an argument
+        = open-ended guessing about what may happen, and it takes 'speculation
+        about' or 'speculation over'; a supposition is introduced for an
+        argument.
       presumption: >-
-        = held true by default, by law or convention, until disproved: that is the
-        confident member of the family, while a supposition is granted and doubted
+        = held true by default, by law or convention, until disproved; it is the
+        confident member of the family, while a supposition is granted and
+        doubted.
     syn_nuance: >-
-      All three are 'taken as true for now', but a supposition is the one you
-      introduce on purpose for an argument: 'on the supposition that X', 'for the
-      sake of argument'. Assumption is the everyday word, hypothesis is the one
-      you test, and a guess has no reason behind it. Supposition belongs to
-      logic, so in IELTS writing reach for assumption.
+      These ideas are taken as true for now, but a supposition is the one you
+      introduce on purpose for an argument, as in 'on the supposition that' or
+      'for the sake of argument'. Assumption is the everyday word, hypothesis is
+      the one you test, and a guess has no reason behind it. Supposition belongs
+      to logic, so in general writing reach for assumption.
     components:
       - spelling
       - definitions
@@ -778,42 +759,42 @@ words:
       - durable
     syn_avoid:
       clean: >-
-        = free from dirt or harmful substances ("clean energy", "clean air"); it
-        is accepted for energy, but it reports the absence of pollution, which
-        says nothing about keeping a resource up over time
+        = free from dirt or harmful substances, as in 'clean energy' or 'clean
+        air'; it reports the absence of pollution, which says nothing about
+        keeping a resource up over time.
       renewable: >-
-        = a resource that nature can replace ("renewable energy"); correct in the
-        energy sentence, but it is a property of a physical input, and tourism has
-        no input that is replenished
+        = a resource that nature can replace, as in 'renewable energy'; it is a
+        property of a physical input, and an activity such as tourism has no
+        input that is replenished.
       responsible: >-
-        = careful and not to blame ("responsible tourism"); it is accepted for
-        tourism, where it means fair to local people, but it describes conduct,
-        not whether a resource lasts
+        = careful and not to blame, as in 'responsible tourism'; it describes
+        fair conduct towards local people rather than whether a resource lasts.
       green: >-
-        = informal for environmentally friendly ("green transport"); fine English
-        that covers both senses, but it is too loose for a policy sentence and
-        never states the long-term test that sustainable means
+        = informal for environmentally friendly, as in 'green transport'; it is
+        too loose for a policy sentence and never states the long-term test that
+        sustainable means.
       recyclable: >-
-        = able to be reprocessed into new material ("recyclable packaging"); good
-        in "recyclable glass", but it is a property of one product after use and
-        does not mean the resource itself is replaced
+        = able to be reprocessed into new material, as in 'recyclable
+        packaging'; it is a property of one product after use and does not mean
+        the resource itself is replaced.
       affordable: >-
-        = cheap enough for most people to pay ("affordable housing"); an industry
-        can be affordable and still use resources up, so this is an economic test
-        and not the long-term one meant here
+        = cheap enough for most people to pay, as in 'affordable housing'; it is
+        an economic test, and something can be affordable and still use
+        resources up.
       environmental: >-
-        = connected with the natural world ("environmental policy"); it is a
-        neutral label for a subject, and a thing cannot be environmental, only
-        friendly to the environment, so it states no verdict
+        = connected with the natural world, as in 'environmental policy'; it is
+        a neutral label for a subject and states no verdict, since a thing is
+        not environmental but friendly to the environment.
       durable: >-
-        = made to last a long time ("durable goods"); it is a claim about one
-        product's lifespan, and even a long-lasting resource runs out unless it is
-        replenished, so it is not the test meant here
+        = made to last a long time, as in 'durable goods'; it is a claim about
+        one product's lifespan, and even a long-lasting resource runs out unless
+        it is replenished.
     syn_nuance: >-
       Sustainable is the umbrella word for a resource that can be kept up over
-      time. Renewable and clean describe one input ("renewable energy", "clean
-      energy"), responsible describes conduct ("responsible tourism"), and viable
-      asks whether a plan or a business can continue ("a viable industry").
+      time. Renewable and clean describe one input, as in 'renewable energy' or
+      'clean energy'; responsible describes conduct, as in 'responsible
+      tourism'; viable asks whether a plan or a business can continue, as in 'a
+      viable industry'.
     components:
       - spelling
       - definitions
