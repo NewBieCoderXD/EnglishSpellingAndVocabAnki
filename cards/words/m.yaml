@@ -40,43 +40,42 @@ words:
     syn_avoid:
       preserve: >-
         = to keep something in its existing state, usually a material or a
-        building: you preserve heritage objects, and standards are kept up rather
-        than preserved
+        building; a level is kept up rather than preserved.
       retain: >-
-        = to keep possession of something another party might take, as in retain
-        staff: it fits holding a market share, but a standard is a level you keep,
-        not a possession
+        = to keep possession of something another party might take, as in
+        'retain staff'; it fits holding a share, but a level is something you
+        keep, not a possession.
       sustain: >-
         = to keep something going on its own strength, usually an abstract or a
-        life process, as in sustain growth: it fits a market position, but reads
-        oddly with high standards
+        life process, as in 'sustain growth'; it fits a standing, but reads
+        oddly with a high level.
       uphold: >-
-        = to defend a principle, rule or right against challenge, as in uphold a
-        principle: a company does not uphold a market share, it holds it
+        = to defend a principle, rule or right against challenge, as in 'uphold
+        a principle'; an organization does not uphold a share, it holds it.
       enforce: >-
-        = to make people obey a rule, as in enforce a law or a ban: it takes a
-        rule or a penalty, and a standard that already exists is applied, not
-        enforced
+        = to make people obey a rule, as in 'enforce a law' or 'enforce a ban';
+        it takes a rule or a penalty, and a level that already exists is
+        applied, not enforced.
       ensure: >-
-        = to make certain that something happens, as in ensure safety: it takes a
-        that-clause, so ensure high standards would need one, and a standard is a
-        level, not an event
+        = to make certain that something happens, as in 'ensure safety'; it
+        takes a that-clause, and a level is not an event.
       improve: >-
-        = to make better, so improve high standards is odd because the standards
-        are already high: the collocation is improve on, as in improve on last
-        year
+        = to make better, so 'improve a high level' is odd because the level is
+        already high; the collocation is 'improve on', as in 'improve on last
+        year'.
       restore: >-
-        = to bring back something that was lost or broken, as in restore an old
-        building: a firm restores a position it has lost, not one it is simply
-        holding
+        = to bring back something that was lost or broken, as in 'restore an old
+        building'; an organization restores a standing it has lost, not one it
+        is simply holding.
       prolong: >-
-        = to make something last longer, as in prolong a life: it needs a process,
-        a delay or a stay, and it lengthens duration rather than holding a level
+        = to make something last longer, as in 'prolong a life'; it needs a
+        process, a delay or a stay, and it lengthens duration rather than
+        holding a level.
     syn_nuance: >-
       All mean keep going, but they differ in what is held. Maintain is the
-      neutral verb for standards, a position or a system. Keep is the plain
-      version, retain is about not losing possession, preserve about not altering
-      the original state, uphold about defending a rule, and sustain about keeping
+      neutral verb for a level, a stance or a system. Keep is the plain version,
+      retain is about not losing possession, preserve about not altering the
+      original state, uphold about defending a rule, and sustain about keeping
       something alive on its own strength.
     components:
       - spelling
@@ -166,41 +165,37 @@ words:
       - various
     syn_avoid:
       plenty of: >-
-        = a large amount, informal for study English; plenty of studies is
-        grammatical but too chatty for Many studies support this conclusion, where
-        a formal determiner is wanted.
+        = a large amount, informal for study English; it is grammatical with
+        countable plurals but too chatty where a formal determiner is wanted.
       a wide range of: >-
-        = a broad, varied selection, and it needs a countable plural (a wide range
-        of activities); it stresses how different the items are, so it is wrong
-        for Many studies, where only the number matters.
+        = a broad, varied selection, and it needs a countable plural; it
+        stresses how different the items are, so it is wrong where only the
+        number matters.
       a variety of: >-
-        = several different kinds, so it stresses variety, not a large number; it
-        is good English for many activities, but a variety of studies would
-        suggest mixed kinds rather than a large number of them.
+        = several different kinds, so it stresses variety, not a large number;
+        it is fine for mixed items, but it suggests different kinds rather than
+        a large number of them.
       several: >-
         = more than two or three but not many, and it takes a countable plural
-        noun (several studies); too small for Many studies support this conclusion
-        and for many activities.
+        noun; it is too small for a large set.
       a few: >-
-        = a small number, and it takes a countable plural noun; sometimes it means
-        almost none, so it is the opposite of many and can never stand in for it
-        in many reasons to be optimistic.
+        = a small number, and it takes a countable plural noun; sometimes it
+        means almost none, so it is the opposite of many.
       much: >-
-        = a large amount, and it takes only uncountable nouns; many activities and
-        many reasons are countable plurals, so much fails both of those frames.
+        = a large amount, and it takes only uncountable nouns; countable plurals
+        need many rather than much.
       lots of: >-
-        = informal, and in the main it goes with uncountables (lots of time); it
-        is too chatty for the formal Many studies and it hides the countable
-        plural that many needs before activities.
+        = informal, and in the main it goes with uncountables; it is too chatty
+        for formal writing and hides the countable plural that many needs.
       various: >-
-        = different from one another, so it stresses variety and takes a countable
-        plural noun (various activities); it says nothing about how many there
-        are, which is all that many does.
+        = different from one another, so it stresses variety and takes a
+        countable plural noun; it says nothing about how many there are, which
+        is all that many does.
     syn_nuance: >-
       Many counts countable plurals. Numerous and countless are adjectives;
       countless adds drama. Plenty of, a wide range of and a variety of are
-      phrases that can go with uncountables but bring amount or variety, so many
-      activities takes them, while Many studies stresses quantity and does not.
+      phrases that can go with uncountables but bring amount or variety, so they
+      suit mixed countable items, while many stresses quantity alone.
     components:
       - synonyms
   - word: marked
@@ -276,40 +271,36 @@ words:
       - pedantic
     syn_avoid:
       painstaking: >-
-        = taking great trouble over a long task, so it belongs to the work itself,
-        as in painstaking research; it cannot modify a set of records, which is
-        why it fails here
+        = taking great trouble over a long task, so it belongs to the work
+        itself, as in painstaking work; it cannot modify a set of documents.
       precise: >-
-        = exact and accurate, and precise records is good English; in the about +
-        noun frame the deck wants the word for complete attention, while precise
-        about detail points at one exact value
+        = exact and accurate, and it suits a set of figures; with 'about' it
+        points at one exact value rather than complete attention.
       scrupulous: >-
-        = careful about what is right or honest, a moral word for a person, as in
-        scrupulous about fairness; it cannot describe a set of records, hence the
-        gap in the first frame
+        = careful about what is right or honest, a moral word for a person, as
+        in 'scrupulous about fairness'; it cannot describe a set of documents.
       exhaustive: >-
-        = covering every case, so it judges scope rather than care, and the frames
-        are an exhaustive study, an exhaustive search or exhaustive coverage
+        = covering every case, so it judges scope rather than care, as in 'an
+        exhaustive study', 'an exhaustive search' or 'exhaustive coverage'.
       rigorous: >-
-        = strict about standards and method, as in rigorous training or a rigorous
-        study; it names the strictness of a system or a course, not the care of
-        the person keeping records
+        = strict about standards and method, as in 'rigorous training' or 'a
+        rigorous study'; it names the strictness of a system or a course, not
+        the care of the person keeping documents.
       obsessive: >-
         = taken over by anxious, neurotic attention; too strong and too
-        psychological, since a compliment on someone's working method in formal
-        prose is not that
+        psychological for a compliment on a working method.
       fussy: >-
-        = informal and faintly critical, as in a fussy eater or a fussy typist;
-        the register is wrong for a neutral description in a report
+        = informal and faintly critical, as in 'a fussy eater' or 'a fussy
+        typist'; the register is too informal for a neutral description.
       pedantic: >-
-        = over-precise about small rules and detail, and always a criticism of
-        another person; it says fault-finding where the target says good practice
+        = over-precise about small rules and fine points, and always a criticism
+        of another person; it says fault-finding where good practice is meant.
     syn_nuance: >-
-      All describe care over detail, but they attach to different things. A person
-      is meticulous, scrupulous or careful, a job is thorough or painstaking, as
-      in painstaking research, and a value is precise. Exhaustive and rigorous
-      judge coverage and method, so the to + verb frame is meticulous about every
-      detail.
+      All describe care over fine points, but they attach to different things. A
+      person is meticulous, scrupulous or careful, a task is thorough or
+      painstaking, as in painstaking work, and a value is precise. Exhaustive
+      and rigorous judge coverage and method, while meticulous is the word for
+      close attention to fine points.
     components:
       - spelling
       - definitions
@@ -367,37 +358,37 @@ words:
       - cushion
     syn_avoid:
       alleviate: >-
-        = relief for pain, poverty or hardship ("alleviate poverty"); fine in the
-        pollution sentence, but a financial risk is a chance of loss rather than
-        suffering, so it will not take risks
+        = relief for pain, poverty or hardship, as in 'alleviate poverty'; it
+        suits suffering, but a chance of loss is not suffering, so it will not
+        take that object.
       ease: >-
-        = to make a burden, a pressure or a pain gentler ("ease the burden"); it
-        is accepted with risks, but "ease the effects of flooding" is wrong, since
-        nothing physical is lifted here
+        = to make a burden, a pressure or a pain gentler, as in 'ease the
+        burden'; it works with chances of loss, but not with consequences where
+        nothing physical is lifted.
       prevent: >-
-        = to stop something from happening at all, so it is the exact opposite of
-        mitigate, which only lowers the force of an effect that still occurs
+        = to stop something from happening at all, so it is the exact opposite
+        of mitigate, which only lowers the force of a consequence that still
+        occurs.
       eradicate: >-
-        = to destroy something completely, usually a disease or a practice
-        ("eradicate poverty"); nothing here is wiped out, only weakened, so it
-        promises far too much
+        = to destroy something completely, usually a disease or a practice, as
+        in 'eradicate poverty'; nothing is wiped out, only weakened, so it
+        promises far too much.
       combat: >-
-        = to fight against a person, a disease or a problem ("combat crime"); the
-        martial image is wrong for the neutral, technical tone of the pollution
-        and risk frames
+        = to fight against a person, a disease or a problem, as in 'combat
+        crime'; the martial image does not suit a neutral, technical tone.
       offset: >-
-        = to cancel out a bad effect with a good one ("higher costs offset by
-        savings"); it implies two sides of a balance, whereas mitigate only
-        weakens the damage and names no credit
+        = to cancel out a bad effect with a good one, as in 'higher costs offset
+        by savings'; it implies two sides of a balance, whereas mitigate only
+        weakens the damage and names no credit.
       cushion: >-
-        = to soften an impact or absorb a blow ("cushion the shock of the cuts");
-        it wants a sudden knock after it, not a gradual effect, so it cannot stand
-        with the effects of flooding
+        = to soften an impact or absorb a blow, as in 'cushion the shock of the
+        cuts'; it wants a sudden knock, not a gradual consequence.
     syn_nuance: >-
-      Mitigate only weakens something that still happens, so it takes the effects
-      of, the risks of or the impact of. Reduce and lessen are neutral and fit any
-      quantity, alleviate is reserved for suffering, pain and hardship, and ease
-      is used for a burden, a pressure or a credit crunch.
+      Mitigate only weakens something that still happens, so it takes phrases
+      naming consequences, chances of loss or impact. Reduce and lessen are
+      neutral and fit any quantity, alleviate is reserved for suffering, pain
+      and hardship, and ease is used for a burden, a pressure or a credit
+      crunch.
     components:
       - spelling
       - definitions
