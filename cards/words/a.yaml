@@ -262,9 +262,12 @@ words:
           - realize
           - fulfil
       - the: The team managed to achieve the performance target.
+        notes:
+          realize: less common
         syns:
           - reach
           - attain
+          - realize
           - accomplish
       - the: He hoped to achieve his ambition of living abroad.
         syns:
@@ -274,7 +277,7 @@ words:
       attain: by age, status, or position
       accomplish: by effort and completion
       reach: by progress toward a target
-      realize: by making a long-held dream real
+      realize: by making a dream or target real
       fulfil: by satisfying an ambition or promise
     syn_near:
       - acquire
@@ -282,9 +285,6 @@ words:
       - secure
       - execute
     syn_avoid:
-      realize: >-
-        = make a long-held dream real; it does not take a measurable target, and in US
-        English it can also mean to become aware of something.
       fulfil: >-
         = satisfy a promise, role or potential rather than hit a measured figure.
       attain: >-
@@ -309,9 +309,10 @@ words:
     syn_nuance: >-
       All of these name reaching an intended result, but the kind of result decides
       which is idiomatic: accomplish is a task finished by effort, attain is a level
-      reached with time, reach is a target approached step by step, realize is a dream
-      made real, and fulfil is a promise satisfied. Reach, attain and accomplish suit a
-      measured target.
+      reached with time, reach is a target approached step by step, realize makes a
+      dream or target real, and fulfil is a promise satisfied. Reach, attain and
+      accomplish suit a measured target; realize can do so too, though it is less
+      common there and also means become aware.
     components:
       - spelling
       - definitions
