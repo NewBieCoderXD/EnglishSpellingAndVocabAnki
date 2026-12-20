@@ -72,44 +72,40 @@ words:
       - return
     syn_avoid:
       advantage: >-
-        = a stronger position than a rival's, as in 'a major advantage'; it is a
-        noun, and the verb frame is 'benefit from + noun', not 'advantage from'
+        = a position of superiority over others, a comparative noun rather than
+        a good outcome in itself; it does not take the verb pattern "benefit
+        from + noun".
       gain: >-
-        = a rise in amount or a thing won, so 'a key gain is stress relief' reads
-        as a figure going up; the deck wants the general word for a good outcome
-        here
+        = an increase in amount or something won, so it reads as a measurable
+        rise rather than a general good outcome.
       profit: >-
-        = money left after costs, or the verb meaning to earn a margin; a purely
-        financial word, so it cannot stand for relief from stress
+        = money left after costs, or the verb meaning to earn a margin; it is a
+        financial word rather than a general good outcome.
       plus: >-
-        = the good point in a list of pros and cons, as in 'the main plus of the
-        job'; it is informal and needs a con to be weighed against, which this
-        sentence lacks
+        = an informal good point in a list of pros and cons, so it presupposes a
+        con to weigh against.
       upside: >-
-        = the good side of a situation that could go either way, as in 'the upside
-        is faster delivery'; no risk or con is in view, so the balance frame is
-        missing
+        = the good side of a situation that could go either way, presupposing a
+        possible downside.
       perk: >-
-        = a small extra that comes with a job, usually informal and often a
-        tangible one like free meals; stress relief is a main advantage, not a
-        bonus on the side
+        = a small informal extra that comes with a job, often something
+        tangible, rather than a main benefit.
       reward: >-
-        = something handed back for effort or good service, as in 'a reward for
-        hard work'; it wants a doer who earned it, while a benefit is simply there
-        for both sides
+        = something given in return for effort or good service, presupposing
+        someone who earned it, rather than a benefit that simply accrues.
       asset: >-
-        = a possession or quality belonging to a person or firm, as in 'a valuable
-        asset'; a key asset is what someone owns, not a good the agreement
-        delivers
+        = a possession or valuable quality belonging to a person or firm, not an
+        outcome delivered to someone.
       return: >-
-        = the income an investment pays back, as in 'a good return on savings'; it
-        is a financial figure, so it cannot stand for the relief of stress
+        = the income an investment pays back, a financial figure rather than a
+        general good outcome.
     syn_nuance: >-
-      All of these are good outcomes, but benefit splits by frame: 'a benefit of +
-      noun' and 'a key benefit is ...' cover any gain, 'benefit from + noun' is
-      the verb, advantage compares you with others, upside and plus need a
-      possible downside in view, and gain and profit read as figures of money or
-      amount.
+      All of these are good outcomes, but they sort by what is being gained:
+      benefit is the general word for a good result, whether as a noun or in the
+      verb pattern "benefit from + noun". Advantage is a better position
+      relative to others, upside and plus present the good side against a
+      possible downside, plus being the more informal of the two, and gain and
+      profit suggest a measurable increase or a financial return.
     components:
       - spelling
       - definitions
@@ -218,63 +214,50 @@ words:
       - gigantic
     syn_avoid:
       large: >-
-        = the neutral size word, and it takes a countable noun ("a large crowd"):
-        a difference or an opportunity has no physical size, so use substantial or
-        significant there
+        = the neutral size word, used with countable things that have physical
+        dimensions; it does not describe an amount or a degree.
       huge: >-
-        = a simple intensifier meaning extremely big, natural before a countable
-        object: it suits the crowd and even "a huge opportunity", but not the gap
-        between two plans
+        = a plain intensifier meaning extremely big, most natural before a
+        countable physical object; it is less at home before abstract nouns.
       massive: >-
-        = huge and solid, often of weight or structure ("a massive wall", "massive
-        data"): it wrongly suggests something physically heavy where a gap is
-        measured
+        = huge and solid, often of weight or structure; it suggests physical
+        mass rather than an abstract amount.
       enormous: >-
-        = extremely big, and it is at home with physical scale, as in an enormous
-        hall: it sounds clumsy before an abstract noun like opportunity or
-        difference
+        = extremely big, most at home with physical scale, and clumsy before
+        abstract nouns.
       substantial: >-
-        = large in amount, weight or value, and it wants a countable sum ("a
-        substantial increase"): a crowd of unnamed people is not substantial, but
-        a substantial difference is
+        = large in amount, weight or value, used of sums, increases and measures
+        rather than physical size.
       considerable: >-
-        = fairly large in degree, the word for gaps and amounts ("a considerable
-        difference"): a crowd is sized with large or huge, not with a word about
-        degree
+        = fairly large in degree or amount, the word for gaps and quantities
+        rather than physical size.
       significant: >-
-        = large enough to matter, so it is a word about importance ('a
-        significant opportunity'); it carries no physical size, so a crowd
-        here is large, huge or massive
+        = large enough to matter, a word about importance rather than physical
+        size.
       tremendous: >-
-        = extremely good or extremely big, with a strong charge of excitement ("a
-        tremendous success"): that emotion does not belong in a description of a
-        crowd or a gap
+        = extremely good or extremely big, with a strong charge of excitement
+        that suits praise rather than neutral measurement.
       great: >-
-        = an informal intensifier fixed in the patterns a great + noun and a great
-        deal of: it works for an opportunity, but a gap or a counted crowd needs a
-        size or degree word
+        = an informal intensifier fixed in "a great + noun" and "a great deal
+        of", rather than a precise measure of size or degree.
       grand: >-
-        = splendid and majestic, the register of ceremonies ("a grand entrance",
-        "a grand occasion"): it praises style rather than quantity, so it never
-        measures a crowd
+        = splendid and majestic, the register of ceremonies; it praises style
+        rather than quantity.
       broad: >-
-        = wide, and it describes outline, range or scope ("a broad outline",
-        "broad agreement"): it cannot measure a countable crowd or the size of a
-        gap between two plans
+        = wide, describing outline, range or scope rather than the size of a
+        countable object or an amount.
       overwhelming: >-
-        = so great that you are swamped by it, and it takes an uncountable amount
-        ("an overwhelming amount of work"): nobody is swamped by a crowd or by a
-        gap
+        = so great that one is swamped by it, used of uncountable amounts rather
+        than countable objects.
       gigantic: >-
-        = a plain intensifier for very large, and it wants a concrete countable
-        noun ("a gigantic machine"): it is too bulky before an abstract noun like
-        opportunity or difference
+        = a plain intensifier for very large, used of concrete countable things
+        and too bulky before abstract nouns.
     syn_nuance: >-
-      Big is the everyday word and covers size and importance alike, while the
-      family sorts by what is measured. Physical size takes large, huge, massive
-      and enormous with count nouns such as a crowd. Amount takes substantial and
-      considerable with a difference or a sum, importance takes significant, and
-      tremendous adds excitement.
+      Big is the everyday word and covers size, amount and importance alike,
+      while the family sorts by what is measured. Large, huge, massive and
+      enormous describe physical size and typically modify countable things;
+      substantial and considerable describe amount or degree; significant
+      describes importance, and tremendous adds a charge of excitement.
     components:
       - synonyms
   - word: boost
