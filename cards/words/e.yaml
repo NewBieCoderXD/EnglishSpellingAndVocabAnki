@@ -320,7 +320,13 @@ words:
           - boost
           - heighten
           - strengthen
+        avoid:
+          augment: >-
+            = add to the size or number of a thing, so it suits measurable
+            output that grows but sounds odd with an abstract quality
       - the: The new feature aims to enhance productivity.
+        notes:
+          augment: less common
         syns:
           - boost
           - augment
@@ -340,9 +346,6 @@ words:
       - enlarge
       - maximize
     syn_avoid:
-      augment: >-
-        = add to the size or number of a thing, so it suits output that grows
-        but sounds odd with an abstract quality.
       increase: >-
         = a plain rise in a number or amount, too weak where the point is better
         quality.

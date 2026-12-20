@@ -28,7 +28,7 @@ id: "{{#if ../syn_id}}synv2-{{../syn_id}}-{{n}}{{else}}synv2-{{../word}}-{{n}}{{
 
 <div class="lbl">Fits this sentence</div>
 
-<p class="fits">{{#each syns}}<span class="it"><b>{{this}}</b> <small>{{lookup(../../syn_notes, this)}}</small></span>{{/each}}</p>
+<p class="fits">{{#each syns}}<span class="it"><b>{{this}}</b> <small>{{#if lookup(../notes, this)}}{{lookup(../notes, this)}}{{else}}{{lookup(../../syn_notes, this)}}{{/if}}</small></span>{{/each}}</p>
 
 {{#if merge(without(../synonyms, syns, types, syns_heads), ../syn_near, ../avoid)}}<div class="lbl">Not this sentence</div>
 
