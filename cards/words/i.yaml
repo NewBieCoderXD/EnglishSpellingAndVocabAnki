@@ -291,6 +291,7 @@ words:
           - objective
       - the: An assessment of the evidence must be impartial.
         syns:
+          - neutral
           - objective
           - even-handed
           - fair
@@ -310,10 +311,6 @@ words:
       even-handed: >-
         = giving both sides equal weight; it describes a decision or a split, as
         in 'an even-handed ruling', not a person who has to stay that way.
-      neutral: >-
-        = not taking sides, and normally it names a stance between others, as in
-        'neutral sources' or 'remain neutral'; it suggests an absent middle
-        ground rather than a balanced weighing of facts.
       disinterested: >-
         = having no stake in the outcome, as in a disinterested observer: it
         needs a person, and in casual English it now means bored or uninvolved.
@@ -330,9 +327,10 @@ words:
     syn_nuance: >-
       All mean giving no side special weight, but they differ in what they
       describe. Impartial, neutral and unbiased suit a person in a deciding or
-      reporting role; objective stresses facts rather than feelings in an
-      analysis. Even-handed describes a decision itself and always shows the two
-      sides balanced.
+      reporting role, and neutral also suits a report or finding that takes no
+      side; objective stresses facts rather than feelings in an analysis.
+      Even-handed describes a decision itself and always shows the two sides
+      balanced.
     components:
       - spelling
       - definitions
