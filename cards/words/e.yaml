@@ -606,7 +606,6 @@ words:
       - the: Good communication is one of the essential parts of teamwork.
         syns:
           - indispensable
-          - required
           - vital
           - necessary
     syn_notes:
@@ -621,6 +620,7 @@ words:
       - pivotal
       - prime
       - compulsory
+      - mandatory
     syn_avoid:
       crucial: >-
         = make-or-break, so the outcome turns on it; it is stronger and more
@@ -648,6 +648,9 @@ words:
       compulsory: >-
         = required by a rule, a contract or the law; it names an imposed duty
         rather than a natural need.
+      mandatory: >-
+        = laid down as compulsory by a rule or contract; it names an external
+        demand rather than a part that naturally belongs to an activity.
     syn_nuance: >-
       All five say nothing can be done without them, but they differ in
       register. Vital and indispensable carry life or total dependency, crucial
