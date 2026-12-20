@@ -130,18 +130,21 @@ words:
         syns:
           - redundancy
           - compensation
-      - the: The contract ended after a lengthy severance.
-        syns:
-          - separation
         avoid:
           termination: >-
-            = the formal ending of a contract, but "lengthy" measures a span, so
-            you say "a lengthy termination process" or "lengthy termination
-            notice"; a bare "lengthy termination" is not idiomatic
+            = the ending of the contract itself, not the money handed over; a
+            package is made up of pay, not of the ending
+          separation: >-
+            = the parting or the state of being apart, not the payment in a
+            package
+      - the: The severance process was lengthy.
+        syns:
+          - termination
+          - separation
+        avoid:
           dismissal: >-
-            = firing an employee, not ending a contract, and it names a single
-            act: "dismissal proceedings" can be lengthy, but "a lengthy
-            dismissal" cannot
+            = firing an employee, a single act; dismissal proceedings can be
+            lengthy, but the dismissal itself is not a span
     syn_notes:
       termination: the ending of employment
       dismissal: being fired
@@ -154,17 +157,9 @@ words:
       - notice
       - golden handshake
     syn_avoid:
-      termination: >-
-        = the formal ending of a contract or of employment, as in 'termination
-        of employment'; it names the ending, while the money paid is a severance
-        or redundancy package.
       dismissal: >-
         = the act of being fired, as in 'dismissal for misconduct'; it names the
         act and carries no payment.
-      separation: >-
-        = the state of being apart, as in 'separation from + noun' or 'a
-        voluntary separation'; in British usage the payment after a cut is
-        called redundancy pay.
       redundancy: >-
         = losing a job because the post was cut, as in 'a redundancy payment or
         package'; it belongs to employment, while a contract that ends is
@@ -188,8 +183,7 @@ words:
       Severance covers the money and the ending in one word, and it splits two
       ways. For employment it names the payment, so it goes with redundancy and
       compensation; for a contract it names the act of ending, so it goes with
-      termination. Separation can describe a lengthy parting, while termination
-      and dismissal name the act rather than a span.
+      termination and separation. Dismissal names a single act, not a span.
     components:
       - spelling
       - definitions
