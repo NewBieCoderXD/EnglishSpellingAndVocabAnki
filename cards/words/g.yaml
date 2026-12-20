@@ -303,6 +303,7 @@ words:
             political line anyone has to defend
       - the: The government has pledged more money for schools.
         syns:
+          - authorities
           - administration
           - state
         avoid:
@@ -312,9 +313,12 @@ words:
             pledged" implies an authoritarian state
       - the: The government must tackle growing inequality.
         syns:
-          - authorities
           - state
         avoid:
+          authorities: >-
+            = officials holding power, plural and deliberately vague, so they
+            name the enforcers rather than the institution responsible for a
+            long-term policy duty
           regime: >-
             = a government carrying a political judgement, as in "the former
             regime"; the frame is a neutral duty, and "the regime must tackle" reads
@@ -331,10 +335,6 @@ words:
       - council
       - politician
     syn_avoid:
-      authorities: >-
-        = the people holding power, plural and deliberately vague, used where
-        the actors need not be named individually; it does not present a single
-        continuing institution.
       administration: >-
         = the team in office for a given period, as in 'the previous
         administration', and also the civil service; it points to a finite term
